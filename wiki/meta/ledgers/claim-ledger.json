@@ -1,0 +1,321 @@
+{
+  "schema": "claude-obsidian.claim-ledger.v1",
+  "generated_at": "2026-11-26T22:10:00Z",
+  "claims": {
+    "clm-001": {
+      "text": "Tesla's FSD v15 Reality View uses a ~1B-parameter conditional mean-flow renderer that shares UVE features with the ~3B driving-action model.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/entities/Tesla.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Single official disclosure; no model card or methods paper.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-20466d2c1a2ace798f60",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-002": {
+      "text": "Reality View generates eight frames at 36 fps at UI-screen resolution using half of one AI4 TRIP.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/entities/Tesla.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Official claim; no independent frame-rate measurement.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-20466d2c1a2ace798f60",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-003": {
+      "text": "Reality View is a generated visualization, not a direct readout of FSD's perception or classification.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/questions/Is Reality View a perception readout.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Inference from the disclosed generative architecture plus independent analysis; no Tesla statement settles it.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-20466d2c1a2ace798f60",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-8f9d259e9c2c1ddea2d3",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-07dd3dc6e039f533ede2",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-004": {
+      "text": "Tesla's claimed ~35% Reality View latency reduction has not been demonstrated in a shipped build or independent benchmark.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/entities/Tesla.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-20466d2c1a2ace798f60",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-c03a5a94475adcc440b2",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-005": {
+      "text": "NVIDIA Instant NuRec reconstructs a 10–20 s driving scene in about 1.5 s, with +2.01 dB Waymo PSNR over the strongest evaluated baseline.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/entities/NVIDIA.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Research preprint and official project; not independently reproduced here.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-0910ea8c1d2fe10f8da3",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-006": {
+      "text": "Instant LiDAR reconstructs a Waymo scene in 66 s and a Physical AI scene in 127 s — roughly 70x and 46x faster than NuRec — but trails the best per-scene geometry methods.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/entities/NVIDIA.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "NVIDIA-authored preprint; not independently reproduced.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-ecd2464d73b56c56b34d",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-007": {
+      "text": "CriticalScenes cuts SparseDrive's NeuroNCAP collision rate from 52.7% to 28.2% but barely changes UniAD (66.7% to 65.2%), so closed-loop transfer depends on the planner.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Single preprint; the planner-dependence reading is the authors' and Vela's inference.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-ef364c8d834edbbfad0e",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-008": {
+      "text": "Published single-GPU streaming video systems reach roughly 16–29 fps at 480p–720p, but none demonstrates automotive-grade latency, power and long-horizon geometry on a car.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/questions/What blocks real-time on-car world simulation.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Synthesis across peer-reviewed systems; the automotive-grade absence is an inference.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-94e13f86b2f833ac3346",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-9378cef80be9be6ebdcb",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-8c43a94fb619bb36aeec",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-12ae29e3372c80528fd3",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-e878f8b634f862462645",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-009": {
+      "text": "Wayve GAIA-4 is the newest disclosed GAIA closed-loop simulator, but no model size or peer-reviewed methods paper is public.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/entities/Wayve.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Official disclosure; absence of a paper checked at the access date, not proven forever.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-3ded025768a873a4466f",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-010": {
+      "text": "NVIDIA Cosmos 3 Edge is an open 4B model that supports Jetson deployment, but its published image-to-video timings are not automotive real-time.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/entities/NVIDIA.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Model card reports 189 frames at 480p in 137.5 s on Jetson AGX Thor; the real-time reading is analyst inference.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-e878f8b634f862462645",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-011": {
+      "text": "Vista (NeurIPS 2024) and Waabi World are separate systems; the phrase 'Waabi Vista' conflates them.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Definitional correction after the earlier conflation; both primary sources are recorded.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-12cd0df8e3a45ba2e622",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-d04e852e526cfd84bfc1",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-012": {
+      "text": "No reviewed public system demonstrates real-time, on-car, closed-loop, multi-sensor world simulation at once.",
+      "risk": "normal",
+      "assessment": "unsupported",
+      "confidence": "unknown",
+      "location": {
+        "path": "wiki/questions/What blocks real-time on-car world simulation.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "Absence-of-evidence claim: no reviewed source located; does not prove no such system exists privately.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-3ded025768a873a4466f",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-e878f8b634f862462645",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-12ae29e3372c80528fd3",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-013": {
+      "text": "Reality View can show generated signage and reflections that are not verified detections.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/questions/Is Reality View a perception readout.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-26",
+      "notes": "First-hand press coverage and independent analysis; not an instrumented measurement.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-8f9d259e9c2c1ddea2d3",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-07dd3dc6e039f533ede2",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    }
+  }
+}

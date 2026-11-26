@@ -1,0 +1,724 @@
+{
+  "schema": "claude-obsidian.source-ledger.v1",
+  "generated_at": "2026-11-26T22:10:00Z",
+  "sources": {
+    "src-07dd3dc6e039f533ede2": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/"
+      },
+      "title": "TESLARATI, “Tesla Full Self-Driving v15: Reality View review, new features explained”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "www.teslarati.com",
+      "supersedes": null
+    },
+    "src-0910ea8c1d2fe10f8da3": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2607.14203"
+      },
+      "title": "NVIDIA, “Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-12ae29e3372c80528fd3": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.34693"
+      },
+      "title": "Song et al., “ShowNow: Fine-Grained Speculative Streaming for Responsive World Models”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-12cd0df8e3a45ba2e622": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2405.17398"
+      },
+      "title": "Gao et al., “Vista: A Generalizable Driving World Model with High Fidelity and Versatile Controllability”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-17a61174a465f695ba45": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://eccv.ecva.net/virtual/2024/poster/994"
+      },
+      "title": "Wang et al., “DriveDreamer: Towards Real-world-driven World Models for Autonomous Driving”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "eccv.ecva.net",
+      "supersedes": null
+    },
+    "src-1850c4fe80a3aef6649b": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.33655"
+      },
+      "title": "Lyu, “Recall4D: Forgetting, Not Misalignment, Limits Long-Horizon Feed-Forward 4D Reconstruction”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-1ccf56adb3f15de0176a": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2406.09756"
+      },
+      "title": "Leroy et al., “Grounding Image Matching in 3D with MASt3R”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-1d0f2165cd8d52a2cf38": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/22572b45ebc62e823b34a2c46fa77fd470d2ba607ef780924b51cad3e14958a2.md"
+      },
+      "title": "Vela source registry — 26 November 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "22572b45ebc62e823b34a2c46fa77fd470d2ba607ef780924b51cad3e14958a2",
+      "ingested_at": "2026-11-26",
+      "retrieved_at": "2026-11-26",
+      "refresh_due": "2026-12-26",
+      "pages": [
+        "wiki/sources/Source registry — 26 November 2026.md"
+      ],
+      "independence_key": "vela-source-registry",
+      "supersedes": null
+    },
+    "src-20466d2c1a2ace798f60": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://x.com/elonmusk/status/2124458557525397780"
+      },
+      "title": "Elon Musk, Reality View architecture disclosure",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "x.com",
+      "supersedes": null
+    },
+    "src-26ca9e15f9dd54d006de": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.32820"
+      },
+      "title": "Park et al., “Residual Guidance for Real-Time Interactive Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-291f750aaa1a6d37a7e1": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2401.01339"
+      },
+      "title": "Yan et al., “Street Gaussians: Modeling Dynamic Urban Scenes with Gaussian Splatting”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-3ded025768a873a4466f": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://wayve.ai/thinking/gaia-4/"
+      },
+      "title": "Wayve, “GAIA-4: Multimodal World Models Powering Closed-Loop Simulation for Safe and Scalable Autonomy”",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "wayve.ai",
+      "supersedes": null
+    },
+    "src-4169f71989d695fe4819": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2510.24734"
+      },
+      "title": "Hou et al., “DrivingScene: A Multi-Task Online Feed-Forward 3D Gaussian Splatting Method for Dynamic Driving Scenes”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-47d001e06c63156feeb1": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://developer.nvidia.com/blog/develop-physical-ai-reasoning-world-and-action-models-with-nvidia-cosmos-3/"
+      },
+      "title": "NVIDIA, “Develop Physical AI Reasoning, World, and Action Models with NVIDIA Cosmos 3”",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "developer.nvidia.com",
+      "supersedes": null
+    },
+    "src-4834b0003eb53ee71703": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2511.00062"
+      },
+      "title": "NVIDIA, “World Simulation with Video Foundation Models for Physical AI” (Cosmos-Predict2.5 / Transfer2.5)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-48a54f8c45025680b02d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://github.com/R44VC0RP/dashsplat"
+      },
+      "title": "R44VC0RP/dashsplat",
+      "content_kind": "code",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "github.com",
+      "supersedes": null
+    },
+    "src-4eb878864071f470c217": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.33268"
+      },
+      "title": "Wu et al., “JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-5928a003fa29cc72e946": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.22880"
+      },
+      "title": "Wang et al., “Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-65ce21da8b25483662fa": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.33650"
+      },
+      "title": "Kang et al., “Linear-Time Online Visual Geometry Transformer with Hybrid Architecture”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-6bab8c213ff0b17a92a2": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://openaccess.thecvf.com/content/CVPR2026F/html/Ge_SurfaceGS_Dynamic_Surface_Gaussian_Splatting_for_Urban_Driving_Scenes_CVPRF_2026_paper.html"
+      },
+      "title": "Ge et al., “SurfaceGS: Dynamic Surface Gaussian Splatting for Urban Driving Scenes”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "openaccess.thecvf.com",
+      "supersedes": null
+    },
+    "src-6e448f62750e5a556fea": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2312.14132"
+      },
+      "title": "Wang et al., “DUSt3R: Geometric 3D Vision Made Easy”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-7014048b5c5ad6e19f6d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2308.04079"
+      },
+      "title": "Kerbl et al., “3D Gaussian Splatting for Real-Time Radiance Field Rendering”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-738dc9a774c433e06e72": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://causvid.github.io/"
+      },
+      "title": "Yin et al., “From Slow Bidirectional to Fast Autoregressive Video Diffusion Models” (CausVid)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "causvid.github.io",
+      "supersedes": null
+    },
+    "src-8c2aa8e15fee021d891e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://github.com/GigaAI-research/DriveDreamer4D"
+      },
+      "title": "Zhao et al., “DriveDreamer4D: World Models Are Effective Data Machines for 4D Driving Scene Representation”",
+      "content_kind": "code",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "github.com",
+      "supersedes": null
+    },
+    "src-8c43a94fb619bb36aeec": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://joonghyuk.com/motionstream-web/"
+      },
+      "title": "Shin et al., “MotionStream: Real-Time Video Generation with Interactive Motion Controls”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "joonghyuk.com",
+      "supersedes": null
+    },
+    "src-8f9d259e9c2c1ddea2d3": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5068/how-teslas-fsd-v15-reality-view-actually-works-video"
+      },
+      "title": "Not a Tesla App, “How Tesla's FSD V15 Reality View Actually Works”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-9378cef80be9be6ebdcb": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://openaccess.thecvf.com/content/CVPR2026/html/Kodaira_StreamDiT_Real-Time_Streaming_Text-to-Video_Generation_CVPR_2026_paper.html"
+      },
+      "title": "Kodaira et al., “StreamDiT: Real-Time Streaming Text-to-Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "openaccess.thecvf.com",
+      "supersedes": null
+    },
+    "src-938eccf090e26cea8992": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://wayve.ai/thinking/gaia-3"
+      },
+      "title": "Wayve, “GAIA-3: Scaling World Models to Power Safety and Evaluation”",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "wayve.ai",
+      "supersedes": null
+    },
+    "src-94e13f86b2f833ac3346": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://self-forcing.github.io/"
+      },
+      "title": "Huang et al., “Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "self-forcing.github.io",
+      "supersedes": null
+    },
+    "src-b731650d95ee390a942b": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2503.20523"
+      },
+      "title": "Russell et al., “GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-b937b3aa05b507598332": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.33591"
+      },
+      "title": "Jiang et al., “VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-c03a5a94475adcc440b2": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5078/improvements-coming-to-fsd-v15-lower-latency-for-reality-view-santa-mode-more"
+      },
+      "title": "Not a Tesla App, “Tesla FSD V15 Improvements Coming”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-c0e2a0530572aef88894": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes"
+      },
+      "title": "Not a Tesla App / TeslaFi, Update 2026.38.6.11 rollout telemetry",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-d04e852e526cfd84bfc1": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://waabi.ai/insights/simulator-realism-the-new-safety-standard-for-the-av-industry"
+      },
+      "title": "Waabi, “Simulator realism: The new safety standard for the AV industry”",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "waabi.ai",
+      "supersedes": null
+    },
+    "src-da8211cc0c38218ed7f7": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://vgg-t.github.io/"
+      },
+      "title": "Wang et al., “VGGT: Visual Geometry Grounded Transformer”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "vgg-t.github.io",
+      "supersedes": null
+    },
+    "src-e58c14995c0427a199ad": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://x.com/Tesla/status/2124222447855743019"
+      },
+      "title": "Tesla, official FSD v15 rollout announcement",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "x.com",
+      "supersedes": null
+    },
+    "src-e878f8b634f862462645": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://huggingface.co/nvidia/Cosmos3-Edge"
+      },
+      "title": "NVIDIA, Cosmos3-Edge model card and on-device post-training blog",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "huggingface.co",
+      "supersedes": null
+    },
+    "src-e92f9cb827f311c43653": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.33467"
+      },
+      "title": "Lu et al., “SplatWAM: Splatting World Action Models for Real-Time 3D Imagination”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-ecd2464d73b56c56b34d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.32042"
+      },
+      "title": "Kang et al. (NVIDIA), “Instant LiDAR: Feed-Forward Gaussian Reconstruction for LiDAR Simulation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-ef364c8d834edbbfad0e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.33255"
+      },
+      "title": "Theocharous et al., “CriticalScenes: Scalable Photorealistic Critical-Scenario Generation for Closed-Loop Driving Adaptation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-f5be4ec01129448ae08b": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2511.07399"
+      },
+      "title": "Feng et al., “StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": null,
+      "retrieved_at": null,
+      "refresh_due": null,
+      "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-f5fc6aa0122a425b1208": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/00ffc5172711774a7d3eb3c6e7dca5ee9d57764b1454a3a9974e9f91f2df0445.md"
+      },
+      "title": "Vela notebook — SOTA snapshot 26 November 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "00ffc5172711774a7d3eb3c6e7dca5ee9d57764b1454a3a9974e9f91f2df0445",
+      "ingested_at": "2026-11-26",
+      "retrieved_at": "2026-11-26",
+      "refresh_due": "2026-12-26",
+      "pages": [
+        "wiki/sources/Vela notebook — baseline 26 November 2026.md"
+      ],
+      "independence_key": "vela-notebook",
+      "supersedes": null
+    }
+  }
+}

@@ -1,0 +1,36 @@
+---
+type: meta
+title: Wiki Index
+status: evergreen
+created: 2026-11-26
+updated: 2026-11-26
+tags:
+  - meta
+  - index
+aliases: []
+---
+
+# Wiki Index
+
+Start with [[wiki/overview|Vault overview]]. See [[wiki/hot|Recent context]] and [[wiki/log|Operation history]] for completed work.
+
+## Sources
+
+- [[wiki/sources/Vela notebook — baseline 26 November 2026|Vela notebook — baseline 26 November 2026]]
+- [[wiki/sources/Source registry — 26 November 2026|Source registry — 26 November 2026]]
+
+## Concepts
+
+- [[wiki/concepts/Reality View|Reality View]]
+- [[wiki/concepts/Driving world models|Driving world models]]
+
+## Entities
+
+- [[wiki/entities/Tesla|Tesla]]
+- [[wiki/entities/NVIDIA|NVIDIA]]
+- [[wiki/entities/Wayve|Wayve]]
+
+## Questions
+
+- [[wiki/questions/Is Reality View a perception readout|Is Reality View a perception readout]]
+- [[wiki/questions/What blocks real-time on-car world simulation|What blocks real-time on-car world simulation]]
