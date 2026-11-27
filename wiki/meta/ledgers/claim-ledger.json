@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.claim-ledger.v1",
-  "generated_at": "2026-11-26T22:10:00Z",
+  "generated_at": "2026-11-27T12:33:05Z",
   "claims": {
     "clm-001": {
       "text": "Tesla's FSD v15 Reality View uses a ~1B-parameter conditional mean-flow renderer that shares UVE features with the ~3B driving-action model.",
@@ -52,7 +52,7 @@
         "anchor": null
       },
       "reviewed_at": "2026-11-26",
-      "notes": "Inference from the disclosed generative architecture plus independent analysis; no Tesla statement settles it.",
+      "notes": "Inference from the disclosed generative architecture plus independent analysis. The 27 Nov release-note wording (V27-01) strengthens a generated/substitutive display reading but does not settle internal perception semantics; generated output and replacement of an explicit overlay are compatible.",
       "supersedes": null,
       "evidence": [
         {
@@ -69,6 +69,16 @@
           "source_id": "src-07dd3dc6e039f533ede2",
           "relation": "supports",
           "locator": null
+        },
+        {
+          "source_id": "src-c0e2a0530572aef88894",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-93e060116ae2868acbc9",
+          "relation": "context",
+          "locator": null
         }
       ]
     },
@@ -82,7 +92,7 @@
         "anchor": null
       },
       "reviewed_at": "2026-11-26",
-      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped.",
+      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped. V27-02 adds an owner-reported ~0.5 s lag, not an independent input-to-display benchmark.",
       "supersedes": null,
       "evidence": [
         {
@@ -92,6 +102,11 @@
         },
         {
           "source_id": "src-c03a5a94475adcc440b2",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-93e060116ae2868acbc9",
           "relation": "context",
           "locator": null
         }
@@ -314,6 +329,76 @@
           "source_id": "src-07dd3dc6e039f533ede2",
           "relation": "supports",
           "locator": null
+        }
+      ]
+    },
+    "clm-014": {
+      "text": "Tesla's FSD v15.0.1 release notes, as reproduced by Not a Tesla App, state that Reality View replaces ‘all of the explicit model signals’ with a single end-to-end generated visualization using less total compute; this provisionally supports replacement of the previous explicit display layer, but ‘all’ and ‘explicit model signals’ are undefined.",
+      "risk": "high",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Reality View.md",
+        "anchor": "Release-note wording and the unresolved scope"
+      },
+      "reviewed_at": "2026-11-27",
+      "notes": "C1 is load-bearing but based on a press reproduction of the release notes, not an independently captured in-car original. It does not refute clm-003's generated-output reading; it challenges any inference that the generated view is merely additive. A surviving legacy vector object/lane element would contest replacement; a Tesla definition of ‘all’ would settle scope.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-c0e2a0530572aef88894",
+          "relation": "supports",
+          "locator": "release notes 2026.38.6.11 / FSD v15.0.1"
+        },
+        {
+          "source_id": "src-93e060116ae2868acbc9",
+          "relation": "context",
+          "locator": "owner video and report"
+        }
+      ]
+    },
+    "clm-015": {
+      "text": "Training native 4D Gaussians directly on fisheye/wide-angle footage with ray-based rasterization improves reconstruction over undistorting first, by 3.0–8.1 dB PSNR on a synthetic 170° fisheye camera, at about the per-step cost of standard projection.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": "27 November frontier additions"
+      },
+      "reviewed_at": "2026-11-27",
+      "notes": "C2 is a single author-reported preprint result; the headline is synthetic fisheye. No code was run and no independent real-footage reproduction was performed.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-0f8a6b5f56ac240e181f",
+          "relation": "supports",
+          "locator": "abstract and reported results"
+        }
+      ]
+    },
+    "clm-016": {
+      "text": "OnCue generates occluded encounters that meet requested exposure and reference-contact times within ±0.2 s in 90.1–96.6% of valid trajectories, matches the requested reaction window in 92.8% of shared vehicle requests versus ≤42.1% for adapted adversarial generators, and changes closed-loop planner outcomes — but the direction depends on the planner.",
+      "risk": "high",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": "27 November frontier additions"
+      },
+      "reviewed_at": "2026-11-27",
+      "notes": "C3 has moderate support for the author-reported timing metric and low support for transfer. Single preprint; no independent run. Direction depends on planner, so temporal control is not itself evidence of improved safety.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-e794b41db87c267ef9b8",
+          "relation": "supports",
+          "locator": "reported timing and planner results"
+        },
+        {
+          "source_id": "src-ef364c8d834edbbfad0e",
+          "relation": "context",
+          "locator": "CriticalScenes planner-transfer context"
         }
       ]
     }

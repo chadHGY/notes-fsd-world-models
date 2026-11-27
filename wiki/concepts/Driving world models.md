@@ -3,7 +3,7 @@ type: concept
 title: Driving world models
 status: developing
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-27
 tags:
   - concept
   - world-models
@@ -25,4 +25,11 @@ No reviewed public system demonstrates all four properties at once: real-time, o
 
 **Reconstruction as training data:** CriticalScenes edits reconstructed scenes to create collision-course scenarios. It cut SparseDrive's NeuroNCAP collision rate from 52.7% to 28.2%, but UniAD barely moved (66.7% to 65.2%) — realistic generated data alone does not guarantee closed-loop safety transfer.
 
-Source: [[Vela notebook — baseline 26 November 2026]]. Related: [[NVIDIA]], [[Wayve]].
+## 27 November frontier additions
+
+- **Camera-native 4D reconstruction (C2 / `clm-015`, provisional).** AnyCam4D trains native 4D Gaussians on original fisheye/wide-angle footage with ray-based rasterization. It reports +3.0–8.1 dB PSNR on a synthetic 170° fisheye camera over undistort-then-project pipelines, at about standard projection's per-step cost (V27-04; 25 Nov 2026, accessed 27 Nov 2026). The headline is author-reported and synthetic; real-driving transfer is not established.
+- **Cheaper dynamic updates at the edge.** CueSplat reports 6.74× speedup on Jetson AGX Orin and 8.15× on Orin NX across four 4DGS methods, with ≤0.16 dB PSNR loss (V27-05; v2 25 Nov 2026, accessed 27 Nov 2026). This is a promising edge-inference direction, not an on-car automotive qualification.
+- **Temporal control for occlusion tests (C3 / `clm-016`, provisional).** OnCue reports requested exposure/contact timing within ±0.2 s for 90.1–96.6% of valid trajectories and a 92.8% reaction-window match versus ≤42.1% for adapted adversarial generators. It changes closed-loop planner outcomes, but the direction depends on the planner (V27-08; 24 Nov 2026, accessed 27 Nov 2026). Timing control is not itself a safety gain.
+- **Also logged, no canonical claim.** Embodied-VGGT reports long-sequence geometry gains (V27-06); GeoTex reports a compact 2.33M-parameter occupancy forecaster (V27-07); Neural Rendering Compiler reports model-specific controllability gains (V27-09). All were accessed 27 Nov 2026 and remain unreviewed author reports.
+
+Source: [[Vela scout drop — 27 November 2026]]; baseline [[Vela notebook — baseline 26 November 2026]]. Related: [[NVIDIA]], [[Wayve]], [[Reality View]].

@@ -3,7 +3,7 @@ type: meta
 title: Wiki Index
 status: evergreen
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-27
 tags:
   - meta
   - index
@@ -16,6 +16,7 @@ Start with [[wiki/overview|Vault overview]]. See [[wiki/hot|Recent context]] and
 
 ## Sources
 
+- [[wiki/sources/Vela scout drop — 27 November 2026|Vela scout drop — 27 November 2026]]
 - [[wiki/sources/Vela notebook — baseline 26 November 2026|Vela notebook — baseline 26 November 2026]]
 - [[wiki/sources/Source registry — 26 November 2026|Source registry — 26 November 2026]]
 

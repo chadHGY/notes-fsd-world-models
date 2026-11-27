@@ -1,7 +1,26 @@
 {
   "schema": "claude-obsidian.source-ledger.v1",
-  "generated_at": "2026-11-26T22:10:00Z",
+  "generated_at": "2026-11-27T12:33:05Z",
   "sources": {
+    "src-074f53db663a595464fa": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/d777e9c89fb3fda548889ea97ffeb6820808d9e422ac1efed2fc26973066d4a1.md"
+      },
+      "title": "V27 — Vela scout drop — 27 November 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "d777e9c89fb3fda548889ea97ffeb6820808d9e422ac1efed2fc26973066d4a1",
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md"
+      ],
+      "independence_key": "vela-scout-drop-2026-11-27",
+      "supersedes": null
+    },
     "src-07dd3dc6e039f533ede2": {
       "origin": {
         "kind": "url",
@@ -36,6 +55,26 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-0f8a6b5f56ac240e181f": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.34223"
+      },
+      "title": "V27-04 — Kirch et al., “AnyCam4D: Ray-Based 4D Gaussian Rendering for Arbitrary Camera Models”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md",
+        "wiki/concepts/Driving world models.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
     "src-12ae29e3372c80528fd3": {
       "origin": {
         "kind": "url",
@@ -67,6 +106,26 @@
       "retrieved_at": null,
       "refresh_due": null,
       "pages": [],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-13003bc7ac5659351a18": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.33964"
+      },
+      "title": "V27-06 — Han et al., “Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md",
+        "wiki/concepts/Driving world models.md"
+      ],
       "independence_key": "arxiv.org",
       "supersedes": null
     },
@@ -189,6 +248,26 @@
       "refresh_due": null,
       "pages": [],
       "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-35742dce224ad47b7290": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5066/tesla-confirms-its-next-gen-fsd-computer-ai45-will-now-include-less-ram-than-planned"
+      },
+      "title": "V27-03 — Not a Tesla App, “Tesla Confirms Its Next-Gen FSD Computer (AI4.5)…”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md",
+        "wiki/entities/Tesla.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
       "supersedes": null
     },
     "src-3ded025768a873a4466f": {
@@ -480,6 +559,27 @@
       "independence_key": "wayve.ai",
       "supersedes": null
     },
+    "src-93e060116ae2868acbc9": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras"
+      },
+      "title": "V27-02 — Not a Tesla App, “Tesla FSD V15 Rolls Out to Model Ys Without Front Bumper Cameras”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
     "src-94e13f86b2f833ac3346": {
       "origin": {
         "kind": "url",
@@ -495,6 +595,46 @@
       "refresh_due": null,
       "pages": [],
       "independence_key": "self-forcing.github.io",
+      "supersedes": null
+    },
+    "src-955dcf9ff4c5b4467713": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.34680"
+      },
+      "title": "V27-09 — Zhu et al., “Neural Rendering Compiler: Generative Video Models as Programmable Renderers”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md",
+        "wiki/concepts/Driving world models.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-ac260c8621f51df802c0": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.22095"
+      },
+      "title": "V27-05 — Tang et al., “CueSplat: Learning to Schedule Sparse Deformation for Dynamic Gaussian Splatting on Edge Devices”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md",
+        "wiki/concepts/Driving world models.md"
+      ],
+      "independence_key": "arxiv.org",
       "supersedes": null
     },
     "src-b731650d95ee390a942b": {
@@ -553,15 +693,19 @@
         "kind": "url",
         "locator": "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes"
       },
-      "title": "Not a Tesla App / TeslaFi, Update 2026.38.6.11 rollout telemetry",
+      "title": "V27-01 — Not a Tesla App, “Tesla release notes 2026.38.6.11 (FSD v15.0.1)” / TeslaFi rollout telemetry",
       "content_kind": "webpage",
       "authority": "secondary",
       "review_status": "unreviewed",
       "content_sha256": null,
-      "ingested_at": null,
-      "retrieved_at": null,
-      "refresh_due": null,
-      "pages": [],
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md"
+      ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
     },
@@ -599,6 +743,26 @@
       "independence_key": "vgg-t.github.io",
       "supersedes": null
     },
+    "src-dd45a2e1a181ef3fbb25": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.33693"
+      },
+      "title": "V27-07 — Guo et al., “GeoTex: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md",
+        "wiki/concepts/Driving world models.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
     "src-e58c14995c0427a199ad": {
       "origin": {
         "kind": "url",
@@ -614,6 +778,26 @@
       "refresh_due": null,
       "pages": [],
       "independence_key": "x.com",
+      "supersedes": null
+    },
+    "src-e794b41db87c267ef9b8": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.33439"
+      },
+      "title": "V27-08 — Ma et al., “OnCue: Generating Safety-Critical Driving Scenarios under Occlusion with Temporal Control”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md",
+        "wiki/concepts/Driving world models.md"
+      ],
+      "independence_key": "arxiv.org",
       "supersedes": null
     },
     "src-e878f8b634f862462645": {

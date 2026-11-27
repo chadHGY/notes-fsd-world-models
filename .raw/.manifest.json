@@ -1,6 +1,13 @@
 {
   "address_map": {},
   "description": "Ingest delta tracker. Source payloads are create-only.",
-  "sources": {},
+  "sources": {
+    ".raw/captured/d777e9c89fb3fda548889ea97ffeb6820808d9e422ac1efed2fc26973066d4a1.md": {
+      "hash": "d777e9c89fb3fda548889ea97ffeb6820808d9e422ac1efed2fc26973066d4a1",
+      "pages_created": [
+        "wiki/sources/Vela scout drop — 27 November 2026.md"
+      ]
+    }
+  },
   "version": 1
 }

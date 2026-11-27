@@ -3,7 +3,7 @@ type: meta
 title: Wiki Log
 status: evergreen
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-27
 tags:
   - meta
   - log
@@ -15,6 +15,14 @@ aliases: []
 Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
+
+## [2026-11-27] ingest | Vela V27 scout drop
+
+- Operation: `ingest-vela-v27-20261127`
+- Inputs: `inbox/vela-2026-11-27.md`, captured unchanged under `.raw/captured/`; nine V27 URL records represented in the source ledger.
+- Result: source ledger 42 → 51 (V27-01 updated in place, V27-02–V27-09 added, captured drop added); claim ledger 13 → 16 with C1–C3 provisional.
+- Pages: updated Reality View, Tesla, Driving world models, overview, index and hot cache; added the V27 source page.
+- Caveat: underlying URLs were not independently reopened and no reported code was run. Draco's review was absent from the inbox, so the challenge remains pending.
 
 ## [2026-11-26] ingest | Vela notebook baseline
 
