@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.source-ledger.v1",
-  "generated_at": "2026-11-27T12:33:05Z",
+  "generated_at": "2026-11-27T12:39:26Z",
   "sources": {
     "src-074f53db663a595464fa": {
       "origin": {
@@ -29,12 +29,17 @@
       "title": "TESLARATI, “Tesla Full Self-Driving v15: Reality View review, new features explained”",
       "content_kind": "webpage",
       "authority": "secondary",
-      "review_status": "unreviewed",
+      "review_status": "active",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": null,
-      "refresh_due": null,
-      "pages": [],
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/questions/Is Reality View a perception readout.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Draco challenge — 27 November 2026.md"
+      ],
       "independence_key": "www.teslarati.com",
       "supersedes": null
     },
@@ -46,12 +51,15 @@
       "title": "NVIDIA, “Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation”",
       "content_kind": "document",
       "authority": "primary",
-      "review_status": "unreviewed",
+      "review_status": "active",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": null,
-      "refresh_due": null,
-      "pages": [],
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/entities/NVIDIA.md",
+        "wiki/sources/Draco challenge — 27 November 2026.md"
+      ],
       "independence_key": "arxiv.org",
       "supersedes": null
     },
@@ -207,12 +215,16 @@
       "title": "Elon Musk, Reality View architecture disclosure",
       "content_kind": "webpage",
       "authority": "official",
-      "review_status": "unreviewed",
+      "review_status": "active",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": null,
-      "refresh_due": null,
-      "pages": [],
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/entities/Tesla.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/sources/Draco challenge — 27 November 2026.md"
+      ],
       "independence_key": "x.com",
       "supersedes": null
     },
@@ -516,12 +528,16 @@
       "title": "Not a Tesla App, “How Tesla's FSD V15 Reality View Actually Works”",
       "content_kind": "webpage",
       "authority": "secondary",
-      "review_status": "unreviewed",
+      "review_status": "active",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": null,
-      "refresh_due": null,
-      "pages": [],
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/questions/Is Reality View a perception readout.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/sources/Draco challenge — 27 November 2026.md"
+      ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
     },
@@ -679,12 +695,15 @@
       "title": "Not a Tesla App, “Tesla FSD V15 Improvements Coming”",
       "content_kind": "webpage",
       "authority": "secondary",
-      "review_status": "unreviewed",
+      "review_status": "active",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": null,
-      "refresh_due": null,
-      "pages": [],
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Draco challenge — 27 November 2026.md"
+      ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
     },
@@ -696,7 +715,7 @@
       "title": "V27-01 — Not a Tesla App, “Tesla release notes 2026.38.6.11 (FSD v15.0.1)” / TeslaFi rollout telemetry",
       "content_kind": "webpage",
       "authority": "secondary",
-      "review_status": "unreviewed",
+      "review_status": "active",
       "content_sha256": null,
       "ingested_at": "2026-11-27",
       "retrieved_at": "2026-11-27",
@@ -704,7 +723,8 @@
       "pages": [
         "wiki/sources/Vela scout drop — 27 November 2026.md",
         "wiki/concepts/Reality View.md",
-        "wiki/entities/Tesla.md"
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Draco challenge — 27 November 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -761,6 +781,25 @@
         "wiki/concepts/Driving world models.md"
       ],
       "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-df38f0c3e4c795456e8f": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/54fa3b90f32f51d501749c3a80249f8467db1cf319fba0da3863f9a054332d67.md"
+      },
+      "title": "D27 — Draco challenge review — 27 November 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "54fa3b90f32f51d501749c3a80249f8467db1cf319fba0da3863f9a054332d67",
+      "ingested_at": "2026-11-27",
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/sources/Draco challenge — 27 November 2026.md"
+      ],
+      "independence_key": "draco-challenge-2026-11-27",
       "supersedes": null
     },
     "src-e58c14995c0427a199ad": {
@@ -842,12 +881,15 @@
       "title": "Kang et al. (NVIDIA), “Instant LiDAR: Feed-Forward Gaussian Reconstruction for LiDAR Simulation”",
       "content_kind": "document",
       "authority": "primary",
-      "review_status": "unreviewed",
+      "review_status": "active",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": null,
-      "refresh_due": null,
-      "pages": [],
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/entities/NVIDIA.md",
+        "wiki/sources/Draco challenge — 27 November 2026.md"
+      ],
       "independence_key": "arxiv.org",
       "supersedes": null
     },
@@ -859,12 +901,15 @@
       "title": "Theocharous et al., “CriticalScenes: Scalable Photorealistic Critical-Scenario Generation for Closed-Loop Driving Adaptation”",
       "content_kind": "document",
       "authority": "primary",
-      "review_status": "unreviewed",
+      "review_status": "active",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": null,
-      "refresh_due": null,
-      "pages": [],
+      "retrieved_at": "2026-11-27",
+      "refresh_due": "2026-12-27",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Draco challenge — 27 November 2026.md"
+      ],
       "independence_key": "arxiv.org",
       "supersedes": null
     },

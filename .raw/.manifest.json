@@ -2,6 +2,12 @@
   "address_map": {},
   "description": "Ingest delta tracker. Source payloads are create-only.",
   "sources": {
+    ".raw/captured/54fa3b90f32f51d501749c3a80249f8467db1cf319fba0da3863f9a054332d67.md": {
+      "hash": "54fa3b90f32f51d501749c3a80249f8467db1cf319fba0da3863f9a054332d67",
+      "pages_created": [
+        "wiki/sources/Draco challenge — 27 November 2026.md"
+      ]
+    },
     ".raw/captured/d777e9c89fb3fda548889ea97ffeb6820808d9e422ac1efed2fc26973066d4a1.md": {
       "hash": "d777e9c89fb3fda548889ea97ffeb6820808d9e422ac1efed2fc26973066d4a1",
       "pages_created": [

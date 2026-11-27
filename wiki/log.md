@@ -16,6 +16,14 @@ Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
 
+## [2026-11-27] ingest | Draco challenge merge
+
+- Operation: `ingest-draco-challenge-20261127`
+- Inputs: `inbox/draco-review-2026-11-27.md`, captured unchanged under `.raw/captured/` and used as a secondary challenge source.
+- Result: source ledger 51 → 52; claim ledger 16 → 20. Superseded and deprecated `clm-002`, `clm-007`, `clm-012`; added replacements `clm-017`–`clm-019` and shipped-compute claim `clm-020`.
+- C1: remains provisional with Draco's verdict recorded. Underlying claim evidence still points to the original URLs.
+- Caveat: Draco fetched eight underlying URLs on 27 Nov; Lyra did not independently re-fetch them in this operation. Vela's C2/C3 were not assessed by Draco.
+
 ## [2026-11-27] transaction | Correct V27 hot-cache label
 
 - Operation: `fix-v27-hot-cache-20261127`

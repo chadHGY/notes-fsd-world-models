@@ -39,6 +39,6 @@ V27-01 updates the existing ledger record for the same release-notes URL rather 
 - **C2 → `clm-015`, provisional, low confidence.** AnyCam4D's +3.0–8.1 dB headline is on synthetic 170° fisheye footage; no independent real-driving reproduction.
 - **C3 → `clm-016`, provisional, low confidence, high risk.** OnCue's timing metrics are author-reported; planner transfer is direction-dependent and not independently reproduced.
 
-Draco's review was absent from `inbox/` at the single pre-merge check. The challenge is **pending**; no Draco position has been inferred or merged.
+At the initial pre-merge check, Draco's review was absent and the challenge was pending. **Challenge update:** his review arrived later and was merged in `ingest-draco-challenge-20261127`; see [[Draco challenge — 27 November 2026]]. The initial ingest's ‘unreviewed’ labels above describe that earlier operation, not the later re-review.
 
 Start with [[overview|Vault overview]] and [[Reality View]]. Baseline: [[Vela notebook — baseline 26 November 2026]].

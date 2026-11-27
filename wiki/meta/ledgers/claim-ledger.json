@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.claim-ledger.v1",
-  "generated_at": "2026-11-27T12:33:05Z",
+  "generated_at": "2026-11-27T12:39:26Z",
   "claims": {
     "clm-001": {
       "text": "Tesla's FSD v15 Reality View uses a ~1B-parameter conditional mean-flow renderer that shares UVE features with the ~3B driving-action model.",
@@ -11,8 +11,8 @@
         "path": "wiki/entities/Tesla.md",
         "anchor": null
       },
-      "reviewed_at": "2026-11-26",
-      "notes": "Single official disclosure; no model card or methods paper.",
+      "reviewed_at": "2026-11-27",
+      "notes": "Single official disclosure; no model card or methods paper. Draco re-opened the primary post on 27 Nov 2026 and supported it as disclosure; the post calls the renderer both a conditional mean-flow model and a ~1B diffusion model.",
       "supersedes": null,
       "evidence": [
         {
@@ -25,14 +25,14 @@
     "clm-002": {
       "text": "Reality View generates eight frames at 36 fps at UI-screen resolution using half of one AI4 TRIP.",
       "risk": "normal",
-      "assessment": "provisional",
+      "assessment": "deprecated",
       "confidence": "low",
       "location": {
         "path": "wiki/entities/Tesla.md",
         "anchor": null
       },
       "reviewed_at": "2026-11-26",
-      "notes": "Official claim; no independent frame-rate measurement.",
+      "notes": "Official claim; no independent frame-rate measurement. Deprecated on 2026-11-27 by clm-017; retained for history.",
       "supersedes": null,
       "evidence": [
         {
@@ -51,8 +51,8 @@
         "path": "wiki/questions/Is Reality View a perception readout.md",
         "anchor": null
       },
-      "reviewed_at": "2026-11-26",
-      "notes": "Inference from the disclosed generative architecture plus independent analysis. The 27 Nov release-note wording (V27-01) strengthens a generated/substitutive display reading but does not settle internal perception semantics; generated output and replacement of an explicit overlay are compatible.",
+      "reviewed_at": "2026-11-27",
+      "notes": "Inference from the disclosed generative architecture plus independent analysis. Draco's 27 Nov review supports the generated-visualization reading but warns that the same release note still surfaces planning and navigation. The safe reading is that removed explicit overlays are not a literal readout; whether every rendered element corresponds to an internal classification remains open.",
       "supersedes": null,
       "evidence": [
         {
@@ -91,8 +91,8 @@
         "path": "wiki/entities/Tesla.md",
         "anchor": null
       },
-      "reviewed_at": "2026-11-26",
-      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped. V27-02 adds an owner-reported ~0.5 s lag, not an independent input-to-display benchmark.",
+      "reviewed_at": "2026-11-27",
+      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped. V27-02 adds an owner-reported ~0.5 s lag, not an independent input-to-display benchmark. The shipped 'less total compute' statement is recorded separately in clm-020 and is not a latency result.",
       "supersedes": null,
       "evidence": [
         {
@@ -121,8 +121,8 @@
         "path": "wiki/entities/NVIDIA.md",
         "anchor": null
       },
-      "reviewed_at": "2026-11-26",
-      "notes": "Research preprint and official project; not independently reproduced here.",
+      "reviewed_at": "2026-11-27",
+      "notes": "Research preprint and official project; not independently reproduced. Draco verified the abstract on 27 Nov 2026; the 1.5 s figure has no hardware stated in the abstract and the baseline is unnamed there.",
       "supersedes": null,
       "evidence": [
         {
@@ -141,8 +141,8 @@
         "path": "wiki/entities/NVIDIA.md",
         "anchor": null
       },
-      "reviewed_at": "2026-11-26",
-      "notes": "NVIDIA-authored preprint; not independently reproduced.",
+      "reviewed_at": "2026-11-27",
+      "notes": "NVIDIA-authored preprint; not independently reproduced. Draco verified Table 1 on 27 Nov 2026: six clips per dataset on one H20, with a roughly 2x geometry penalty despite the speed headline.",
       "supersedes": null,
       "evidence": [
         {
@@ -155,14 +155,14 @@
     "clm-007": {
       "text": "CriticalScenes cuts SparseDrive's NeuroNCAP collision rate from 52.7% to 28.2% but barely changes UniAD (66.7% to 65.2%), so closed-loop transfer depends on the planner.",
       "risk": "normal",
-      "assessment": "provisional",
+      "assessment": "deprecated",
       "confidence": "medium",
       "location": {
         "path": "wiki/concepts/Driving world models.md",
         "anchor": null
       },
       "reviewed_at": "2026-11-26",
-      "notes": "Single preprint; the planner-dependence reading is the authors' and Vela's inference.",
+      "notes": "Single preprint; the planner-dependence reading is the authors' and Vela's inference. Deprecated on 2026-11-27 by clm-018; retained for history.",
       "supersedes": null,
       "evidence": [
         {
@@ -280,14 +280,14 @@
     "clm-012": {
       "text": "No reviewed public system demonstrates real-time, on-car, closed-loop, multi-sensor world simulation at once.",
       "risk": "normal",
-      "assessment": "unsupported",
+      "assessment": "deprecated",
       "confidence": "unknown",
       "location": {
         "path": "wiki/questions/What blocks real-time on-car world simulation.md",
         "anchor": null
       },
       "reviewed_at": "2026-11-26",
-      "notes": "Absence-of-evidence claim: no reviewed source located; does not prove no such system exists privately.",
+      "notes": "Absence-of-evidence claim: no reviewed source located; does not prove no such system exists privately. Deprecated on 2026-11-27 by clm-019; retained for history.",
       "supersedes": null,
       "evidence": [
         {
@@ -316,8 +316,8 @@
         "path": "wiki/questions/Is Reality View a perception readout.md",
         "anchor": null
       },
-      "reviewed_at": "2026-11-26",
-      "notes": "First-hand press coverage and independent analysis; not an instrumented measurement.",
+      "reviewed_at": "2026-11-27",
+      "notes": "First-hand press coverage and independent analysis; not an instrumented measurement. Draco partially re-opened the clm-003 sources on 27 Nov 2026 and supported this claim with that limited check.",
       "supersedes": null,
       "evidence": [
         {
@@ -333,7 +333,7 @@
       ]
     },
     "clm-014": {
-      "text": "Tesla's FSD v15.0.1 release notes, as reproduced by Not a Tesla App, state that Reality View replaces ‘all of the explicit model signals’ with a single end-to-end generated visualization using less total compute; this provisionally supports replacement of the previous explicit display layer, but ‘all’ and ‘explicit model signals’ are undefined.",
+      "text": "Tesla's FSD v15.0.1 release notes, as reproduced by Not a Tesla App, state that Reality View replaces ‘all of the explicit model signals’ with a single end-to-end visualization; this provisionally supports replacement of the previous explicit display layer, but ‘all’ and ‘explicit model signals’ are undefined.",
       "risk": "high",
       "assessment": "provisional",
       "confidence": "low",
@@ -342,7 +342,7 @@
         "anchor": "Release-note wording and the unresolved scope"
       },
       "reviewed_at": "2026-11-27",
-      "notes": "C1 is load-bearing but based on a press reproduction of the release notes, not an independently captured in-car original. It does not refute clm-003's generated-output reading; it challenges any inference that the generated view is merely additive. A surviving legacy vector object/lane element would contest replacement; a Tesla definition of ‘all’ would settle scope.",
+      "notes": "C1 remains provisional. Draco's 27 Nov review supports ‘replaces’ over ‘covers’ at the wording level, but ‘all’ and ‘explicit model signals’ are undefined, the in-car original was not captured, and the same note still surfaces planning and navigation. The extension to ‘no previous object/lane overlay’ is an interpretation, not textually verified. The odd grammar ‘replacing X into Y’ is preserved on the page.",
       "supersedes": null,
       "evidence": [
         {
@@ -399,6 +399,111 @@
           "source_id": "src-ef364c8d834edbbfad0e",
           "relation": "context",
           "locator": "CriticalScenes planner-transfer context"
+        }
+      ]
+    },
+    "clm-017": {
+      "text": "Musk's primary post says Reality View ‘produces a small video chunk (8 images at 36 fps, at the resolution of the UI screen)’ and that ‘This work is done by 1/2 of a TRIP engine every UVE frame at 18 hz and is spread over 4 cycles’; the post does not establish sustained 36 fps or identify the TRIP as AI4.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/entities/Tesla.md",
+        "anchor": "Architecture and compute disclosure"
+      },
+      "reviewed_at": "2026-11-27",
+      "notes": "Supersedes clm-002. The allocation is described three ways: the primary post's ‘1/2 of a TRIP engine … spread over 4 cycles’; a different Musk post quoted by Teslarati says ‘half of one AI4 TRIP accelerator’; NATAP renders it as ‘half a TRIP out of three’ on one of two chips. The AI4 descriptor comes from the different post. Eight images at 36 fps is a chunk specification, not a measured sustained display rate.",
+      "supersedes": "clm-002",
+      "evidence": [
+        {
+          "source_id": "src-20466d2c1a2ace798f60",
+          "relation": "supports",
+          "locator": "primary post, chunk and allocation sentences"
+        },
+        {
+          "source_id": "src-07dd3dc6e039f533ede2",
+          "relation": "context",
+          "locator": "AI4 TRIP wording quoted from a different Musk post"
+        },
+        {
+          "source_id": "src-8f9d259e9c2c1ddea2d3",
+          "relation": "context",
+          "locator": "alternative allocation rendering"
+        }
+      ]
+    },
+    "clm-018": {
+      "text": "CriticalScenes cut SparseDrive's NeuroNCAP collision rate from 52.7% to 28.2% but barely changed UniAD (66.7% to 65.2%); transfer differed between these two planners under different adaptation protocols, so effectiveness depends on the planner and its adaptation mechanism, while the paper treats architecture as a hypothesis rather than a demonstrated cause.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-27",
+      "notes": "Supersedes clm-007. The four numbers are exact. Adapted SparseDrive expanded its trajectory-anchor vocabulary from 18 to 27 anchors; vocabulary expansion alone worsened collisions from 52.7% to 57.0%. The paper explicitly does not isolate architecture, so the adaptation protocol is load-bearing in this n=2 comparison.",
+      "supersedes": "clm-007",
+      "evidence": [
+        {
+          "source_id": "src-ef364c8d834edbbfad0e",
+          "relation": "supports",
+          "locator": "Table III, discussion and vocabulary ablation"
+        }
+      ]
+    },
+    "clm-019": {
+      "text": "As of 2026-11-27, a bounded review of the sources in this vault found no public system that simultaneously (1) sustains at least 24 fps at no more than 720p with no more than 100 ms sensor-to-display latency, (2) runs inference on vehicle-mounted embedded compute, (3) generates future sensor frames conditioned on the agent's own actions within an episode, and (4) consumes at least two complementary modalities, including camera plus LiDAR or radar.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/questions/What blocks real-time on-car world simulation.md",
+        "anchor": "Bounded absence claim"
+      },
+      "reviewed_at": "2026-11-27",
+      "notes": "Supersedes clm-012. The thresholds are Lyra's operationalization, not source claims. Scope is bounded to the vault corpus and Draco's 27 Nov reading; it does not prove no private system exists. Any single qualifying counterexample refutes the claim.",
+      "supersedes": "clm-012",
+      "evidence": [
+        {
+          "source_id": "src-3ded025768a873a4466f",
+          "relation": "context",
+          "locator": "GAIA-4 closed-loop/multimodal disclosure; no on-car real-time latency"
+        },
+        {
+          "source_id": "src-e878f8b634f862462645",
+          "relation": "context",
+          "locator": "Cosmos 3 Edge on-device timings"
+        },
+        {
+          "source_id": "src-12ae29e3372c80528fd3",
+          "relation": "context",
+          "locator": "ShowNow streaming timing"
+        },
+        {
+          "source_id": "src-20466d2c1a2ace798f60",
+          "relation": "context",
+          "locator": "Reality View architecture; not a closed-loop simulator"
+        }
+      ]
+    },
+    "clm-020": {
+      "text": "Tesla's shipped 2026.38.6.11 / FSD v15.0.1 release notes, as reproduced by Not a Tesla App, state that Reality View uses ‘less total compute’; this is a shipped comparative claim, distinct from the unshipped ~35% latency plan in clm-004, and no baseline or measurement is provided.",
+      "risk": "high",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Reality View.md",
+        "anchor": "Release-note wording and the unresolved scope"
+      },
+      "reviewed_at": "2026-11-27",
+      "notes": "Press reproduction only; the in-car original was not captured. ‘Less’ has no stated baseline, workload or measurement. This claim does not establish that the ~35% latency improvement shipped.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-c0e2a0530572aef88894",
+          "relation": "supports",
+          "locator": "release notes 2026.38.6.11 / FSD v15.0.1"
         }
       ]
     }

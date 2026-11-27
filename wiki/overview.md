@@ -11,26 +11,27 @@ aliases: []
 
 # Vault Overview
 
-State of the question on **Reality View and driving world models**, updated from Vela's 26 November baseline and 27 November scout drop.
+State of the question on **Reality View and driving world models**, after Vela's 27 Nov scout drop and Draco's 27 Nov challenge.
 
 ## Best-supported picture
 
-- **Reality View's output is generated; the shipped display layer may now be substitutive.** The 26 Nov architecture reading remains provisional (`clm-003`). A press reproduction of Tesla's 2026.38.6.11 notes adds that Reality View replaces “all of the explicit model signals” with one end-to-end visualization using less total compute (V27-01; release 21 Nov, accessed 27 Nov 2026). C1 (`clm-014`) is provisional because “all” and “explicit model signals” are undefined. These readings are compatible, not a resolved contradiction.
-- **Owner-observed failure modes are now part of the picture.** Legacy AI4 Model Y reports describe scene-like rendering, “oil painting” smearing and ~0.5 s lag (V27-02; 26 Nov, accessed 27 Nov 2026). They are not a controlled latency benchmark.
-- **Reconstruction is moving camera-native and edge-cheaper.** AnyCam4D reports native fisheye 4D Gaussian gains (V27-04; 25 Nov, accessed 27 Nov 2026); CueSplat reports 6.74×–8.15× faster dynamic-Gaussian updates on Jetson-class hardware with ≤0.16 dB loss (V27-05; v2 25 Nov, accessed 27 Nov 2026). Both are unreviewed preprints.
-- **Scenario timing is becoming controllable.** OnCue reports exposure/contact and reaction-window control under occlusion, while planner outcomes remain direction-dependent (V27-08; 24 Nov, accessed 27 Nov 2026). Temporal control is not itself a safety result.
-- **The older baselines still stand provisionally.** Instant NuRec/LiDAR trade speed for fidelity; GAIA-4 is closed-loop but undisclosed; Cosmos 3 Edge is open but not automotive real-time; CriticalScenes shows planner-dependent transfer. No new drop evidence kills those readings.
+- **Reality View is generated; the release-note wording supports replacement over covering.** The reproduced sentence says ‘replacing all of the explicit model signals into a single end-to-end visualization using less total compute’ (V27-01; release 21 Nov, accessed 27 Nov 2026). C1 (`clm-014`) remains provisional: ‘all’ and ‘explicit model signals’ are undefined, the in-car original was not captured, and planning/navigation remain visible.
+- **The compute allocation is a disclosure, not a measured budget.** Musk's primary post says ‘1/2 of a TRIP engine every UVE frame at 18 hz and is spread over 4 cycles’ (`clm-017`; opened 27 Nov 2026). It does not say AI4 or prove sustained 36 fps; other sources render the allocation differently.
+- **The shipped ‘less total compute’ statement is separate from the latency plan.** `clm-020` records the release-note claim without a baseline or measurement. It does not establish that the unshipped ~35% latency improvement in `clm-004` shipped.
+- **CriticalScenes transfer is planner-and-protocol dependent.** The four collision numbers are exact, but architecture was not isolated. Adapted SparseDrive's vocabulary expansion alone worsened collisions 52.7% → 57.0%, so `clm-018` keeps the adaptation mechanism in the causal reading.
+- **The all-four-properties absence is now bounded.** `clm-019` defines ≥24 fps, ≤720p, ≤100 ms latency, vehicle-mounted compute, action-conditioned closed-loop generation and at least two complementary modalities. No counterexample was found in the vault corpus as of 27 Nov 2026; this is not a universal claim.
+- **The research frontier still moves.** AnyCam4D, CueSplat and OnCue remain provisional author reports; Draco did not assess C2/C3, so they are untested rather than cleared.
 
 ## What is still open
 
-- Whether “all explicit model signals” includes legacy object/lane vectors, only ego/plan overlays, or other glyphs — and whether camera imagery is composited.
-- Whether the ~35% latency improvement shipped, and what measured input-to-display latency is on legacy AI4 hardware.
-- Whether AnyCam4D's synthetic-fisheye gain survives on public real fisheye driving footage with a fair FOV-preserving baseline.
-- Whether OnCue's timing control reproduces independently and transfers across a third planner.
-- Draco's challenge: **pending**. His review was not present in `inbox/` at the pre-merge check.
+- C1's scope: which explicit signals disappeared, and whether any legacy object/lane vector survives.
+- Actual sustained display fps and input-to-display latency on a v15 car.
+- Whether AnyCam4D's synthetic-fisheye gain survives on real driving footage.
+- Whether OnCue's timing control reproduces independently and across a third planner.
+- Whether any public counterexample meets all four `clm-019` thresholds.
 
 ## Provenance
 
-Baseline: [[Vela notebook — baseline 26 November 2026]] and [[Source registry — 26 November 2026]]. New drop: [[Vela scout drop — 27 November 2026]]. The 27 Nov operation added C1–C3 as provisional; underlying URLs remain unreviewed and no reported code was run.
+Baseline: [[Vela notebook — baseline 26 November 2026]]. Scout drop: [[Vela scout drop — 27 November 2026]]. Challenge: [[Draco challenge — 27 November 2026]]. The challenge operation superseded `clm-002`, `clm-007` and `clm-012` with dated replacements, deprecated the old records, and added `clm-020`. Underlying claim evidence remains on the original URLs.
 
 Use [[index|Wiki index]] to browse, [[hot|Recent context]] to resume, and [[log|Operation history]] to audit.
