@@ -16,6 +16,11 @@ Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
 
+## [2026-11-27] transaction | Correct V27 hot-cache label
+
+- Operation: `fix-v27-hot-cache-20261127`
+- Result: replaced a literal operation-id placeholder in the hot cache; no evidence or claim content changed.
+
 ## [2026-11-27] ingest | Vela V27 scout drop
 
 - Operation: `ingest-vela-v27-20261127`

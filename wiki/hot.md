@@ -16,7 +16,7 @@ Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[log|Operati
 
 ## Last Updated
 
-27 November 2026: merged Vela's V27 drop through `{OP}`; captured the drop, represented V27-01–V27-09 in the source ledger, and added C1–C3 as provisional.
+27 November 2026: merged Vela's V27 drop through `ingest-vela-v27-20261127`; captured the drop, represented V27-01–V27-09 in the source ledger, and added C1–C3 as provisional.
 
 ## Key Recent Facts
 
