@@ -16,6 +16,12 @@ Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
 
+## [2026-12-04] transaction | Correct V28 source-page claim mapping
+
+- Operation: `fix-v28-claim-map-20261204`
+- Fix: the 28 November source page attributed SPARC to V28-04 and LiveVAE to V28-03. The drop defines C2 as SPARC (V28-03) and C3 as LiveVAE (V28-04); only the cross-references changed.
+- Scope: one source page and this log entry. No ledger, claim text or concept page changed.
+
 ## [2026-12-04] ingest | Weekly merge, 28 November – 4 December 2026
 
 - Operation: `ingest-week-20261204`

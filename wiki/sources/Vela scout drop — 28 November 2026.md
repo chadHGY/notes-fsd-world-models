@@ -31,8 +31,8 @@ The drop is a secondary synthesis. Vela reports fetching the URLs on 28 November
 ## Candidate claims mapped
 
 - **C1 → `clm-024`, provisional, unshipped.** Tap-to-go is an official claim about future software, not observed behaviour. The drop's own framing — the display becomes an input surface — is analyst inference and is kept in the claim's notes, not its text.
-- **C2 → `clm-043` (with V28-04).** SPARC's >50× bundles attention pruning with four-step distillation; no driving evaluation.
-- **C3 → `clm-043` (with V28-03).** LiveVAE's VAE-only speedups are the load-bearing part; the 13.4× end-to-end figure depends on its own inference stack.
+- **C2 → `clm-043` (with V28-03).** SPARC's >50× bundles attention pruning with four-step distillation; no driving evaluation.
+- **C3 → `clm-043` (with V28-04).** LiveVAE's VAE-only speedups are the load-bearing part; the 13.4× end-to-end figure depends on its own inference stack.
 - **Logged, no canonical claim.** AnyCam (V28-06) and VersionGS (V28-05) are object-centric or studio-scene component results.
 
 ## Caveats
