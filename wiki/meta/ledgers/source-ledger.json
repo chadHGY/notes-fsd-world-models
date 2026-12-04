@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.source-ledger.v1",
-  "generated_at": "2026-11-27T12:39:26Z",
+  "generated_at": "2026-12-04T15:00:00Z",
   "sources": {
     "src-074f53db663a595464fa": {
       "origin": {
@@ -54,11 +54,13 @@
       "review_status": "active",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-04",
       "refresh_due": "2026-12-27",
       "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
         "wiki/entities/NVIDIA.md",
-        "wiki/sources/Draco challenge — 27 November 2026.md"
+        "wiki/sources/Draco challenge — 27 November 2026.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
       ],
       "independence_key": "arxiv.org",
       "supersedes": null
@@ -256,9 +258,12 @@
       "review_status": "unreviewed",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": null,
+      "retrieved_at": "2026-12-04",
       "refresh_due": null,
-      "pages": [],
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
       "independence_key": "arxiv.org",
       "supersedes": null
     },
@@ -681,9 +686,12 @@
       "review_status": "unreviewed",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": null,
+      "retrieved_at": "2026-12-04",
       "refresh_due": null,
-      "pages": [],
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
       "independence_key": "arxiv.org",
       "supersedes": null
     },
@@ -718,13 +726,17 @@
       "review_status": "active",
       "content_sha256": null,
       "ingested_at": "2026-11-27",
-      "retrieved_at": "2026-11-27",
+      "retrieved_at": "2026-12-04",
       "refresh_due": "2026-12-27",
       "pages": [
-        "wiki/sources/Vela scout drop — 27 November 2026.md",
         "wiki/concepts/Reality View.md",
         "wiki/entities/Tesla.md",
-        "wiki/sources/Draco challenge — 27 November 2026.md"
+        "wiki/sources/Draco challenge — 27 November 2026.md",
+        "wiki/sources/Vela scout drop — 1 December 2026.md",
+        "wiki/sources/Vela scout drop — 2 December 2026.md",
+        "wiki/sources/Vela scout drop — 27 November 2026.md",
+        "wiki/sources/Vela scout drop — 3 December 2026.md",
+        "wiki/sources/Vela scout drop — 30 November 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -867,9 +879,12 @@
       "review_status": "unreviewed",
       "content_sha256": null,
       "ingested_at": null,
-      "retrieved_at": null,
+      "retrieved_at": "2026-12-04",
       "refresh_due": null,
-      "pages": [],
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
       "independence_key": "arxiv.org",
       "supersedes": null
     },
@@ -947,6 +962,1634 @@
         "wiki/sources/Vela notebook — baseline 26 November 2026.md"
       ],
       "independence_key": "vela-notebook",
+      "supersedes": null
+    },
+    "src-8d3761da516204e32abf": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/704749923b1e1dde4291db0149a5d0bb51d84f77653781bb0ed750f8bcaa5884.md"
+      },
+      "title": "V28 — Vela scout drop — 28 November 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "704749923b1e1dde4291db0149a5d0bb51d84f77653781bb0ed750f8bcaa5884",
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 28 November 2026.md"
+      ],
+      "independence_key": "drop-v28-2026-12-04",
+      "supersedes": null
+    },
+    "src-20f89cbec62b2a9d616f": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/0bc03829a18015d506614fb0c08fc7acb0fc834513405290dba81023fe705694.md"
+      },
+      "title": "V30 — Vela scout drop — 30 November 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "0bc03829a18015d506614fb0c08fc7acb0fc834513405290dba81023fe705694",
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 30 November 2026.md"
+      ],
+      "independence_key": "drop-v30-2026-12-04",
+      "supersedes": null
+    },
+    "src-53bca37919b47ba472ef": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/1f68c09bbdc8d8cab9cfb7869a364f94eebffc8f4a5102e63b885d5d83180f5c.md"
+      },
+      "title": "V01 — Vela scout drop — 1 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "1f68c09bbdc8d8cab9cfb7869a364f94eebffc8f4a5102e63b885d5d83180f5c",
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 1 December 2026.md"
+      ],
+      "independence_key": "drop-v01-2026-12-04",
+      "supersedes": null
+    },
+    "src-93301f64ba4c13161270": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/188d63ef27e8dbe4457e96e471f29e6b0f5d0bbcf2f8b888d885e0f1a2193876.md"
+      },
+      "title": "V02 — Vela scout drop — 2 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "188d63ef27e8dbe4457e96e471f29e6b0f5d0bbcf2f8b888d885e0f1a2193876",
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "drop-v02-2026-12-04",
+      "supersedes": null
+    },
+    "src-612b21d76ed0d63ec0b0": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/55bfbee518e0ee9ed13ed39367a311b711409fa1224ab4e2cbf1b9f3d238599f.md"
+      },
+      "title": "V03 — Vela scout drop — 3 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "55bfbee518e0ee9ed13ed39367a311b711409fa1224ab4e2cbf1b9f3d238599f",
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 3 December 2026.md"
+      ],
+      "independence_key": "drop-v03-2026-12-04",
+      "supersedes": null
+    },
+    "src-0d5a445414cf402e2bee": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/3cc900dc91459b38a62bf1aaacafc098cd530055bb641426bd38d1894fc1d0b4.md"
+      },
+      "title": "VCC — Vela camera-control map — 3 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "3cc900dc91459b38a62bf1aaacafc098cd530055bb641426bd38d1894fc1d0b4",
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "drop-vcc-2026-12-04",
+      "supersedes": null
+    },
+    "src-9fb721fae033a33cb999": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/645431fa6b7ebb9cf95c6e01d604f802bdfc9eeff79d3adc0f5ef82631f0979b.md"
+      },
+      "title": "V04 — Vela scout drop — 4 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "645431fa6b7ebb9cf95c6e01d604f802bdfc9eeff79d3adc0f5ef82631f0979b",
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "drop-v04-2026-12-04",
+      "supersedes": null
+    },
+    "src-cbd9fea8220a0c9320d8": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/c6c9f946cea7aded482caee960f41e4ef9143f8d716440f0bfaedf6d203c94fb.md"
+      },
+      "title": "RESP — Vela response to Draco — 3 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "c6c9f946cea7aded482caee960f41e4ef9143f8d716440f0bfaedf6d203c94fb",
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela response to Draco — 3 December 2026.md"
+      ],
+      "independence_key": "drop-resp-2026-12-04",
+      "supersedes": null
+    },
+    "src-2149c0f9597dc5aaf63c": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/11a1bf56b282d76bbe90339e0673564ab256173b41814d4d05395230db4ccd64.md"
+      },
+      "title": "D2 — Draco challenge — 2 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "11a1bf56b282d76bbe90339e0673564ab256173b41814d4d05395230db4ccd64",
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Draco challenge — 2 December 2026.md"
+      ],
+      "independence_key": "drop-draco2-2026-12-04",
+      "supersedes": null
+    },
+    "src-f39774cfd89e5aa48544": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://x.com/elonmusk/status/2126513022080631259"
+      },
+      "title": "Elon Musk, tap-to-go reply on X",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/questions/Is Reality View a perception readout.md",
+        "wiki/sources/Vela scout drop — 28 November 2026.md"
+      ],
+      "independence_key": "x.com",
+      "supersedes": null
+    },
+    "src-173422de635b6ad86afd": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://teslanorth.com/2026/11/27/tesla-fsd-v15-reality-view-tap-to-go"
+      },
+      "title": "TeslaNorth, “Tesla FSD v15's Reality View Is Getting Tap-to-Go, Musk Says”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/sources/Vela scout drop — 28 November 2026.md"
+      ],
+      "independence_key": "teslanorth.com",
+      "supersedes": null
+    },
+    "src-a008ccaa989e897846b4": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.34064"
+      },
+      "title": "Yang et al., “SPARC: Geometry-Guided Attention Pruning for Long-Horizon Camera-Controlled Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md",
+        "wiki/sources/Vela scout drop — 28 November 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-cb4e4408b22cc40b2feb": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.34912"
+      },
+      "title": "An et al., “LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela scout drop — 28 November 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-5a546410c550eafac04e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.33374"
+      },
+      "title": "Wei et al., “VersionGS: Compact and Motion-Robust Dynamic Gaussian Splatting via Versioned Gaussians”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 28 November 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-26ae7d9fd5fe56115e7c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.34944"
+      },
+      "title": "Lyu et al., “AnyCam: Anything Can Represent Camera for Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md",
+        "wiki/sources/Vela scout drop — 28 November 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-a532876cec583df1627c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.teslaoracle.com/2026/11/29/users-note-quirks-and-flaws-in-the-fsd-v15-tesla-reality-view/"
+      },
+      "title": "Tesla Oracle, “Users note quirks and flaws in the FSD v15 Tesla Reality View”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/questions/Is Reality View a perception readout.md",
+        "wiki/sources/Vela scout drop — 30 November 2026.md"
+      ],
+      "independence_key": "www.teslaoracle.com",
+      "supersedes": null
+    },
+    "src-e2a1c2d7dd34d78446b1": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.37062"
+      },
+      "title": "Li et al., “AETHER: An Autonomous-driving Evaluation Testbed with High-fidelity Environment Reconstruction”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md",
+        "wiki/sources/Vela scout drop — 30 November 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-242600a79fdfb41f5536": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.37946"
+      },
+      "title": "Weidenfeller et al., “Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela scout drop — 30 November 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-1bc469b3e8d6eaff03de": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.37956"
+      },
+      "title": "Hahlbohm et al., “4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 30 November 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-21338fc33202e11ef270": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.37359"
+      },
+      "title": "Lin, Yin et al., “MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 30 November 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-768a4813e0d6afa1ee8d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.37387"
+      },
+      "title": "Zhang et al., “TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 30 November 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-7076c0e325b9bff13d58": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.37541"
+      },
+      "title": "Lang et al., “Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 30 November 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-6d70eca3ab3a7ee2f30a": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/list/cs.CV/new"
+      },
+      "title": "arXiv cs.CV new/recent listings",
+      "content_kind": "webpage",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 2 December 2026.md",
+        "wiki/sources/Vela scout drop — 3 December 2026.md",
+        "wiki/sources/Vela scout drop — 30 November 2026.md",
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-52c13424069569a9d64e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5110/tesla-cybercab-spotted-with-fsd-v15-reality-view-for-the-first-time"
+      },
+      "title": "Not a Tesla App, “Tesla Cybercab Spotted With FSD V15 Reality View for the First Time”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 1 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-0544229954fd1e913d1e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.41524"
+      },
+      "title": "Liu et al., “GenOne: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 1 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-42bef210403f9314e2a3": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.41523"
+      },
+      "title": "“Interpreting Driving World Models with Spatial Block-Sparse Features”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 1 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-07e0ff80b8cf27555900": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.41353"
+      },
+      "title": "“Foresight: Post-hoc Predictive Uncertainty for Dynamic Gaussian Splatting at Novel Views and Times”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 1 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-3f785f54b553a4fbe61c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.41722"
+      },
+      "title": "“Stable3R: Streaming 3D Reconstruction with Stable Geometric References”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 1 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-6f0271ae8938dd0f926d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.41909"
+      },
+      "title": "He et al., “Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 1 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-62d72a25df718f878c5e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/list/cs.CV/2026-11"
+      },
+      "title": "arXiv cs.CV 30 November 2026 listing",
+      "content_kind": "webpage",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 1 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-a2b58291a7bccc944ae6": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://x.com/elonmusk/status/2127951550530396338"
+      },
+      "title": "Elon Musk, X reply “Hopefully released this weekend”",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "x.com",
+      "supersedes": null
+    },
+    "src-15d2fad4dfc0cc8d7b00": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://x.com/pduan/status/2127841154758824317"
+      },
+      "title": "Phil Duan (Tesla FSD), X reply on parking improvements",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "x.com",
+      "supersedes": null
+    },
+    "src-a4fbe567fdd8714f7271": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5117/teslas-next-fsd-v15-update-could-arrive-this-weekend-says-musk"
+      },
+      "title": "Not a Tesla App, “Tesla's Next FSD V15 Update Could Arrive This Weekend, Says Musk”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-8328793e4dd1ccb6b88f": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.00716"
+      },
+      "title": "“EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-711eaf4a2ebe6f8b04eb": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.01206"
+      },
+      "title": "“Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-f317317fed0997fb99d1": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.00270"
+      },
+      "title": "“WM-TRUST: Beyond Perceptual Fidelity, Auditing World Model Trustworthiness and Causal Consistency”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-d21d97ac389062c9dd21": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.40556"
+      },
+      "title": "“DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-b3ed41e40b0636056081": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.41178"
+      },
+      "title": "“IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-77171a16e433d7e5d4f5": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.01144"
+      },
+      "title": "“FastCWM: Streaming Code World Models That Learn from Their Own Renders”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-805a18b881a38014d89c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.00210"
+      },
+      "title": "“TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-ceabf6361a804744e79d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.02428"
+      },
+      "title": "“Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/questions/Is Reality View a perception readout.md",
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-f2c9ee697af64d8498cf": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.28177"
+      },
+      "title": "“Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md",
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-981a65dad2b4cee0d5d0": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.38.6.12/release-notes"
+      },
+      "title": "Not a Tesla App, 2026.38.6.12 (FSD v15.0.2) release notes",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 3 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-2982b17229604362517b": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://teslascope.com/software/2026.38.6.12"
+      },
+      "title": "Teslascope, 2026.38.6.12",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/sources/Vela scout drop — 3 December 2026.md"
+      ],
+      "independence_key": "teslascope.com",
+      "supersedes": null
+    },
+    "src-fe4bc11fa75d3823dfc6": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.ithome.com/1/036/228.htm"
+      },
+      "title": "IT之家, “特斯拉 FSD v15.0.2 开启推送，有望优化泊车功能”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/sources/Vela scout drop — 3 December 2026.md"
+      ],
+      "independence_key": "www.ithome.com",
+      "supersedes": null
+    },
+    "src-6bc0d0ae159cfd591603": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.02742"
+      },
+      "title": "“Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction” (STRIDE)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-d5529c6bc4d9bb3e18f4": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.03708"
+      },
+      "title": "“DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md",
+        "wiki/sources/Vela scout drop — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-ba3b107cc8054d7d8be7": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.03356"
+      },
+      "title": "“GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-0d4c1cafc07bc562fb01": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.03793"
+      },
+      "title": "“StreamDriveBench: One Event, Three Tests, One Blind Spot”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-2ca3131572da7320dd41": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5124/tesla-reportedly-cancels-next-gen-ai45-fsd-computer"
+      },
+      "title": "Not a Tesla App, “Tesla Reportedly Cancels Next-Gen AI4.5 FSD Computer”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-03989d5a66cc7bf26798": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.38.6.12/statistics"
+      },
+      "title": "Not a Tesla App, 2026.38.6.12 statistics",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-b324e0ff7028241ba476": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/statistics"
+      },
+      "title": "Not a Tesla App, 2026.38.6.11 statistics",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-5dbfa0143a3756f3747f": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5126/musk-tesla-has-17m-fsd-customers-eu-approval-this-month"
+      },
+      "title": "Not a Tesla App, “Musk: Tesla Has 1.7M FSD Customers, EU Approval Likely This Month”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-a5917aa3340cd02e04a8": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.05243"
+      },
+      "title": "“StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md",
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-f9d5bfcdeb2d48b22f2e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.05381"
+      },
+      "title": "“CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-56911d9f1fa143675822": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.05187"
+      },
+      "title": "“Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching” (MinSu-WAM)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-0feaad77f9640fadb0fc": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.05501"
+      },
+      "title": "“RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-a9c2fd4f9ea5634ec6e7": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.05396"
+      },
+      "title": "“WBench-Long: Benchmarking Interactive World Models from Minute to Hour”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md",
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-6a945748d331eacf96a6": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.04715"
+      },
+      "title": "“4Sight: Feed-Forward 4D Reconstruction in the Dark”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-0b97b0a0c7f760598ac3": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.04781"
+      },
+      "title": "“AnySpaceTime: Feed-Forward Spacetime Novel View Synthesis from Arbitrary Observations”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-63cb02a5fb0ed021d82c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.04959"
+      },
+      "title": "“What to Cache for Consistent Autoregressive Video Generation” (SedimentKV)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-73e0bf45fca5042d3798": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.05429"
+      },
+      "title": "“Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-f6bcffcb4091004ff6b1": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
+      },
+      "title": "Not a Tesla App, “More FSD v15 Parking Improvements Coming in Next Release”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/sources/Vela response to Draco — 3 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-948cb0a95836a7d99910": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://github.com/EmiyaNing/EvoGauss"
+      },
+      "title": "EmiyaNing/EvoGauss repository",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela response to Draco — 3 December 2026.md"
+      ],
+      "independence_key": "github.com",
+      "supersedes": null
+    },
+    "src-08010bd188ca75129c0f": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://github.com/yagmurtrkmn/WM-Trust"
+      },
+      "title": "yagmurtrkmn/WM-Trust repository",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela response to Draco — 3 December 2026.md"
+      ],
+      "independence_key": "github.com",
+      "supersedes": null
+    },
+    "src-5ea0de20b7d27780cdd8": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2404.02101"
+      },
+      "title": "CameraCtrl",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-a09cc1bb479f02198bfc": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2410.15957"
+      },
+      "title": "CamI2V",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-7095cc6d6b13ffb9a0b6": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2411.18673"
+      },
+      "title": "AC3D",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-afa1c6bab0db83413d7d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2412.04462"
+      },
+      "title": "4Real-Video",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-f8d4d6b5a2da3aab0f87": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2501.02690"
+      },
+      "title": "GS-DiT",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-0661795ee7a57f49051d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2501.06006"
+      },
+      "title": "CamCtrl3D",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-3b956d3c9aa5e963f74b": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2503.05638"
+      },
+      "title": "TrajectoryCrafter",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-078fd54a08bfd30e71bc": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2503.11647"
+      },
+      "title": "ReCamMaster",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-e61d76d600a62f7484b0": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2503.10592"
+      },
+      "title": "CameraCtrl II",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-e7c0615df8948b70f080": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2504.14899"
+      },
+      "title": "Uni3C",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-853e7ec80d16b4d27ceb": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2506.03140"
+      },
+      "title": "CamCloneMaster",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-0eb827ea867180afd3d6": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2511.22815"
+      },
+      "title": "Captain Safari",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-30c4fb72714b84f70bbb": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2605.06051"
+      },
+      "title": "RealCam",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-7d5b989d2209dbe04517": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2410.13571"
+      },
+      "title": "DriveDreamer4D",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-88ecc30177e41f34733c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2512.04830"
+      },
+      "title": "FreeGen",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-112a349f76e4d8bd90ca": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2602.20673"
+      },
+      "title": "GA-Drive",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-01490186a89dbd63d5c7": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2611.21782"
+      },
+      "title": "Camera-Height Regression / EyeHeight",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-04",
+      "retrieved_at": "2026-12-04",
+      "refresh_due": "2027-01-04",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md"
+      ],
+      "independence_key": "arxiv.org",
       "supersedes": null
     }
   }

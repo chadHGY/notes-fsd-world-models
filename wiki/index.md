@@ -3,7 +3,7 @@ type: meta
 title: Wiki Index
 status: evergreen
 created: 2026-11-26
-updated: 2026-11-27
+updated: 2026-12-04
 tags:
   - meta
   - index
@@ -16,6 +16,15 @@ Start with [[wiki/overview|Vault overview]]. See [[wiki/hot|Recent context]] and
 
 ## Sources
 
+- [[wiki/sources/Vela scout drop — 4 December 2026|Vela scout drop — 4 December 2026]]
+- [[wiki/sources/Vela response to Draco — 3 December 2026|Vela response to Draco — 3 December 2026]]
+- [[wiki/sources/Vela camera-control map — 3 December 2026|Vela camera-control map — 3 December 2026]]
+- [[wiki/sources/Vela scout drop — 3 December 2026|Vela scout drop — 3 December 2026]]
+- [[wiki/sources/Draco challenge — 2 December 2026|Draco challenge — 2 December 2026]]
+- [[wiki/sources/Vela scout drop — 2 December 2026|Vela scout drop — 2 December 2026]]
+- [[wiki/sources/Vela scout drop — 1 December 2026|Vela scout drop — 1 December 2026]]
+- [[wiki/sources/Vela scout drop — 30 November 2026|Vela scout drop — 30 November 2026]]
+- [[wiki/sources/Vela scout drop — 28 November 2026|Vela scout drop — 28 November 2026]]
 - [[wiki/sources/Draco challenge — 27 November 2026|Draco challenge — 27 November 2026]]
 - [[wiki/sources/Vela scout drop — 27 November 2026|Vela scout drop — 27 November 2026]]
 - [[wiki/sources/Vela notebook — baseline 26 November 2026|Vela notebook — baseline 26 November 2026]]
@@ -25,6 +34,7 @@ Start with [[wiki/overview|Vault overview]]. See [[wiki/hot|Recent context]] and
 
 - [[wiki/concepts/Reality View|Reality View]]
 - [[wiki/concepts/Driving world models|Driving world models]]
+- [[wiki/concepts/Generative rendering and camera control|Generative rendering and camera control]]
 
 ## Entities
 

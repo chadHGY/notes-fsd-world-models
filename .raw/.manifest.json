@@ -2,10 +2,64 @@
   "address_map": {},
   "description": "Ingest delta tracker. Source payloads are create-only.",
   "sources": {
+    ".raw/captured/0bc03829a18015d506614fb0c08fc7acb0fc834513405290dba81023fe705694.md": {
+      "hash": "0bc03829a18015d506614fb0c08fc7acb0fc834513405290dba81023fe705694",
+      "pages_created": [
+        "wiki/sources/Vela scout drop — 30 November 2026.md"
+      ]
+    },
+    ".raw/captured/11a1bf56b282d76bbe90339e0673564ab256173b41814d4d05395230db4ccd64.md": {
+      "hash": "11a1bf56b282d76bbe90339e0673564ab256173b41814d4d05395230db4ccd64",
+      "pages_created": [
+        "wiki/sources/Draco challenge — 2 December 2026.md"
+      ]
+    },
+    ".raw/captured/188d63ef27e8dbe4457e96e471f29e6b0f5d0bbcf2f8b888d885e0f1a2193876.md": {
+      "hash": "188d63ef27e8dbe4457e96e471f29e6b0f5d0bbcf2f8b888d885e0f1a2193876",
+      "pages_created": [
+        "wiki/sources/Vela scout drop — 2 December 2026.md"
+      ]
+    },
+    ".raw/captured/1f68c09bbdc8d8cab9cfb7869a364f94eebffc8f4a5102e63b885d5d83180f5c.md": {
+      "hash": "1f68c09bbdc8d8cab9cfb7869a364f94eebffc8f4a5102e63b885d5d83180f5c",
+      "pages_created": [
+        "wiki/sources/Vela scout drop — 1 December 2026.md"
+      ]
+    },
+    ".raw/captured/3cc900dc91459b38a62bf1aaacafc098cd530055bb641426bd38d1894fc1d0b4.md": {
+      "hash": "3cc900dc91459b38a62bf1aaacafc098cd530055bb641426bd38d1894fc1d0b4",
+      "pages_created": [
+        "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ]
+    },
     ".raw/captured/54fa3b90f32f51d501749c3a80249f8467db1cf319fba0da3863f9a054332d67.md": {
       "hash": "54fa3b90f32f51d501749c3a80249f8467db1cf319fba0da3863f9a054332d67",
       "pages_created": [
         "wiki/sources/Draco challenge — 27 November 2026.md"
+      ]
+    },
+    ".raw/captured/55bfbee518e0ee9ed13ed39367a311b711409fa1224ab4e2cbf1b9f3d238599f.md": {
+      "hash": "55bfbee518e0ee9ed13ed39367a311b711409fa1224ab4e2cbf1b9f3d238599f",
+      "pages_created": [
+        "wiki/sources/Vela scout drop — 3 December 2026.md"
+      ]
+    },
+    ".raw/captured/645431fa6b7ebb9cf95c6e01d604f802bdfc9eeff79d3adc0f5ef82631f0979b.md": {
+      "hash": "645431fa6b7ebb9cf95c6e01d604f802bdfc9eeff79d3adc0f5ef82631f0979b",
+      "pages_created": [
+        "wiki/sources/Vela scout drop — 4 December 2026.md"
+      ]
+    },
+    ".raw/captured/704749923b1e1dde4291db0149a5d0bb51d84f77653781bb0ed750f8bcaa5884.md": {
+      "hash": "704749923b1e1dde4291db0149a5d0bb51d84f77653781bb0ed750f8bcaa5884",
+      "pages_created": [
+        "wiki/sources/Vela scout drop — 28 November 2026.md"
+      ]
+    },
+    ".raw/captured/c6c9f946cea7aded482caee960f41e4ef9143f8d716440f0bfaedf6d203c94fb.md": {
+      "hash": "c6c9f946cea7aded482caee960f41e4ef9143f8d716440f0bfaedf6d203c94fb",
+      "pages_created": [
+        "wiki/sources/Vela response to Draco — 3 December 2026.md"
       ]
     },
     ".raw/captured/d777e9c89fb3fda548889ea97ffeb6820808d9e422ac1efed2fc26973066d4a1.md": {

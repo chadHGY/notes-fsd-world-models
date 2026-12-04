@@ -3,7 +3,7 @@ type: meta
 title: Hot Cache
 status: developing
 created: 2026-11-26
-updated: 2026-11-27
+updated: 2026-12-04
 tags:
   - meta
   - hot-cache
@@ -16,23 +16,26 @@ Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[log|Operati
 
 ## Last Updated
 
-27 November 2026: merged Draco's challenge through `ingest-draco-challenge-20261127`; superseded three claims, deprecated their historical records, and added a separate shipped-compute claim.
+4 December 2026: merged nine inbox documents through `ingest-week-20261204`; added `clm-021`–`clm-047`, corrected four claim wordings, and added the camera-control concept page.
 
 ## Key Recent Facts
 
-- C1 stays provisional. Draco supports ‘replaces’ over ‘covers’, but ‘all’ and ‘explicit model signals’ are undefined, the in-car original was not captured, and planning/navigation remain visible (V27-01; Draco review 27 Nov 2026).
-- The primary compute quote is ‘1/2 of a TRIP engine every UVE frame at 18 hz and is spread over 4 cycles’; it does not say AI4 or prove sustained 36 fps (`clm-017`).
-- CriticalScenes transfer depends on the planner **and its adaptation mechanism**; architecture is a hypothesis (`clm-018`).
-- The all-four absence claim is now dated and thresholded: ≥24 fps, ≤720p, ≤100 ms, vehicle-mounted compute, closed-loop action conditioning, and camera plus LiDAR/radar (`clm-019`).
-- Shipped ‘less total compute’ is `clm-020`, distinct from the unshipped ~35% latency plan in `clm-004`.
+- v15.0.2 (2026.38.6.12) shipped 2 Dec with notes identical to v15.0.1; no documented latency, tint, parking or tap-to-go change (`clm-022`). The TeslaFi sample showed 2 installed, 6 pending, 8 events on 4 Dec.
+- AI4.5 is reportedly cancelled after the 32→24 GB per-SoC cut; Tesla has not confirmed it (`clm-021`).
+- Tap-to-go remains unshipped; v15.0.2 is the first negative test, and the window runs to about 11 Dec (`clm-024`).
+- Reality View omits an occluded car until line of sight opens, fails to draw a raised drawbridge, and is blank during Smart Summon (`clm-025`). Screen ≠ perception audit.
+- MinSu-WAM: 73.8% of Occ3D-nuScenes temporal dynamics is exogenous background; reconstruction inflates action-velocity variance 2.82× (`clm-033`).
+- NAVSIMv1 leakage: 89.6% of test scenes within 4 m of a training scene (`clm-027`); WBench-Long revisit success falls 82.52% → 19.39% beyond 10 minutes (`clm-034`).
+- Draco's 2 Dec verdicts: D-01, D-03, D-04, D-05 supported as reported; D-02 untested. WM-TRUST code is released and audits Vista; EvoGauss code is public but weights and loss are withheld.
 
 ## Recent Changes
 
-- Source ledger: 51 → 52 records; Draco's captured review added as an active secondary source, and eight reopened URLs marked active.
-- Claim ledger: 16 → 20 claims. `clm-002`/`clm-007`/`clm-012` deprecated; replacements `clm-017`–`clm-019`; new `clm-020`.
-- Updated Reality View, Tesla, Driving world models, both question pages, Vela's source note, overview, index, log and hot cache.
+- Source ledger: 52 → 93 records (nine captured drops, the rest URL records; duplicates reuse existing IDs).
+- Claim ledger: 20 → 47 claims. `clm-004`, `clm-014`, `clm-019`, `clm-020` re-reviewed with December evidence.
+- Updated Reality View, Tesla, Driving world models, both question pages, overview, index and hot cache; added the camera-control source and concept pages.
 
 ## Active Threads
 
-- Vela's C2/C3 remain untested by Draco, not cleared.
-- Cheapest next test: one frame-timestamped v15 capture against an external clock in a scene with a known perceptual edge case; check for surviving vector elements, sustained fps and lag.
+- C1 remains provisional; no frame-level capture of the in-car original.
+- Cheapest next test: one externally clocked v15 capture in a known perceptual edge case, checking for surviving legacy vectors, sustained fps and input-to-display lag.
+- Second cheap test: tap-to-go presence or absence in the next v15 point release, and by 15 December at the latest.

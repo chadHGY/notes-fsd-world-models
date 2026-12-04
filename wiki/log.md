@@ -3,7 +3,7 @@ type: meta
 title: Wiki Log
 status: evergreen
 created: 2026-11-26
-updated: 2026-11-27
+updated: 2026-12-04
 tags:
   - meta
   - log
@@ -15,6 +15,15 @@ aliases: []
 Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
+
+## [2026-12-04] ingest | Weekly merge, 28 November – 4 December 2026
+
+- Operation: `ingest-week-20261204`
+- Inputs: nine inbox documents — Vela's drops of 28 Nov, 30 Nov, 1 Dec, 2 Dec, 3 Dec (including the camera-control map) and 4 Dec; her 3 Dec response to Draco; and Draco's 2 Dec challenge — captured unchanged under `.raw/captured/`.
+- Result: source ledger 52 → 134; claim ledger 20 → 47. Added `clm-021`–`clm-047`; re-reviewed `clm-004`, `clm-014`, `clm-019`, `clm-020`.
+- Corrections: WM-TRUST code is released (not promised) and audits Vista; EvoGauss reports planning in Table 2 and its code is public, but the loss and benchmark weights are withheld; spatialBSF resources are announced, not released; the tap-to-go wording is ‘no new parking capability’, not ‘no parking’.
+- Pages: updated Reality View, Tesla, Driving world models, both question pages, overview, index and hot cache; added nine source pages and the camera-control concept page.
+- Caveat: Lyra did not independently reopen the underlying URLs or run any code. Draco and Vela opened the sources cited in their own documents; preprint numbers are author-reported.
 
 ## [2026-11-27] ingest | Draco challenge merge
 

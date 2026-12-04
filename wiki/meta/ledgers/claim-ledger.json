@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.claim-ledger.v1",
-  "generated_at": "2026-11-27T12:39:26Z",
+  "generated_at": "2026-12-04T15:00:00Z",
   "claims": {
     "clm-001": {
       "text": "Tesla's FSD v15 Reality View uses a ~1B-parameter conditional mean-flow renderer that shares UVE features with the ~3B driving-action model.",
@@ -91,8 +91,8 @@
         "path": "wiki/entities/Tesla.md",
         "anchor": null
       },
-      "reviewed_at": "2026-11-27",
-      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped. V27-02 adds an owner-reported ~0.5 s lag, not an independent input-to-display benchmark. The shipped 'less total compute' statement is recorded separately in clm-020 and is not a latency result.",
+      "reviewed_at": "2026-12-04",
+      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped. V27-02 adds an owner-reported ~0.5 s lag, not an independent input-to-display benchmark. The shipped 'less total compute' statement is recorded separately in clm-020 and is not a latency result. Re-reviewed 2026-12-04: v15.0.2 shipped on 2 Dec with notes identical to v15.0.1 and no latency item; the promised release is no longer an unobserved future event, but there is still no measured before/after.",
       "supersedes": null,
       "evidence": [
         {
@@ -341,8 +341,8 @@
         "path": "wiki/concepts/Reality View.md",
         "anchor": "Release-note wording and the unresolved scope"
       },
-      "reviewed_at": "2026-11-27",
-      "notes": "C1 remains provisional. Draco's 27 Nov review supports ‘replaces’ over ‘covers’ at the wording level, but ‘all’ and ‘explicit model signals’ are undefined, the in-car original was not captured, and the same note still surfaces planning and navigation. The extension to ‘no previous object/lane overlay’ is an interpretation, not textually verified. The odd grammar ‘replacing X into Y’ is preserved on the page.",
+      "reviewed_at": "2026-12-04",
+      "notes": "C1 remains provisional. Draco's 27 Nov review supports ‘replaces’ over ‘covers’ at the wording level, but ‘all’ and ‘explicit model signals’ are undefined, the in-car original was not captured, and the same note still surfaces planning and navigation. The extension to ‘no previous object/lane overlay’ is an interpretation, not textually verified. The odd grammar ‘replacing X into Y’ is preserved on the page. Re-reviewed 2026-12-04: v15.0.2's published notes are unchanged, so no new evidence on the scope of ‘all’; C1 stays provisional.",
       "supersedes": null,
       "evidence": [
         {
@@ -461,8 +461,8 @@
         "path": "wiki/questions/What blocks real-time on-car world simulation.md",
         "anchor": "Bounded absence claim"
       },
-      "reviewed_at": "2026-11-27",
-      "notes": "Supersedes clm-012. The thresholds are Lyra's operationalization, not source claims. Scope is bounded to the vault corpus and Draco's 27 Nov reading; it does not prove no private system exists. Any single qualifying counterexample refutes the claim.",
+      "reviewed_at": "2026-12-04",
+      "notes": "Supersedes clm-012. The thresholds are Lyra's operationalization, not source claims. Scope is bounded to the vault corpus and Draco's 27 Nov reading; it does not prove no private system exists. Any single qualifying counterexample refutes the claim. Re-reviewed 2026-12-04: StreamOcc (8.0 FPS), EvoGauss (9.21 FPS on an RTX 4090) and DriveForge (10 FPS on four A800s) do not meet the embedded-compute threshold; no counterexample found, still scoped to the vault corpus.",
       "supersedes": "clm-012",
       "evidence": [
         {
@@ -496,14 +496,749 @@
         "path": "wiki/concepts/Reality View.md",
         "anchor": "Release-note wording and the unresolved scope"
       },
-      "reviewed_at": "2026-11-27",
-      "notes": "Press reproduction only; the in-car original was not captured. ‘Less’ has no stated baseline, workload or measurement. This claim does not establish that the ~35% latency improvement shipped.",
+      "reviewed_at": "2026-12-04",
+      "notes": "Press reproduction only; the in-car original was not captured. ‘Less’ has no stated baseline, workload or measurement. This claim does not establish that the ~35% latency improvement shipped. Re-reviewed 2026-12-04: the v15.0.2 notes are textually identical, so the same unmeasured ‘less total compute’ wording stands.",
       "supersedes": null,
       "evidence": [
         {
           "source_id": "src-c0e2a0530572aef88894",
           "relation": "supports",
           "locator": "release notes 2026.38.6.11 / FSD v15.0.1"
+        }
+      ]
+    },
+    "clm-021": {
+      "text": "The Information reported on 3 December 2026, citing two people familiar with the matter, that Tesla cancelled the AI4.5 FSD computer after its reduction from 32 GB to 24 GB per SoC (48 GB total) created a memory-bandwidth problem, and that Elon Musk made the decision; Tesla has not confirmed the report and Musk has not commented, so the programme is ‘reportedly cancelled’, not cancelled.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Reality View.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Single outlet, two anonymous sources. Confidence is moderate that the report is accurate and low that the programme is permanently dead; a cancellation can be reversed or folded into AI5. The latency-budget and HW3 consequences are analyst inference.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-2ca3131572da7320dd41",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-9fb721fae033a33cb999",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-022": {
+      "text": "Tesla published FSD v15.0.2 (2026.38.6.12) with a 2 December 2026 release date and began pushing it the same evening US time; the published notes are textually identical to v15.0.1, so no new parking capability, Reality View latency fix, purple-tint fix or tap-to-go item is documented, and at 08:35 CET on 4 December the TeslaFi sample showed 2 installed, 6 pending and 8 rollout events.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/concepts/Reality View.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "The claim is about disclosure, not about whether undocumented changes exist. A build can ship without a release-note change; no owner had published a measured before/after at access. Connected-fleet samples disagree at this size.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-981a65dad2b4cee0d5d0",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-03989d5a66cc7bf26798",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-b324e0ff7028241ba476",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-2982b17229604362517b",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-fe4bc11fa75d3823dfc6",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-023": {
+      "text": "At Tesla's 3 December 2026 annual meeting Musk said FSD v15 is expected to go to wide release with the Holiday Update in December and put paid FSD customers above 1.7M (Tesla reported 1.74M active subscriptions in Q3); he said EU-wide and China approval are ‘hopefully’ due this month, with the EU committee vote scheduled for 15 December; no Reality View, tap-to-go or AI4.5 statement was reported from the meeting.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/entities/Tesla.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Official claim as reported by one outlet; the meeting itself was not viewed. The customer count matches Tesla's Q3 disclosure.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-5dbfa0143a3756f3747f",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-9fb721fae033a33cb999",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-024": {
+      "text": "Musk's 27–28 November promise that a point release ‘in a week or two’ would let a driver point at a spot in Reality View and have the car drive there, including choosing a parking spot, remains unshipped as of 4 December 2026; v15.0.2 is the first negative test (published notes unchanged, no point-and-drive item), and the stated window runs to about 11 December.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Reality View.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Single-source promise plus a one-word confirmation. No build number, mechanism, speed gating or rollout scope. The v15.0.2 notes contain an ‘Improved parking location selection’ line, but it is textually identical in v15.0.1, so it is not a new capability. If the feature ships, the display becomes an input surface; that is inference, not a disclosed design.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-f39774cfd89e5aa48544",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-173422de635b6ad86afd",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-a2b58291a7bccc944ae6",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-15d2fad4dfc0cc8d7b00",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-f6bcffcb4091004ff6b1",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-981a65dad2b4cee0d5d0",
+          "relation": "contradicts",
+          "locator": "no point-and-drive item in the published v15.0.2 notes"
+        }
+      ]
+    },
+    "clm-025": {
+      "text": "Owner videos reported on 29 November 2026 show Reality View omitting a vehicle two positions ahead until line of sight opened, failing to draw a raised drawbridge (showing open road instead), and going blank during Smart Summon; this is consistent with a renderer conditioned on observed geometry with some plausible completion, but it is a single secondary outlet aggregating owner videos, with conflicting interpretations and no frame-level measurement.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Reality View.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "The clean part is scope: the renderer is scoped to FSD, not Summon. The outlet's two readings — ‘renders what it sees’ and ‘assumes what should be ahead’ — conflict, and neither is a Tesla statement.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-a532876cec583df1627c",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-c0e2a0530572aef88894",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-20f89cbec62b2a9d616f",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-026": {
+      "text": "A test Cybercab with a steering wheel was photographed in a Houston parking lot on 30 November 2026 running v15 Reality View on its 21-inch centre screen; it is the first sighting outside customer Model Ys, but it is one photographer, with no Tesla statement and no build number, and the ‘validating Reality View for robotaxi’ reading is the outlet's inference.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Reality View.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "One sighting does not establish a robotaxi programme. Public Cybercab rides operate only in Austin and Dallas.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-52c13424069569a9d64e",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-c0e2a0530572aef88894",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-027": {
+      "text": "In NAVSIMv1, 89.6% of test scenes lie within 4 m of a training scene; on a geographically disjoint split DiffusionDrive, Latent TransFuser and DrivoR lose 3.4–6.1 PDMS versus 1.5 for a no-sensor baseline, and the loss concentrates where a training drive passed the same place; this is author-reported and independently untested, and the 4 m radius is a proximity bound, not a duplicate-supervision count.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Draco's D-01, supported as author-reported. Vela's 3 December reply supplies the localization control as the answer to a general distribution-shift explanation. Every model is trained and evaluated by the authors on their own split; no third party has reproduced the deltas.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-f2c9ee697af64d8498cf",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-2149c0f9597dc5aaf63c",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-cbd9fea8220a0c9320d8",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-028": {
+      "text": "Interventions on spatialBSF blocks shortlisted with EARS-Graph prevented simulated at-fault collisions in two selected SimWAM fitting scenes; the result has no tried/failed denominator, at least four author-tuned stages sit between activations and intervention, EARS rankings vary by dataset and readout, and the paper's checkpoints and data are announced rather than released, so only the narrow ‘internal variables are nameable and editable’ reading is supported.",
+      "risk": "high",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Draco's D-03, supported as reported; generalization untested and the weakest evidentiary basis of the week's five. Vela corrected her own notebook: resources are announced, not released, so the rerun is not currently possible.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-42bef210403f9314e2a3",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-2149c0f9597dc5aaf63c",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-cbd9fea8220a0c9320d8",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-029": {
+      "text": "EvoGauss reports 33.54% mean mIoU and 57.38% mean IoU over 1/2/3 s on Occ3D-nuScenes under camera-mask evaluation, at 9.21 FPS on one RTX 4090, state of the art among the compared sensor-input world models; its full text also reports open-loop planning (0.2056 m mean L2, 0.14% average collision), but the local-consistency objective does not improve planning L2 (0.205362 → 0.205628 m); code is public, while the paper's loss and benchmark weights are outside the release.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Draco's D-04, supported as reported. Vela corrected two review facts: the full text does report planning, and code is public. The exact headline cannot be reproduced from what is public.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-8328793e4dd1ccb6b88f",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-948cb0a95836a7d99910",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-2149c0f9597dc5aaf63c",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-cbd9fea8220a0c9320d8",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-030": {
+      "text": "In WM-TRUST's driving audit, an encoder attack removes 8.9 object-recall points and input denoising recovers 5.8; activation steering cuts ‘low-motion videos’ from 14.7% to 0.7%. The audited model is Vista on nuScenes, Waymo Open and BDD100K, object recall uses SAM 3 detection matching, the code is released (not promised), and the 14.7%→0.7% measure and its fidelity cost are undefined in the abstract, so the 21× reading is uninterpretable until the full text is pinned.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Draco's D-05, supported as reported. Vela conceded the code-status error. Denoising leaves 3.1 of 8.9 points unrecovered, one attack type, one 2024-era model.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-f317317fed0997fb99d1",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-08010bd188ca75129c0f",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-2149c0f9597dc5aaf63c",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-cbd9fea8220a0c9320d8",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-031": {
+      "text": "STRIDE (Waabi, NeurIPS 2026) performs self-supervised feed-forward 4D driving reconstruction from camera+LiDAR and learns instance decomposition without manual labels via DBSCAN-initialized instance tokens; on Waymo it reports dynamic PSNR 23.16 vs 22.57 (STORM+) and EPE3D 0.161 vs 0.200, with full-image PSNR slightly lower (27.21 vs 27.34), and no fps, latency or memory figure. ‘First’ is the authors' claim.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Peer-reviewed, but the comparison uses the authors' re-implementations and the instance-quality gain is against its own DBSCAN initialization.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-6bc0d0ae159cfd591603",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-612b21d76ed0d63ec0b0",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-032": {
+      "text": "DriveForge distils a 7.009B multi-camera driving-video model into a four-step causal generator producing five synchronized 832×480 streams at 10 FPS sampling with ~1 s end-to-end latency on four A800s, and reports state-of-the-art FID/FVD on PAV, nuScenes and Waymo; at access the four listed 14 GB checkpoints returned 404 and the GitHub repository contained only the project page, so ‘open’ is announced, not usable.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Author-reported timing; four A800s are data-centre hardware, not an automotive computer. This is the clearest published interactive multi-camera driving baseline and the current calibration point for ‘real-time driving world model’.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-d5529c6bc4d9bb3e18f4",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-612b21d76ed0d63ec0b0",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-033": {
+      "text": "MinSu-WAM reports that 73.8% of temporal 3D dynamics across 850 Occ3D-nuScenes scenes is exogenous background, proves that observation reconstruction inflates the variance of the action velocity a conditional-flow-matching policy must predict, cuts that variance 2.82× and reaches 61.0% route completion / 29.0% success at 248 Hz across 1,800 closed-loop MetaDrive evaluations; the theorems assume an exogenous–endogenous block MDP and the closed-loop evidence is simulation, not real driving.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Confidence high for the reported measurements, moderate for the general lesson. 248 Hz is planner inference, not rendering. No code link was located in the abstract.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-56911d9f1fa143675822",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-9fb721fae033a33cb999",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-034": {
+      "text": "WBench-Long evaluates 17 open-weight interactive world models on 840 first-person navigation sessions from 1 minute to 1 hour: nearly half reach their native generation limit within minutes, 6 of the 9 that generate for an hour show a significant rise in rotation error on identical commands, and the strongest model passes 82.52% of revisits within 2 minutes but only 19.39% beyond 10 minutes.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "The benchmark is first-person navigation, not driving, and only open-weight models were tested; generalisation to driving world models is Vela's framing.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-a9c2fd4f9ea5634ec6e7",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-9fb721fae033a33cb999",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-035": {
+      "text": "StreamOcc models the forecast interval as one 4D Gaussian field and samples semantic occupancy at arbitrary future timestamps in parallel rather than by autoregressive rollout; on Occ3D-nuScenes it reports the best average semantic mIoU among compared methods, strong motion planning and 8.0 FPS.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Author-reported; no hardware, absolute mIoU or code link in the abstract. The closest published counterpart to EvoGauss's 9.21 FPS autoregressive model.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-a5917aa3340cd02e04a8",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-036": {
+      "text": "CLoSe-WAM trains a 16B world-action model with closed-loop self-correction in reconstructed scenes and reports 75.8 mean driving score on NavSafe over three seeds; it is a simulation result with no on-car measurement and no code link in the abstract.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "The ‘SOTA for WAMs and end-to-end planners’ framing is the authors'.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-f9d5bfcdeb2d48b22f2e",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-037": {
+      "text": "RadGB generates camera and radar jointly from boxes, trajectory, text and frames; a camera-radar detector keeps 70%/84% of its real-data mAP on its poor-visibility scenes versus 29%/52% for a cascade of existing generators (MAN TruckScenes and nuScenes), and code is released. Tesla's consumer fleet is camera-only, so this is not a Tesla result.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Joint radar generation is relevant because camera-generated rain/night data inherits the camera's failure mode; it does not transfer directly to a camera-only fleet.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-0feaad77f9640fadb0fc",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-038": {
+      "text": "Camera-controlled video generation moved from pose conditioning on a frozen generator (CameraCtrl, CamI2V, AC3D, 2024) to geometry-guided conditioning (GS-DiT, TrajectoryCrafter, ReCamMaster, Uni3C, 2025) to streaming generation with persistent 3D memory (RealCam, SPARC, AnyCam, Captain Safari, 2026); Tesla's disclosed Reality View renderer matches the first family at the output layer, but that mapping is an inference, not a Tesla statement.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Generative rendering and camera control.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "The lineage is a synthesis of the mapped papers. The Tesla placement is a structural analogy; no explicit 3D asset is disclosed.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-0d5a445414cf402e2bee",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-5ea0de20b7d27780cdd8",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-7095cc6d6b13ffb9a0b6",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-078fd54a08bfd30e71bc",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-a008ccaa989e897846b4",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-30c4fb72714b84f70bbb",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-039": {
+      "text": "The mapped camera-control work is predominantly object-centric, indoor or general dynamic-scene novel-view synthesis; the driving-specific entries (Street Gaussians, DriveDreamer4D, FreeGen, GA-Drive, Instant NuRec, AETHER) are offline or reconstruction-first and report no automotive power, thermal or memory-bandwidth limits, and ‘real-time’ claims in RealCam, SPARC, AnyCam and SplatWAM use desktop GPUs at different resolutions.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Generative rendering and camera control.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "A coverage observation over the mapped set, not proof that no such benchmark exists outside it.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-0d5a445414cf402e2bee",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-291f750aaa1a6d37a7e1",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-7d5b989d2209dbe04517",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-e2a1c2d7dd34d78446b1",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-040": {
+      "text": "Six open-weight interactive video world models drift toward human eye level during a 180° turn-and-walk rollout, losing the initial camera height (0–20% retention at 0.15 m, converging to 1.1–1.5 m); Tesla's Reality View camera is constrained above the vehicle, so that specific failure mode is outside its envelope, which does not establish that its pose or geometry is correct within it.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Generative rendering and camera control.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "The measurement is the authors'; the Tesla implication is inference.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-01490186a89dbd63d5c7",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-0d5a445414cf402e2bee",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-041": {
+      "text": "GenOne represents a multi-camera driving scene once as a shared set of global scene tokens and decodes all views from it, reporting 0.0128 floats/pixel, 30.52 dB PSNR and 10.4× faster sampling than its per-view variant at 35 steps on an H20; code and checkpoints were unreleased at access and the baseline is its own per-view variant.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Author-reported; no fps or automotive hardware. The 10.4× is a property of the comparison as much as of the representation.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-0544229954fd1e913d1e",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-042": {
+      "text": "Video-PiD replaces VAE decode, upsampling and detail synthesis with one streaming pixel-space diffusion pass per chunk; at 2560×1440 on GenRender-300 it improves four perceptual metrics across five generators with a 2.06–2.09× speedup and 8.1–11.2% lower peak GPU memory than native VAE decode plus FlashVSR Plus Turbo, with no fps, end-to-end latency or automotive measurement.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/questions/What blocks real-time on-car world simulation.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "The baseline is one specific decode stack, not a bare VAE. Relevant to the decode stage of a dashboard renderer, not to the denoising loop.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-711eaf4a2ebe6f8b04eb",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-043": {
+      "text": "SPARC reuses self-attention as combined camera conditioning and scene memory and reports >50× speedup with four-step distillation; LiveVAE reports 5.2–6.2× faster encoding and 3.0–3.3× faster decoding (13.4× end-to-end with its own stack) than MiniMax-H3's VAE. Both are single author-reported preprints; SPARC's speedup bundles pruning with distillation and neither reports a driving or automotive evaluation.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Generative rendering and camera control.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "The VAE-only LiveVAE numbers are the load-bearing part; the 13.4× depends on its own inference stack. SPARC's ablation is the test that would separate pruning from distillation.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-a008ccaa989e897846b4",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-cb4e4408b22cc40b2feb",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-044": {
+      "text": "GeoDYN conditions a video diffusion backbone on a 4D Gaussian prior by transporting source-video features to target cameras and scene times at multiple DiT blocks instead of conditioning on a rendered colour view; at 1.3B it reports 34% lower LPIPS and 48% lower FID than a pixel-rendering baseline on Cam×Time, on general dynamic novel-view synthesis rather than driving, with code ‘coming soon’ at access.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Generative rendering and camera control.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "A clean negative result about pixel-space geometry conditioning: rendering the prior into a colour view lets its holes and artefacts enter the diffusion latent.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-ba3b107cc8054d7d8be7",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-045": {
+      "text": "Vidu S3 claims 1080p real-time generation on consumer GPUs with synchronized stereo views and a code-driven gaming variant, but its abstract gives no fps or GPU model and its weights and code are announced for 7 December 2026, so the claim is not yet independently testable.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/questions/What blocks real-time on-car world simulation.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "A claim, not a result. If the weights ship on 7 December it becomes testable; until then it cannot be ranked against measured systems.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-73e0bf45fca5042d3798",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-046": {
+      "text": "AETHER evaluates end-to-end planners inside Gaussian-reconstructed camera–LiDAR environments, flags each step by whether perception fidelity survives the policy's deviation from the log, and reports that replaying logged traffic inflates collision rates while under-counting ego-caused collisions; it is one preprint with four planners on nuScenes and PandaSet, not independently reproduced.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "The per-step fidelity flag is the durable design contribution; the collision-statistics finding is weaker and could depend on the online pedestrian model.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-e2a1c2d7dd34d78446b1",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-20f89cbec62b2a9d616f",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-047": {
+      "text": "SedimentKV shows that middle KV in autoregressive video is attended broadly rather than at specific frames, that selecting history by similarity to the latest generated state reinforces drift, and that a bounded cache with broad middle-history coverage improves long-horizon consistency up to 240 s across image-to-video and text-to-video backbones; no fps or latency figure appears in the abstract.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/questions/What blocks real-time on-car world simulation.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-04",
+      "notes": "Training-free and content-agnostic; a component result for long-horizon streaming, not a driving evaluation.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-63cb02a5fb0ed021d82c",
+          "relation": "supports",
+          "locator": null
         }
       ]
     }
