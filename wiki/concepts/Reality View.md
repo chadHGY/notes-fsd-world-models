@@ -3,7 +3,7 @@ type: concept
 title: Reality View
 status: developing
 created: 2026-11-26
-updated: 2026-12-04
+updated: 2026-12-15
 tags:
   - concept
   - tesla
@@ -28,7 +28,7 @@ This provisional replacement reading (C1 / `clm-014`) sits beside, rather than e
 ## December build and rollout
 
 - **v15.0.2 shipped with unchanged notes.** Tesla published FSD v15.0.2 (2026.38.6.12) with a 2 Dec 2026 release date and began pushing it the same evening US time, ahead of Musk's “this weekend” target. The published notes are textually identical to v15.0.1: no new parking capability, Reality View latency fix, purple-tint fix or tap-to-go item is documented (`clm-022`). A build can carry undocumented fixes, so this is a statement about disclosure, not behaviour.
-- **First push is small.** At 08:35 CET on 4 Dec the TeslaFi connected sample showed 2 cars installed, 6 pending and 8 rollout events on 2026.38.6.12, while v15.0.1 fell from 89 to 81 cars. These are connected-fleet samples, not fleet adoption.
+- **v15.0.2 becomes the main v15 build, still undocumented.** The push grew from 2 installed on 4 Dec to 43 cars (0.3%, 21 pending, 15 rollout yesterday and 49 today) at 10:45 CET on 5 Dec, while v15.0.1 fell from 81 to 32 cars. Published notes remained textually identical to v15.0.1 and no frame-level owner comparison of latency, tint or parking had been published (`clm-022`). These are connected-fleet samples, not fleet adoption.
 - **Wide release is promised for December.** At the 3 Dec annual meeting Musk said v15 is expected to go to wide release with the Holiday Update this month and put paid FSD customers above 1.7M; Tesla reported 1.74M active subscriptions in Q3. He said EU-wide and China approval are “hopefully” due this month, with the EU committee vote on 15 Dec. No Reality View detail was reported (`clm-023`).
 - **Cybercab sighting.** A test Cybercab with a steering wheel was photographed in a Houston parking lot on 30 Nov running v15 Reality View on its 21-inch centre screen. It is the first sighting outside customer Model Ys, but one photographer, no Tesla statement and no build number; “validating Reality View for robotaxi” is the outlet's inference (`clm-026`).
 
@@ -44,8 +44,8 @@ If it ships, the display becomes an input surface whose geometry must agree with
 
 ## Compute path
 
-The Information reported on 3 Dec, citing two people familiar with the matter, that Tesla cancelled the AI4.5 FSD computer after its reduction from 32 GB to 24 GB per SoC (48 GB total) created a memory-bandwidth problem, and that Musk made the decision; Tesla has not confirmed it (`clm-021`). If accurate, no consumer compute step sits between AI4 and AI5, so any near-term Reality View latency gain must come from software on AI4, and the HW3 upgrade path most plausibly waits for AI5. That consequence is analyst inference, not a Tesla statement.
+The Information reported on 3 Dec, citing two people familiar with the matter, that Tesla cancelled the AI4.5 FSD computer after its reduction from 32 GB to 24 GB per SoC (48 GB total) created a memory-bandwidth problem, and that Musk made the decision; Tesla has not confirmed it (`clm-021`). If accurate, no consumer compute step sits between AI4 and AI5, so any near-term Reality View latency gain must come from software on AI4, and the HW3 upgrade path most plausibly waits for AI5. That consequence is analyst inference, not a Tesla statement. At the 3 Dec shareholder meeting Musk said FSD software on AI4 is about 10× more efficient than at the start of last year, that Tesla has not hit the chip's limit, and that AI5 reaches vehicles “several years from now”, with HW3 at ~1/8 AI4's memory bandwidth; no definition or benchmark for the 10× figure was published (`clm-048`).
 
 **Cheapest discriminating observation:** one frame-timestamped v15 capture against an external clock in a scene with a known perceptual edge case. A surviving legacy vector object/lane element would move C1 toward contested; the same capture can test sustained fps, input-to-display lag and whether the camera-height or occlusion failures appear. A Tesla clarification defining ‘all’ would settle the scope directly.
 
-Sources: [[Vela scout drop — 27 November 2026]], [[Draco challenge — 27 November 2026]], [[Vela scout drop — 30 November 2026]], [[Vela scout drop — 1 December 2026]], [[Vela scout drop — 3 December 2026]], [[Vela scout drop — 4 December 2026]], [[Vela notebook — baseline 26 November 2026]]. Related: [[Tesla]], [[Driving world models]], [[Generative rendering and camera control]].
+Sources: [[Vela scout drop — 27 November 2026]], [[Draco challenge — 27 November 2026]], [[Vela scout drop — 30 November 2026]], [[Vela scout drop — 1 December 2026]], [[Vela scout drop — 3 December 2026]], [[Vela scout drop — 4 December 2026]], [[Vela scout drop — 5 December 2026]], [[Vela notebook — baseline 26 November 2026]]. Related: [[Tesla]], [[Driving world models]], [[Generative rendering and camera control]].

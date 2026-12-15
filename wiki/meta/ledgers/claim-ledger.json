@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.claim-ledger.v1",
-  "generated_at": "2026-12-04T15:00:00Z",
+  "generated_at": "2026-12-15T07:59:00Z",
   "claims": {
     "clm-001": {
       "text": "Tesla's FSD v15 Reality View uses a ~1B-parameter conditional mean-flow renderer that shares UVE features with the ~3B driving-action model.",
@@ -533,7 +533,7 @@
       ]
     },
     "clm-022": {
-      "text": "Tesla published FSD v15.0.2 (2026.38.6.12) with a 2 December 2026 release date and began pushing it the same evening US time; the published notes are textually identical to v15.0.1, so no new parking capability, Reality View latency fix, purple-tint fix or tap-to-go item is documented, and at 08:35 CET on 4 December the TeslaFi sample showed 2 installed, 6 pending and 8 rollout events.",
+      "text": "Tesla published FSD v15.0.2 (2026.38.6.12) with a 2 December 2026 release date and began pushing it the same evening US time; the published notes are textually identical to v15.0.1, so no new parking capability, Reality View latency fix, purple-tint fix or tap-to-go item is documented, and at 08:35 CET on 4 December the TeslaFi sample showed 2 installed, 6 pending and 8 rollout events. By 10:45 CET on 5 December v15.0.2 was the main v15 build in the TeslaFi sample (43 cars installed, 21 pending, 15 rollout yesterday and 49 today) while v15.0.1 fell from 81 to 32 cars, with notes still identical and no frame-level owner comparison published.",
       "risk": "normal",
       "assessment": "provisional",
       "confidence": "high",
@@ -541,8 +541,8 @@
         "path": "wiki/concepts/Reality View.md",
         "anchor": null
       },
-      "reviewed_at": "2026-12-04",
-      "notes": "The claim is about disclosure, not about whether undocumented changes exist. A build can ship without a release-note change; no owner had published a measured before/after at access. Connected-fleet samples disagree at this size.",
+      "reviewed_at": "2026-12-15",
+      "notes": "The claim is about disclosure, not about whether undocumented changes exist. A build can ship without a release-note change; no owner had published a measured before/after at access. Connected-fleet samples disagree at this size. Re-reviewed 15 Dec 2026 against Vela's 5 Dec drop: telemetry moved, disclosure did not.",
       "supersedes": null,
       "evidence": [
         {
@@ -1237,6 +1237,116 @@
       "evidence": [
         {
           "source_id": "src-63cb02a5fb0ed021d82c",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-048": {
+      "text": "At Tesla's 3 December 2026 shareholder meeting, Elon Musk said FSD software running on AI4 is about 10 times more efficient than at the start of last year and that Tesla has not hit the chip's limit, attributing the gain to more training compute; he said cars stay on AI4 for now, AI5 reaches volume production in Q2 2027 with Optimus first, and vehicles switch to AI5 or AI6 ‘several years from now’; he also said HW3 has about one-eighth AI4's memory bandwidth because of a hardware bug and is roughly 4% as powerful as an H100. Tesla published no definition, baseline or benchmark for the 10× figure, so it is Musk's characterisation, not a measured latency or TOPS gain.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/entities/Tesla.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-15",
+      "notes": "Two reports of the same meeting from one outlet; not independent corroboration. Consistent with the reported AI4.5 cancellation (clm-021) but does not confirm it; Musk did not address AI4.5. The inference that near-term Reality View latency gains must come from software on AI4 is analyst inference. Unchallenged by Draco as of 15 Dec 2026.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-de5990366ada8823844a",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-daf411eaa34295937228",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-049": {
+      "text": "Two December 2026 papers report that driving vision-language models can run on a small fraction of their visual tokens in simulation without materially losing planner performance: DriveSink retains 10–25% of visual tokens on four driving benchmarks with up to 3.19× prefill speedup, and DriveZip at 10% retention reports NAVSIM PDMS 87.55 (95.2% of the uncompressed planner), 1.32–1.64× end-to-end speedup and the lowest average collision rate among compared compression methods on both nuScenes planners. Neither is measured on automotive hardware, and neither measures rendering.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-15",
+      "notes": "DriveSink's 3.19× is prefill only; DriveZip's speedup is end-to-end on server inference configurations. Benchmarks, backbones and protocols differ between the two papers and from any on-car stack; on-road transfer is untested. Unchallenged by Draco as of 15 Dec 2026.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-2979906e893c8fbd029c",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-973138f028e7be68f140",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-050": {
+      "text": "WorldPrism post-trains video world models with a bidirectional cross-space verification reward — lifting 2D optical flow into 3D and projecting reconstructed geometry back to point correspondences — and reports state-of-the-art 3D consistency with no architecture change and no loss of visual quality or generative diversity; the abstract gives no numeric headline and the benchmarks are general video world models, not driving (NeurIPS 2026 per arXiv comments, 3 Dec 2026).",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Generative rendering and camera control.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-15",
+      "notes": "Peer-review status rests on arXiv comments. A training-time consistency signal, not a driving result and not an on-car measurement. Unchallenged by Draco as of 15 Dec 2026.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-56237535fa8323076d34",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-051": {
+      "text": "Look or Wait reports that a 10B driving VLA's own split-half sampling dispersion, measured before acting, predicts committed-plan error across 768 held-out scenes (ρ=+0.33) and where restoring cameras pays; a calibrated threshold turns cameras on for 30% of frames while capturing 43% of the benefit, and one added tele camera closes 86% of the late-horizon gap versus 34% for two side cameras; it replicates with LiDAR on a truncated-diffusion planner on NAVSIM (2 Dec 2026).",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/questions/What blocks real-time on-car world simulation.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-15",
+      "notes": "Author-reported preprint; not an on-car deployment and not measured on automotive silicon. The 30%-frames/43%-benefit trade-off is calibrated on the authors' scenes. Unchallenged by Draco as of 15 Dec 2026.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-e6f29a87b87494eecc25",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-052": {
+      "text": "UniCORN unifies 4D occupancy forecasting and future-scene reasoning in one vision-language model aligned in a shared latent space and introduces DriveReason-4D, a 102K-QA benchmark with human-verified rationales; the authors report competitive-or-better results on nuScenes, OpenOccupancy and DriveReason-4D without numbers in the abstract, and code and weights were not confirmed at access (3 Dec 2026).",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-15",
+      "notes": "No numeric headline in the abstract; treat as a disclosure claim. Unchallenged by Draco as of 15 Dec 2026.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-ae2ed9d4b77fd1e355de",
           "relation": "supports",
           "locator": null
         }

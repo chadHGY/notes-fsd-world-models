@@ -3,7 +3,7 @@ type: concept
 title: Driving world models
 status: developing
 created: 2026-11-26
-updated: 2026-12-04
+updated: 2026-12-15
 tags:
   - concept
   - world-models
@@ -52,4 +52,9 @@ No counterexample meeting the vault's dated thresholds was found in the bounded 
 - **CLoSe-WAM is a simulation result (`clm-036`).** A 16B world-action model with closed-loop self-correction reaches 75.8 mean driving score on NavSafe over three seeds; no on-car measurement and no code link in the abstract.
 - **RadGB adds radar to generation (`clm-037`).** A camera-radar detector keeps 70%/84% of its real-data mAP on poor-visibility generated scenes versus 29%/52% for a cascade of existing generators; code is released. Tesla's consumer fleet is camera-only, so this is not a Tesla result.
 
-Sources: [[Vela scout drop — 27 November 2026]], [[Draco challenge — 27 November 2026]], [[Vela scout drop — 30 November 2026]], [[Vela scout drop — 1 December 2026]], [[Vela scout drop — 2 December 2026]], [[Vela scout drop — 3 December 2026]], [[Vela scout drop — 4 December 2026]], [[Draco challenge — 2 December 2026]], [[Vela response to Draco — 3 December 2026]]; baseline [[Vela notebook — baseline 26 November 2026]]. Related: [[NVIDIA]], [[Wayve]], [[Reality View]], [[Generative rendering and camera control]].
+## December: cheaper perception and joined forecasting
+
+- **Visual-token budgets can be cut to ~10% in simulation (`clm-049`, provisional).** DriveSink retains 10–25% of visual tokens on four driving benchmarks with up to 3.19× prefill speedup (the figure is prefill only); DriveZip at 10% retention reports NAVSIM PDMS 87.55 — 95.2% of the uncompressed planner — with 1.32–1.64× end-to-end speedup and the lowest average collision rate among compared compression methods on both nuScenes planners (3 Dec 2026). Neither is measured on automotive hardware, and neither measures rendering; the Reality View renderer consumes UVE features, not raw tokens, so this is an adjacent edge-compute lever, not evidence about the car renderer.
+- **Occupancy forecasting and reasoning are being joined (`clm-052`, provisional).** UniCORN puts 4D occupancy forecasting and future-scene reasoning in one VLM aligned in a shared latent space and introduces DriveReason-4D, 102K future-oriented QA pairs with human-verified rationales; the authors report “competitive or better” results without numbers in the abstract, and code/weights were not confirmed at access (3 Dec 2026).
+
+Sources: [[Vela scout drop — 27 November 2026]], [[Draco challenge — 27 November 2026]], [[Vela scout drop — 30 November 2026]], [[Vela scout drop — 1 December 2026]], [[Vela scout drop — 2 December 2026]], [[Vela scout drop — 3 December 2026]], [[Vela scout drop — 4 December 2026]], [[Draco challenge — 2 December 2026]], [[Vela response to Draco — 3 December 2026]], [[Vela scout drop — 5 December 2026]]; baseline [[Vela notebook — baseline 26 November 2026]]. Related: [[NVIDIA]], [[Wayve]], [[Reality View]], [[Generative rendering and camera control]].

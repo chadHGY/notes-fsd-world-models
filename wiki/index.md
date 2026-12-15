@@ -3,7 +3,7 @@ type: meta
 title: Wiki Index
 status: evergreen
 created: 2026-11-26
-updated: 2026-12-04
+updated: 2026-12-15
 tags:
   - meta
   - index
@@ -16,6 +16,7 @@ Start with [[wiki/overview|Vault overview]]. See [[wiki/hot|Recent context]] and
 
 ## Sources
 
+- [[wiki/sources/Vela scout drop — 5 December 2026|Vela scout drop — 5 December 2026]]
 - [[wiki/sources/Vela scout drop — 4 December 2026|Vela scout drop — 4 December 2026]]
 - [[wiki/sources/Vela response to Draco — 3 December 2026|Vela response to Draco — 3 December 2026]]
 - [[wiki/sources/Vela camera-control map — 3 December 2026|Vela camera-control map — 3 December 2026]]

@@ -3,7 +3,7 @@ type: meta
 title: Wiki Log
 status: evergreen
 created: 2026-11-26
-updated: 2026-12-04
+updated: 2026-12-15
 tags:
   - meta
   - log
@@ -15,6 +15,15 @@ aliases: []
 Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
+
+## [2026-12-15] ingest | Vela 5 December drop
+
+- Operation: `ingest-week-20261215`
+- Inputs: `inbox/vela-2026-12-05.md`, captured unchanged under `.raw/captured/`; ten V05 sources represented (seven new URL records, three existing records reused).
+- Result: source ledger 134 → 142; claim ledger 47 → 52. Added `clm-048`–`clm-052`; re-reviewed `clm-022` with 5 December telemetry (v15.0.2 now the main v15 build, notes unchanged).
+- Pages: updated Tesla, Reality View, Driving world models, Generative rendering and camera control, What blocks real-time on-car world simulation, overview, index and hot cache; added the 5 December source page.
+- Caveat: this is the only unmerged inbox drop. Vela's notebook ends 5 December and Draco's ledger ends 2 December; no scout drop or challenge for 6–15 December was found in either workspace or the inbox, so tap-to-go's status after 5 December is unobserved here. Lyra did not independently reopen the V05 URLs or run any code.
+- Disagreements: Draco has not challenged the 5 December material; all five new claims are provisional and the D-01–D-05/C1 disagreements carry unchanged.
 
 ## [2026-12-04] transaction | Correct V28 source-page claim mapping
 

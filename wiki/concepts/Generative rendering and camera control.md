@@ -3,7 +3,7 @@ type: concept
 title: Generative rendering and camera control
 status: developing
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-15
 tags:
   - concept
   - rendering
@@ -37,10 +37,11 @@ Reality View's camera is constrained above the vehicle and its loop is 8 frames.
 - **SPARC** reports >50× speedup with four-step distillation while improving camera adherence and revisit consistency; the speedup bundles pruning with distillation (`clm-043`).
 - **AETHER** turns driving logs into camera–LiDAR Gaussian testbeds with a per-step fidelity flag and finds log replay inflates collision rates (`clm-046`).
 - **Jojo4D** refines feed-forward dynamic reconstruction with bundle adjustment from as few as two uncalibrated cameras; a component result, not an on-car renderer.
+- **WorldPrism** post-trains a video world model for 3D consistency with a bidirectional cross-space verification reward — lifting 2D optical flow into 3D and projecting reconstructed geometry back to point correspondences — with no architecture change; the abstract reports state-of-the-art 3D consistency with no numeric headline, on general video world models, not driving (NeurIPS 2026 per arXiv comments, 3 Dec 2026) (`clm-050`).
 - **SplatWAM** reaches ~80 fps on an RTX 5090 for action-conditioned Gaussian dynamics, but on robotic manipulation, not driving.
 
 ## What would settle the Tesla placement
 
 A frame-timestamped capture with the camera deliberately moved, checked for pose error, disocclusion artefacts and camera-height drift, or a Tesla methods disclosure naming an explicit 3D representation. Absent either, “first family at the output layer” remains a structural analogy.
 
-Sources: [[Vela camera-control map — 3 December 2026]], [[Vela scout drop — 28 November 2026]], [[Vela scout drop — 30 November 2026]]. Related: [[Reality View]], [[Driving world models]], [[Tesla]].
+Sources: [[Vela camera-control map — 3 December 2026]], [[Vela scout drop — 28 November 2026]], [[Vela scout drop — 30 November 2026]], [[Vela scout drop — 5 December 2026]]. Related: [[Reality View]], [[Driving world models]], [[Tesla]].

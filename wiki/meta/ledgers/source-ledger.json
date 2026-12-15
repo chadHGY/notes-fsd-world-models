@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.source-ledger.v1",
-  "generated_at": "2026-12-04T15:00:00Z",
+  "generated_at": "2026-12-15T07:59:00Z",
   "sources": {
     "src-074f53db663a595464fa": {
       "origin": {
@@ -1414,7 +1414,8 @@
         "wiki/sources/Vela scout drop — 2 December 2026.md",
         "wiki/sources/Vela scout drop — 3 December 2026.md",
         "wiki/sources/Vela scout drop — 30 November 2026.md",
-        "wiki/sources/Vela scout drop — 4 December 2026.md"
+        "wiki/sources/Vela scout drop — 4 December 2026.md",
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
       ],
       "independence_key": "arxiv.org",
       "supersedes": null
@@ -1969,7 +1970,8 @@
       "pages": [
         "wiki/concepts/Reality View.md",
         "wiki/entities/Tesla.md",
-        "wiki/sources/Vela scout drop — 4 December 2026.md"
+        "wiki/sources/Vela scout drop — 4 December 2026.md",
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -1989,7 +1991,8 @@
       "refresh_due": "2027-01-04",
       "pages": [
         "wiki/concepts/Reality View.md",
-        "wiki/sources/Vela scout drop — 4 December 2026.md"
+        "wiki/sources/Vela scout drop — 4 December 2026.md",
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -2590,6 +2593,166 @@
         "wiki/concepts/Generative rendering and camera control.md"
       ],
       "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-de5990366ada8823844a": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5133/musk-ai4-is-now-10x-more-efficient-ai5-can-wait"
+      },
+      "title": "Not a Tesla App, “Musk: AI4 Is Now 10x More Efficient, AI5 Can Wait”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-15",
+      "retrieved_at": "2026-12-15",
+      "refresh_due": "2027-01-15",
+      "pages": [
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-daf411eaa34295937228": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more"
+      },
+      "title": "Not a Tesla App, “2026 Tesla Shareholder Meeting Recap: Optimus, FSD, Cybercab & More”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-15",
+      "retrieved_at": "2026-12-15",
+      "refresh_due": "2027-01-15",
+      "pages": [
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-56237535fa8323076d34": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.04777"
+      },
+      "title": "WorldPrism: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-15",
+      "retrieved_at": "2026-12-15",
+      "refresh_due": "2027-01-15",
+      "pages": [
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-e6f29a87b87494eecc25": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.04672"
+      },
+      "title": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-15",
+      "retrieved_at": "2026-12-15",
+      "refresh_due": "2027-01-15",
+      "pages": [
+        "wiki/questions/What blocks real-time on-car world simulation.md",
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-ae2ed9d4b77fd1e355de": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.05416"
+      },
+      "title": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-15",
+      "retrieved_at": "2026-12-15",
+      "refresh_due": "2027-01-15",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-2979906e893c8fbd029c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.05634"
+      },
+      "title": "DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-15",
+      "retrieved_at": "2026-12-15",
+      "refresh_due": "2027-01-15",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-973138f028e7be68f140": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.06007"
+      },
+      "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-15",
+      "retrieved_at": "2026-12-15",
+      "refresh_due": "2027-01-15",
+      "pages": [
+        "wiki/concepts/Driving world models.md",
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-e7431f1820c82f3e64ca": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/a2505745717e68861295b4cc901f340686b8983fa3407925988213952907042a.md"
+      },
+      "title": "Vela scout drop — 5 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "a2505745717e68861295b4cc901f340686b8983fa3407925988213952907042a",
+      "ingested_at": "2026-12-15",
+      "retrieved_at": "2026-12-15",
+      "refresh_due": "2027-01-15",
+      "pages": [
+        "wiki/sources/Vela scout drop — 5 December 2026.md"
+      ],
+      "independence_key": "inbox/vela-2026-12-05.md",
       "supersedes": null
     }
   }
