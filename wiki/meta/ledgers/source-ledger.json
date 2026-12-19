@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.source-ledger.v1",
-  "generated_at": "2026-12-15T07:59:00Z",
+  "generated_at": "2026-12-19T08:30:00Z",
   "sources": {
     "src-074f53db663a595464fa": {
       "origin": {
@@ -2753,6 +2753,1265 @@
         "wiki/sources/Vela scout drop — 5 December 2026.md"
       ],
       "independence_key": "inbox/vela-2026-12-05.md",
+      "supersedes": null
+    },
+    "src-754db1a0347100cea0e6": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wide-release"
+      },
+      "title": "Not a Tesla App, “Tesla FSD V15.1.1 Reaches Model 3/Y & Cybertruck, Wide Release Soon”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-b222eb9dcd037c5a2ffc": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5196/new-features-in-tesla-fsd-v1511-santa-mode-reality-view-home-garage-parking-mini-map-more"
+      },
+      "title": "Not a Tesla App, “New Features in Tesla FSD V15.1.1: Santa Mode Reality View, Home Garage Parking, Mini Map & More”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-40b9d62f430a55bf5203": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models"
+      },
+      "title": "Not a Tesla App, “Tesla Starts Rolling Out FSD V15.1 to Employees, Supporting Model 3 and Cybertruck”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-5a049a731b5bd3ada82e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5181/tesla-fsd-v15-undocumented-features-you-didn"
+      },
+      "title": "Not a Tesla App, “FSD V15’s Undocumented Features Tesla Didn’t Tell You About”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-55e01743104a3ef52b9e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.44.25.6/release-notes"
+      },
+      "title": "Not a Tesla App, 2026.44.25.6 (FSD 15.1.1) release notes",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-0877fd916b23ebfa9fc3": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.44.25.7/release-notes"
+      },
+      "title": "Not a Tesla App, 2026.44.25.7 (FSD 15.1.2) release notes",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-b501e1e79cba21703ff5": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+      },
+      "title": "Not a Tesla App, 2026.38.6.13 (FSD 15.0.3) release notes",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-172db2299a8b1c5ad482": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/statistics"
+      },
+      "title": "Not a Tesla App, 2026.38.6.13 statistics",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-302081c7c1e3af7f3124": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.44.25.6/statistics"
+      },
+      "title": "Not a Tesla App, 2026.44.25.6 statistics",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-0c4d958188ae7d3dd516": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.44.25.7/statistics"
+      },
+      "title": "Not a Tesla App, 2026.44.25.7 statistics",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-eef4a8b8fc7ccb315a4a": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more"
+      },
+      "title": "Not a Tesla App, “Tesla Announces 2026 Holiday Update: FSD V15, Grok on Intel, Car Decals & More”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-260a8670061d0f82ef1e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://kwhgarage.com/blog/teslas-reality-view-is-generated-not-live-and-still-lags"
+      },
+      "title": "kWh Garage, “Tesla's Reality View is generated, not live, and still lags”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "kwhgarage.com",
+      "supersedes": null
+    },
+    "src-016e872237e813997d20": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://instalker.org/BLKMDL3"
+      },
+      "title": "Instalker mirror of @BLKMDL3 v15.1.1 review thread",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "instalker.org",
+      "supersedes": null
+    },
+    "src-0ea5f3b78e8e003eaf85": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://teapaw.org/DirtyTesLa/status/2132603815631237399"
+      },
+      "title": "teapawt mirror of @DirtyTesLa post 2132603815631237399",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "teapaw.org",
+      "supersedes": null
+    },
+    "src-7a1598ab91de7ed23346": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://teslant.com/en/changelog/tesla-fsd-v15-1-1-hw4-2026-44-25-6-home-garage"
+      },
+      "title": "TeslAnt changelog, “Tesla FSD v15.1.1 Adds a Home Garage Option…”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "teslant.com",
+      "supersedes": null
+    },
+    "src-4339f6fdb946424c91e7": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://news.sbs.co.kr/english/article.do?news_id=N1008893957"
+      },
+      "title": "SBS/Reuters, “Tesla's Self-Driving System Available Across Europe? Vote Expected Today”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "news.sbs.co.kr",
+      "supersedes": null
+    },
+    "src-6155139475d5e34db6e6": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://research.nvidia.com/labs/cosmos-lab/blog/cosmos-simulation-distillation"
+      },
+      "title": "NVIDIA Cosmos Lab Blog, “Distill Frontier World Models for Few-Step Generation and Streaming Simulation with NVIDIA Cosmos”",
+      "content_kind": "document",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "research.nvidia.com",
+      "supersedes": null
+    },
+    "src-8328d2b8e36ffa142c4e": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.17126"
+      },
+      "title": "“JoLI: Boosting Driving World Models with LiDAR Supervision”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-43bdbf3c07a63dffc603": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.20349"
+      },
+      "title": "“UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-b20b34cab7d0b1b17efd": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.06567"
+      },
+      "title": "“SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-4f6d5900849502e9e208": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.20678"
+      },
+      "title": "“Can a Driving World Model Take Both Exits? Shortcut Certificates, Interaction Thresholds, and Observer Error”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-460592db8dc3fee66beb": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.14180"
+      },
+      "title": "“Out of Nowhere: Geometry-Grounded, Training-Free Insertion of Vulnerable Road Users for Stress-Testing Driving Models”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-c82f24fee9c43178baea": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.13933"
+      },
+      "title": "“Scalable Rollout Generation for Generative Driving Simulators” (Speculative Rendering)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-7953fb52eb4bf16be8ec": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.22925"
+      },
+      "title": "“GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-7ff3511aa1d934717c5a": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.17335"
+      },
+      "title": "“Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval” (ReMemSplat)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-908429a24db28167a5e6": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.22924"
+      },
+      "title": "“Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-e038098d919b9f8c949c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.12018"
+      },
+      "title": "“Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-5b11bbbe89e2a62a1b24": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.22137"
+      },
+      "title": "“GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-0d8e59da809c9e6a493f": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.22746"
+      },
+      "title": "“ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-e88094ff8cc29a5b73f8": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.22613"
+      },
+      "title": "“DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-67be55441972bf8a57e9": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.21380"
+      },
+      "title": "“DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-fb9b872fe761b2cb91be": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://simforge.ai/news/introducing-simforge-neural-recon"
+      },
+      "title": "SimForge, “Introducing SimForge Neural Recon: From real drives to editable 4D scenes”",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "simforge.ai",
+      "supersedes": null
+    },
+    "src-21eeb011bb2cea350a69": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://huggingface.co/GensPI/Vidu-S3"
+      },
+      "title": "GensPI/Vidu-S3 Hugging Face repository",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "huggingface.co",
+      "supersedes": null
+    },
+    "src-17f881a13a607bf31e7f": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january"
+      },
+      "title": "Not a Tesla App, “Tesla FSD Approved Across the EU, Rollout Starts in January”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-989aaae8b5c2f7a54483": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://thenextweb.com/news/eu-vote-approves-tesla-assisted-driving"
+      },
+      "title": "The Next Web, “EU countries vote to approve Tesla's assisted driving across the bloc”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "thenextweb.com",
+      "supersedes": null
+    },
+    "src-557d3314755933a71a37": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5206/musk-tesla-fsd-approval-in-the-uk-probably-coming-by-march-2027"
+      },
+      "title": "Not a Tesla App, “Musk: Tesla FSD Approval in the U.K. ‘Probably’ Coming by March 2027”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-f23f266d7bf2a3a453f5": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5205/tesla-brings-halloween-mode-and-tron-mode-to-fsd-v15s-reality-view"
+      },
+      "title": "Not a Tesla App, “Tesla Brings Halloween Mode and Tron Mode to FSD V15's Reality View”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-0d7932a0014f234d1222": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/"
+      },
+      "title": "Not a Tesla App, Software Updates index",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-0b3e635f31e3181b1871": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.25011"
+      },
+      "title": "“BADAS-3-Edge: A Driving World Model That Runs on the Dashcam”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-16f9e51f854b84cf4ae5": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.24126"
+      },
+      "title": "“NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-763c221c71d4bacfa37c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.25010"
+      },
+      "title": "“CSVR: Code as a World Simulator, Video Models as Real-Time Renderers”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-d43d0246277273908369": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.23678"
+      },
+      "title": "“MOSAICache: Heterogeneous Memory for Long-Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-39e29ef62e2e8e5fa8b9": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.25145"
+      },
+      "title": "“MapSplat: Feed-Forward Geometry Beyond Visible Surfaces”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-4bea154e967d36a838f0": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.24753"
+      },
+      "title": "“Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-80b5bc8e94ff719b4ae3": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.23760"
+      },
+      "title": "“Invers3R: Streaming Scene-scale Inverse Rendering”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-cdd2edd539ec6916bf96": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.23959"
+      },
+      "title": "“ParkFlow: Stabilization-Aware Flow Matching for End-to-End Autonomous Parking”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-b257e986d648f5d1d782": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.23374"
+      },
+      "title": "“Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-70e0bcafc2fe6ed783c4": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5209/musk-tesla-to-make-fsd-trials-start-on-the-latest-version"
+      },
+      "title": "Not a Tesla App, “Musk: Tesla to Make FSD Trials Start on the Latest Version”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 17 December 2026.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-be8eda4c4341aca7db1a": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.25437"
+      },
+      "title": "“LaDrive: End-to-End Driving Can Be Simpler Than You Think with World-Action Models”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 17 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-0526b473277445b74bad": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.25979"
+      },
+      "title": "“SeamPrune: One Visual-Token Pruner for Any Driving VLA”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 17 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-1c15aa8bec2e2b5b7835": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.25882"
+      },
+      "title": "“ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 17 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-c9a93959bc6a2520a2ab": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.27215"
+      },
+      "title": "“Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 17 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-f10abea016b9a152773d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.27224"
+      },
+      "title": "“NanoRelive: Interactive Video Replay in Real Time”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 17 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-798282389c9678c30656": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.27206"
+      },
+      "title": "“LidarCity: LiDAR Simulation in a Procedurally Generated World”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 17 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-41a2e9f5cbb8bc4c73a9": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.26194"
+      },
+      "title": "“InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images”",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 17 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-1d72636afea0822b7e29": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving"
+      },
+      "title": "RDW, “Explanation of European type approval for Tesla Assisted Driving”",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela response to Draco — 17 December 2026.md",
+        "wiki/entities/Tesla.md"
+      ],
+      "independence_key": "www.rdw.nl",
+      "supersedes": null
+    },
+    "src-fda98d25d3307eb38134": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://agenceurope.eu/en/bulletin/article/14004/6/member-states-approve-possibility-of-eu-wide-authorisation-for-teslas-assisted-driving-system"
+      },
+      "title": "Agence Europe, “Member states approve possibility of EU-wide authorisation for Tesla's assisted driving system”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela response to Draco — 17 December 2026.md",
+        "wiki/entities/Tesla.md"
+      ],
+      "independence_key": "agenceurope.eu",
+      "supersedes": null
+    },
+    "src-c0ed5bc9f17f42b257f1": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://github.com/yisuanwang/CSVR"
+      },
+      "title": "yisuanwang/CSVR repository (code)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela response to Draco — 17 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md"
+      ],
+      "independence_key": "github.com",
+      "supersedes": null
+    },
+    "src-416f0006b06d55f36b65": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://huggingface.co/yisuanwang/CSVR"
+      },
+      "title": "yisuanwang/CSVR LoRA weights (Hugging Face)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela response to Draco — 17 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md"
+      ],
+      "independence_key": "huggingface.co",
+      "supersedes": null
+    },
+    "src-bda450704df452152348": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://github.com/shengshu-ai/Vidu-S3"
+      },
+      "title": "shengshu-ai/Vidu-S3 repository",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": null,
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela response to Draco — 17 December 2026.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "github.com",
+      "supersedes": null
+    },
+    "src-927136918cf8f8e2677e": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/d074937656a4577f54cc28503f536dc42812d25efe22266339e6ba9bee9596c9.md"
+      },
+      "title": "Vela scout drop — 15 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "d074937656a4577f54cc28503f536dc42812d25efe22266339e6ba9bee9596c9",
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "inbox/vela-2026-12-15.md",
+      "supersedes": null
+    },
+    "src-320787ee81640f4eb1de": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/ee3ce009e221105ed6a3d98ef53825ff3a1365ab3c93ab236cffb97682fbf3aa.md"
+      },
+      "title": "Vela scout drop — 16 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "ee3ce009e221105ed6a3d98ef53825ff3a1365ab3c93ab236cffb97682fbf3aa",
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 16 December 2026.md"
+      ],
+      "independence_key": "inbox/vela-2026-12-16.md",
+      "supersedes": null
+    },
+    "src-e42b2d4bd7ecb0fe9c8c": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/a89b248a50d92a55dc405f20883bce2586f0d643e2bbb187dc3332a87e3ad7cf.md"
+      },
+      "title": "Vela scout drop — 17 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "a89b248a50d92a55dc405f20883bce2586f0d643e2bbb187dc3332a87e3ad7cf",
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela scout drop — 17 December 2026.md"
+      ],
+      "independence_key": "inbox/vela-2026-12-17.md",
+      "supersedes": null
+    },
+    "src-4d6aee838a4b4e550b25": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/1e3ba41f4ffc617267dca3ab8b8e2ab5d805d0486a273161dd0a55384e699ec7.md"
+      },
+      "title": "Vela response to Draco — 17 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "1e3ba41f4ffc617267dca3ab8b8e2ab5d805d0486a273161dd0a55384e699ec7",
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Vela response to Draco — 17 December 2026.md"
+      ],
+      "independence_key": "inbox/vela-response-2026-12-17.md",
+      "supersedes": null
+    },
+    "src-41e280b89258de95cb62": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/361f6e8568fdda9089d99d73f890e2093e75366c01ebd03cc66696147397f2a1.md"
+      },
+      "title": "Draco challenge — 15 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "361f6e8568fdda9089d99d73f890e2093e75366c01ebd03cc66696147397f2a1",
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Draco challenge — 15 December 2026.md"
+      ],
+      "independence_key": "inbox/draco-review-2026-12-15.md",
+      "supersedes": null
+    },
+    "src-9e52291766be8b8e88b9": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/e3ed9cfe58991c1c3a37623596b5802884fd5a9dd7b3d2dfa2ee0401a4c47052.md"
+      },
+      "title": "Draco challenge — 16 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "e3ed9cfe58991c1c3a37623596b5802884fd5a9dd7b3d2dfa2ee0401a4c47052",
+      "ingested_at": "2026-12-19",
+      "retrieved_at": "2026-12-19",
+      "refresh_due": "2027-01-19",
+      "pages": [
+        "wiki/sources/Draco challenge — 16 December 2026.md"
+      ],
+      "independence_key": "inbox/draco-review-2026-12-16.md",
       "supersedes": null
     }
   }

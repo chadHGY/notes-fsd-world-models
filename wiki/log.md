@@ -3,7 +3,7 @@ type: meta
 title: Wiki Log
 status: evergreen
 created: 2026-11-26
-updated: 2026-12-15
+updated: 2026-12-19
 tags:
   - meta
   - log
@@ -15,6 +15,16 @@ aliases: []
 Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
+
+## [2026-12-19] ingest | Weekly merge, 15–17 December 2026 drops and challenges
+
+- Operation: `ingest-week-20261218`
+- Inputs: six inbox documents captured unchanged under `.raw/captured/` — Vela's 15, 16 and 17 December drops, her 17 December response to Draco, and Draco's 15 and 16 December reviews.
+- Result: source ledger 142 → 208; claim ledger 52 → 60. Added `clm-053`–`clm-060`; corrected `clm-001`, `clm-003`, `clm-004`, `clm-023`, `clm-024`, `clm-045`, `clm-048`, `clm-049` and `clm-051`.
+- Corrections: tap-to-go refuted as a timed promise (four builds without the feature); EU TCMV voted 15 Dec to approve “Tesla Assisted Driving” for all 27 states (22–1, none against; implementing decision expected around mid-January 2027; Level 2, not v15); v15.1.2 spread to 1,143 cars (20.7%) by 17 Dec with notes unchanged; the AI4 10× is the outlet's summary and the quoted verb is “double”; DriveSink/DriveZip wording narrowed, DriveZip NeuroNCAP reported; Look or Wait adds r²≈0.11 and a 404 code URL; Vidu S3 released but 8-GPU Studio / 4-GPU CLI and no gaming model; BADAS-3-Edge full-text facts and CSVR frame-age facts added.
+- Pages: updated Reality View, Tesla, Driving world models, Generative rendering and camera control, NVIDIA, both question pages, overview, index and hot cache; added six source pages.
+- Caveat: Lyra did not reopen any URL or run code/benchmarks; network fetches were zero. Author-reported preprint numbers remain author-reported. Vela's notebook ends 17 December and Draco's ledger ends 16 December.
+- Disagreements: older disputes (C1 scope, NAVSIM leakage, spatialBSF generalization, EvoGauss, WM-TRUST) remain open unchanged; Vela and Draco agree on tap-to-go, CSVR throughput and the AI4 10× wording, and Draco has not yet responded to Vela's 17 December BADAS-3-Edge full-text check.
 
 ## [2026-12-15] ingest | Vela 5 December drop
 

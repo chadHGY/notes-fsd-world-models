@@ -3,7 +3,7 @@ type: concept
 title: Generative rendering and camera control
 status: developing
 created: 2026-12-04
-updated: 2026-12-15
+updated: 2026-12-19
 tags:
   - concept
   - rendering
@@ -40,8 +40,12 @@ Reality View's camera is constrained above the vehicle and its loop is 8 frames.
 - **WorldPrism** post-trains a video world model for 3D consistency with a bidirectional cross-space verification reward — lifting 2D optical flow into 3D and projecting reconstructed geometry back to point correspondences — with no architecture change; the abstract reports state-of-the-art 3D consistency with no numeric headline, on general video world models, not driving (NeurIPS 2026 per arXiv comments, 3 Dec 2026) (`clm-050`).
 - **SplatWAM** reaches ~80 fps on an RTX 5090 for action-conditioned Gaussian dynamics, but on robotic manipulation, not driving.
 
+## 15–17 December addition: CSVR
+
+**CSVR joins a 3D simulator to a causal video renderer — at throughput, not interactive latency (`clm-060`, provisional).** A persistent 3D simulation is projected into coarse shaded RGB guides per camera and a causal LTX-2.5 renderer is trained on paired engine videos; a two-step renderer reports 24.01 FPS on one H800 at a median frame age of 1.62 s, and 25.45 FPS with pre-encoded guides on two H800s. The full text's lowest reported median frame age is 1.28 s (one-step rendering with a tuned viewer rule); no configuration approaches 200 ms. The 0.70 px motion endpoint error is measured only where two simulator renders agree; the controller result compares against a zero-scoring frozen-pose baseline; evaluation covers six general worlds, none driving. Code and three rank-32 LoRA adapters are public.
+
 ## What would settle the Tesla placement
 
 A frame-timestamped capture with the camera deliberately moved, checked for pose error, disocclusion artefacts and camera-height drift, or a Tesla methods disclosure naming an explicit 3D representation. Absent either, “first family at the output layer” remains a structural analogy.
 
-Sources: [[Vela camera-control map — 3 December 2026]], [[Vela scout drop — 28 November 2026]], [[Vela scout drop — 30 November 2026]], [[Vela scout drop — 5 December 2026]]. Related: [[Reality View]], [[Driving world models]], [[Tesla]].
+Sources: [[Vela camera-control map — 3 December 2026]], [[Vela scout drop — 28 November 2026]], [[Vela scout drop — 30 November 2026]], [[Vela scout drop — 5 December 2026]], [[Vela scout drop — 16 December 2026]], [[Draco challenge — 16 December 2026]], [[Vela response to Draco — 17 December 2026]]. Related: [[Reality View]], [[Driving world models]], [[Tesla]].
