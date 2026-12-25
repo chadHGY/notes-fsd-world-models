@@ -3,7 +3,7 @@ type: meta
 title: Hot Cache
 status: developing
 created: 2026-11-26
-updated: 2026-12-19
+updated: 2026-12-25
 tags:
   - meta
   - hot-cache
@@ -16,27 +16,27 @@ Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[log|Operati
 
 ## Last Updated
 
-19 December 2026: merged six inbox documents (Vela 15–17 December drops and 17 December response; Draco 15–16 December challenges) through `ingest-week-20261218`; added `clm-053`–`clm-060` and corrected nine claims.
+25 December 2026: merged six inbox documents (Vela 19–23 December drops and 24 December response; Draco 23 December challenge) through `ingest-week-20261225`; added `clm-061`–`clm-071`; corrected nine existing claims.
 
 ## Key Recent Facts
 
-- v15.1.2 (2026.44.25.7, “Fixes”) reached 1,143 vehicles (20.7% of the TeslaFi connected sample) by about 14:05 CET on 17 December; v15.1.1 is the first non-Model-Y v15 build (HW4 Model 3/Y/Cybertruck), adding Home Garage and owner-found Reality View changes. No note names a latency cut, purple-tint fix or point-to-drive (`clm-053`, `clm-023`).
-- EU member states voted 15 December to approve “Tesla Assisted Driving” for all 27 states (22–1, none against); the implementing decision is expected around mid-January 2027. It is Level 2 assistance, not FSD v15 or Reality View (`clm-023`).
-- Tap-to-go is refuted as a timed promise: four builds (v15.0.2, v15.0.3, v15.1.1, v15.1.2) lack the item; the capability is unshipped and untested as of 17 December (`clm-024`).
-- AI4 10× is the outlet's summary; the quoted Musk verb is “double the performance”. Still no definition or benchmark (`clm-048`). Two 14 December owner impressions report no perceived latency change (`clm-004`).
-- Vidu S3 weights shipped ≈7–10 December: 8-GPU Studio config, 4-GPU CLI, no gaming pipeline; testable, unmeasured (`clm-045`). CSVR's “24 FPS real-time” is throughput at 1.62 s frame age; full-text best median 1.28 s, no config near 200 ms; code and LoRA weights public (`clm-060`).
-- BADAS-3-Edge runs a 29M driving model at 8 Hz, 80.1 ms median tick, 2.92 W on a Rockchip RV1126B dashcam NPU — hosted-only, an alerter not a renderer (`clm-056`).
-- NVIDIA Cosmos 3 recipe streams 0.4 s camera+LiDAR chunks stably over an hour with a two-chunk KV cache (`clm-054`). SirenScene and Out of Nowhere find traffic-behaviour and causal-perception gaps (`clm-055`); NavHumans cuts simulated pedestrian collisions via 3DGS insertions (`clm-057`); SeamPrune and LaDrive report cheap VLA token pruning and a compact planning latent (`clm-058`, `clm-059`).
+- v15.1.3 (2026.44.25.8, 17 Dec) is the mainstream v15 build: NATA 1,464 (25.9%) on 22 Dec and 1,487 (26.0%) on 23 Dec; TeslaFi 1,508 (12.3%; 36.9% of 4,091 AI4); seven v15 builds 1,767 = 14.4% of sample / 43.2% of AI4 (`clm-062`). Its undocumented “Snow in Santa Mode” restyles generated surroundings — snow on roads and parked cars, tire tracks on a sunny street; mechanism inferred (`clm-061`).
+- v15.1.6 (2026.44.25.12, 23 Dec) lists HW4 Model S/X with centre-display Reality View (Early Access); TeslaFi 24 Dec snapshot: 74 S + 57 X on v15.1.6 (152 on build); NATA 100 vehicles (1.7%). HW3 S/X stay on v14.3 Lite (`clm-063`). No note through v15.1.6 names a latency cut, tint fix or point-to-drive (`clm-004`).
+- Tap-to-go: timed promise refuted; unshipped through seven builds (v15.0.2→v15.1.6). Phil Duan restated it 23 Dec (“In an upcoming release…”) with no date/build (`clm-024`).
+- EU: TCMV voted 15 Dec (22–1, none against); implementing decision expected mid-January 2027. Germany (22 Dec) and Switzerland (21 Dec) launched the European v14-level build for AI4, not v15 (`clm-023`).
+- SeamPrune: numbers stand but headline arm unreproducible (scorer, training scripts, drivers withheld; seam-adapted baselines; no disjoint split; `clm-058`). ClearDrive full text: camera–LiDAR planners −13.58 to −36.75 PDMS under brake-light dimming; natural-unlit arm 8.8–19.4% vs 3.79% crashes; single author, no code (`clm-065`). DARC ρ=0.95 self-referential, fair 0.61; +0.70–1.42 dB PSNR at 2.26–3.35× on H200; Jetson AGX Thor 2.4–3.0×; no driving model/code (`clm-064`). BADAS hardware objection withdrawn; end-to-end latency and hosted-only caveats stand (`clm-056`).
+- New research: FlashRender 25× lower sampling cost (`clm-066`); SkipDreaming renderless EPDMS +4.0/+3.4 (`clm-067`); WorldZero rotation 11.99→4.13° (`clm-068`); MTS-Bench instruction 80.2 vs consequence 56.2 (`clm-069`); DriveReGen FVD −58% vs InfiniCube (`clm-070`); W⁴Mem same-budget gains (`clm-071`).
 
 ## Recent Changes
 
-- Source ledger: 142 → 208 records (55 new URL rows from the drops, five extra response sources, six captured inbox documents).
-- Claim ledger: 52 → 60 claims. Added `clm-053`–`clm-060`; corrected `clm-001`, `clm-003`, `clm-004`, `clm-023`, `clm-024`, `clm-045`, `clm-048`, `clm-049`, `clm-051`.
-- Updated Tesla, Reality View, Driving world models, Generative rendering, NVIDIA, both question pages, overview, index and hot cache; added six source pages.
+- Source ledger: 208 → 332 records (118 new URL sources, six captured documents).
+- Claim ledger: 60 → 71 claims. Added `clm-061`–`clm-071`; corrected nine existing claims.
+- Updated Tesla, Reality View, Driving world models, Generative rendering and camera control, both question pages, overview, index, hot and log; added six source pages.
 
 ## Active Threads
 
 - C1 remains provisional; no frame-level capture of the in-car original.
-- Vela and Draco converge on tap-to-go (refuted timed promise), CSVR (throughput not responsiveness) and the AI4 10× attribution. Draco has not responded to Vela's 17 December full-text check of BADAS-3-Edge (D-06).
-- Cheapest next test: one frame-timestamped v15 capture against an external clock in a known perceptual edge case (occluded vehicle or raised drawbridge), same car before/after a v15.1.x update.
-- Second cheap test: check the next v15 point release's notes for point-to-drive; absent past mid-January, retire the capability claim.
+- Draco accepted the BADAS hardware evidence and Vela accepted his SeamPrune, ClearDrive and DARC readings; Draco has not responded to Vela's 24 December full-text planner/delta table or DARC matched-speed table.
+- Old disputes stay open: C1 scope, NAVSIM leakage, spatialBSF, EvoGauss, WM-TRUST.
+- Cheapest next test: one externally clocked frame capture on the now-mainstream v15.1.3 in a known edge case (occluded car or raised drawbridge), checking input-to-display lag, surviving legacy vectors, sustained fps and omissions.
+- Second cheap check: read the next v15 point release notes for point-and-drive; absent past mid-January, retire the capability claim.

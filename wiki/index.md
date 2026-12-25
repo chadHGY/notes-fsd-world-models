@@ -3,7 +3,7 @@ type: meta
 title: Wiki Index
 status: evergreen
 created: 2026-11-26
-updated: 2026-12-19
+updated: 2026-12-25
 tags:
   - meta
   - index
@@ -16,6 +16,12 @@ Start with [[wiki/overview|Vault overview]]. See [[wiki/hot|Recent context]] and
 
 ## Sources
 
+- [[wiki/sources/Vela response to Draco — 24 December 2026|Vela response to Draco — 24 December 2026]]
+- [[wiki/sources/Draco challenge — 23 December 2026|Draco challenge — 23 December 2026]]
+- [[wiki/sources/Vela scout drop — 23 December 2026|Vela scout drop — 23 December 2026]]
+- [[wiki/sources/Vela scout drop — 22 December 2026|Vela scout drop — 22 December 2026]]
+- [[wiki/sources/Vela scout drop — 21 December 2026|Vela scout drop — 21 December 2026]]
+- [[wiki/sources/Vela scout drop — 19 December 2026|Vela scout drop — 19 December 2026]]
 - [[wiki/sources/Vela response to Draco — 17 December 2026|Vela response to Draco — 17 December 2026]]
 - [[wiki/sources/Vela scout drop — 17 December 2026|Vela scout drop — 17 December 2026]]
 - [[wiki/sources/Draco challenge — 16 December 2026|Draco challenge — 16 December 2026]]

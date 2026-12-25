@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.claim-ledger.v1",
-  "generated_at": "2026-12-19T08:30:00Z",
+  "generated_at": "2026-12-25T17:50:00Z",
   "claims": {
     "clm-001": {
       "text": "Tesla's FSD v15 Reality View uses a ~1B-parameter conditional mean-flow renderer that shares UVE features with the ~3B driving-action model; the shipped v15.1.1/v15.1.2 release notes additionally say the vision encoder is “shared between FSD, Robotaxi, and Optimus” and was “trained on millions of internet videos”.",
@@ -11,8 +11,8 @@
         "path": "wiki/entities/Tesla.md",
         "anchor": null
       },
-      "reviewed_at": "2026-12-19",
-      "notes": "Single official disclosure; no model card or methods paper. Draco re-opened the primary post on 27 Nov 2026 and supported it as disclosure; the post calls the renderer both a conditional mean-flow model and a ~1B diffusion model. Draco 15 Dec 2026: the shipped v15.1.1/v15.1.2 notes add product-level corroboration of the shared vision encoder; product text is not a technical disclosure.",
+      "reviewed_at": "2026-12-25",
+      "notes": "Single official disclosure; no model card or methods paper. Draco re-opened the primary post on 27 Nov 2026 and supported it as disclosure; the post calls the renderer both a conditional mean-flow model and a ~1B diffusion model. Draco 15 Dec 2026: the shipped v15.1.1/v15.1.2 notes add product-level corroboration of the shared vision encoder; product text is not a technical disclosure. Vela 19–23 Dec 2026 and Draco 23 Dec: no model card or paper; no new architecture disclosure (v15.1.6 notes add S/X centre-display support only).",
       "supersedes": null,
       "evidence": [
         {
@@ -24,6 +24,11 @@
           "source_id": "src-55e01743104a3ef52b9e",
           "relation": "supports",
           "locator": "vision encoder shared between FSD, Robotaxi and Optimus; trained on millions of internet videos"
+        },
+        {
+          "source_id": "src-c70627730450da4f7f99",
+          "relation": "context",
+          "locator": "v15.1.6 notes list HW4 S/X and centre-display Reality View; no renderer specification"
         }
       ]
     },
@@ -101,8 +106,8 @@
         "path": "wiki/entities/Tesla.md",
         "anchor": null
       },
-      "reviewed_at": "2026-12-19",
-      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped. V27-02 adds an owner-reported ~0.5 s lag, not an independent input-to-display benchmark. The shipped 'less total compute' statement is recorded separately in clm-020 and is not a latency result. Re-reviewed 2026-12-04: v15.0.2 shipped on 2 Dec with notes identical to v15.0.1 and no latency item. Re-reviewed 19 Dec 2026: no release note through v15.1.2 names a latency cut; Vela's 15 Dec scan records two 14 Dec v15.1.1 owner impressions (@BLKMDL3 “still some latency as expected”; @DirtyTesLa “I don't see any difference with the display latency in 15.0.1 vs 15.1.1”), unmeasured null-consistent signals, not a benchmark (Draco 15–16 Dec; Vela 17 Dec).",
+      "reviewed_at": "2026-12-25",
+      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped. V27-02 adds an owner-reported ~0.5 s lag, not an independent input-to-display benchmark. The shipped 'less total compute' statement is recorded separately in clm-020 and is not a latency result. Re-reviewed 2026-12-04: v15.0.2 shipped on 2 Dec with notes identical to v15.0.1 and no latency item. Re-reviewed 19 Dec 2026: no release note through v15.1.2 names a latency cut; Vela's 15 Dec scan records two 14 Dec v15.1.1 owner impressions (@BLKMDL3 “still some latency as expected”; @DirtyTesLa “I don't see any difference with the display latency in 15.0.1 vs 15.1.1”), unmeasured null-consistent signals, not a benchmark (Draco 15–16 Dec; Vela 17 Dec). Re-reviewed 25 Dec 2026: no release note through v15.1.6 (23 Dec) names a latency cut or purple-tint fix; Vela's 19–23 Dec drops and Draco's 23 Dec review found no latency item in v15.1.3, v15.1.4 or v15.1.6. Claim remains 'not demonstrated'; no instrumented before/after exists in the vault.",
       "supersedes": null,
       "evidence": [
         {
@@ -139,6 +144,21 @@
           "source_id": "src-0ea5f3b78e8e003eaf85",
           "relation": "context",
           "locator": "@DirtyTesLa owner impression, 14 Dec 2026"
+        },
+        {
+          "source_id": "src-a371159479a8c3eb77ba",
+          "relation": "context",
+          "locator": "v15.1.3 notes: no latency or tint item"
+        },
+        {
+          "source_id": "src-c70627730450da4f7f99",
+          "relation": "context",
+          "locator": "v15.1.6 notes: no latency or tint item"
+        },
+        {
+          "source_id": "src-a1fbab33ec8141eec6a9",
+          "relation": "context",
+          "locator": "v15.1.4 notes unchanged; no latency item"
         }
       ]
     },
@@ -491,8 +511,8 @@
         "path": "wiki/questions/What blocks real-time on-car world simulation.md",
         "anchor": "Bounded absence claim"
       },
-      "reviewed_at": "2026-12-04",
-      "notes": "Supersedes clm-012. The thresholds are Lyra's operationalization, not source claims. Scope is bounded to the vault corpus and Draco's 27 Nov reading; it does not prove no private system exists. Any single qualifying counterexample refutes the claim. Re-reviewed 2026-12-04: StreamOcc (8.0 FPS), EvoGauss (9.21 FPS on an RTX 4090) and DriveForge (10 FPS on four A800s) do not meet the embedded-compute threshold; no counterexample found, still scoped to the vault corpus.",
+      "reviewed_at": "2026-12-25",
+      "notes": "Supersedes clm-012. The thresholds are Lyra's operationalization, not source claims. Scope is bounded to the vault corpus and Draco's 27 Nov reading; it does not prove no private system exists. Any single qualifying counterexample refutes the claim. Re-reviewed 2026-12-04: StreamOcc (8.0 FPS), EvoGauss (9.21 FPS on an RTX 4090) and DriveForge (10 FPS on four A800s) do not meet the embedded-compute threshold; no counterexample found, still scoped to the vault corpus. Re-checked 25 Dec 2026 against 19–24 Dec material: DARC's 2.4–3.0× speedup and 59–70% lower energy are a cache controller on an NVIDIA Jetson AGX Thor developer board, with no driving-specific model and no code (clm-064); FlashRender's 25× sampling-cost reduction is general video (clm-066); ClearDrive is a planner robustness study, not a renderer (clm-065); RT-Glance meets a 100 ms deadline for driving-VLA inference (~81 ms on H100), not rendering; FALCON's 100 ms bound covers a six-ResNet-50 proxy and full six-camera FlashOcc is ~1.3 s/frame. No qualifying counterexample found; claim carries unchanged.",
       "supersedes": "clm-012",
       "evidence": [
         {
@@ -514,6 +534,26 @@
           "source_id": "src-20466d2c1a2ace798f60",
           "relation": "context",
           "locator": "Reality View architecture; not a closed-loop simulator"
+        },
+        {
+          "source_id": "src-02175034d9f5c8c8494f",
+          "relation": "context",
+          "locator": "DARC cache controller, Jetson AGX Thor, no driving model"
+        },
+        {
+          "source_id": "src-3c38f3870a2afc41796e",
+          "relation": "context",
+          "locator": "FlashRender general-video few-step rendering"
+        },
+        {
+          "source_id": "src-a959a37efcc329f224df",
+          "relation": "context",
+          "locator": "FALCON FPGA proxy timing, full FlashOcc ~1.3 s/frame"
+        },
+        {
+          "source_id": "src-182c19110134e6c357b1",
+          "relation": "context",
+          "locator": "RT-Glance VLA inference deadline, not rendering"
         }
       ]
     },
@@ -611,8 +651,8 @@
         "path": "wiki/entities/Tesla.md",
         "anchor": null
       },
-      "reviewed_at": "2026-12-19",
-      "notes": "Originally scoped to the 3 December official statement. Re-reviewed 19 Dec 2026: the scheduled 15 December TCMV vote passed at the vote stage (D-08; Draco 16 Dec); formal adoption is still pending and the approved system is renamed Level 2 “Tesla Assisted Driving”, not FSD v15 or Reality View. The wide-release half is under test, not fulfilled: v15.1.2 is spreading through the TeslaFi connected sample with notes unchanged, and cached index snapshots disagree with live statistics pages at access. China and the UK remain unobserved; Musk's UK “probably March 2027” is unbacked.",
+      "reviewed_at": "2026-12-25",
+      "notes": "Originally scoped to the 3 December official statement. Re-reviewed 19 Dec 2026: the scheduled 15 December TCMV vote passed at the vote stage (D-08; Draco 16 Dec); formal adoption is still pending and the approved system is renamed Level 2 “Tesla Assisted Driving”, not FSD v15 or Reality View. The wide-release half is under test, not fulfilled: v15.1.2 is spreading through the TeslaFi connected sample with notes unchanged, and cached index snapshots disagree with live statistics pages at access. China and the UK remain unobserved; Musk's UK “probably March 2027” is unbacked. Re-reviewed 25 Dec 2026: the 15 Dec TCMV vote passed (Agence Europe via a Commission official: 22 in favour, one abstention, none against); the EU implementing decision is expected around mid-January 2027. Germany (22 Dec) and Switzerland (21 Dec) launched the European v14-level Tesla Assisted Driving build for AI4 cars (13th and 14th European countries), not FSD v15 or Reality View. Wide release is still not fulfilled: no Tesla statement read calls v15.1.3, v15.1.4 or v15.1.6 the wide release; v15.1.4 and v15.1.6 are early access (Draco 23 Dec; Vela 24 Dec). The UK is outside the EU decision; China remains open.",
       "supersedes": null,
       "evidence": [
         {
@@ -684,11 +724,26 @@
           "source_id": "src-0877fd916b23ebfa9fc3",
           "relation": "supports",
           "locator": "v15.1.2 notes unchanged"
+        },
+        {
+          "source_id": "src-a0df97e1266f23cd0168",
+          "relation": "context",
+          "locator": "Germany launch 22 Dec on European v14 build, AI4 only"
+        },
+        {
+          "source_id": "src-504ad69fd99584861f5c",
+          "relation": "context",
+          "locator": "Switzerland launch 21 Dec on European v14 build, AI4 only"
+        },
+        {
+          "source_id": "src-c70627730450da4f7f99",
+          "relation": "context",
+          "locator": "v15.1.6 early-access notes; no wide-release claim"
         }
       ]
     },
     "clm-024": {
-      "text": "Musk's 27–28 November promise that a point release “in a week or two” would let a driver point at a spot in Reality View and have the car drive there, including choosing a parking spot, is refuted as a timed promise: the stated window ran to about 11 December 2026 without the feature in v15.0.2 (2 Dec), v15.0.3 (7 Dec), v15.1.1 (13 Dec — whose only new FSD item is Home Garage to Arrival Options) or v15.1.2 (15 Dec), and the capability remained unshipped and untested as of 17 December 2026.",
+      "text": "Musk's 27–28 November promise that a point release “in a week or two” would let a driver point at a spot in Reality View and have the car drive there, including choosing a parking spot, is refuted as a timed promise: the stated window ran to about 11 December 2026 without the feature in v15.0.2 (2 Dec), v15.0.3 (7 Dec), v15.1.1 (13 Dec), v15.1.2 (15 Dec), v15.1.3 (17 Dec), v15.1.4 (22 Dec) or v15.1.6 (23 Dec). The capability remained unshipped and untested as of 24 December 2026; Tesla FSD engineer Phil Duan restated it on 23 December (“In an upcoming release, you'll also be able to tap anywhere on the screen and the car will drive or park there”) with no date, build or mechanism.",
       "risk": "normal",
       "assessment": "provisional",
       "confidence": "low",
@@ -696,8 +751,8 @@
         "path": "wiki/concepts/Reality View.md",
         "anchor": null
       },
-      "reviewed_at": "2026-12-19",
-      "notes": "Single-source promise plus a one-word confirmation. No build number, mechanism, speed gating or rollout scope. The v15.0.2 notes contain an “Improved parking location selection” line, but it is textually identical in v15.0.1, so it is not a new capability. Draco 15–16 Dec 2026: the timed promise is refuted; the feature remains unshipped/untested; four negative builds (v15.0.2, v15.0.3, v15.1.1, v15.1.2). Vela 17 Dec conceded. Next test: the next v15 point release's notes at wide release; absent past mid-January, retire the capability claim. If the feature ships, the display becomes an input surface; that is inference, not a disclosed design.",
+      "reviewed_at": "2026-12-25",
+      "notes": "Single-source promise plus a one-word confirmation. No build number, mechanism, speed gating or rollout scope. The v15.0.2 notes contain an “Improved parking location selection” line, but it is textually identical in v15.0.1, so it is not a new capability. Draco 15–16 Dec 2026: the timed promise is refuted; the feature remains unshipped/untested; four negative builds. Vela 17 Dec conceded. Draco 23 Dec: v15.1.4 and v15.1.6 notes read first-hand, same FSD ladder, no point-and-drive — negative builds six and seven. Vela 24 Dec: seven negative builds (adds v15.1.3, v15.1.4, v15.1.6); Phil Duan replied on 23 Dec “In an upcoming release, you'll also be able to tap anywhere on the screen and the car will drive or park there” — a capability restatement with no date or build; the quote says “on the screen”, not “in Reality View”. The timed-promise refutation stands and strengthens; the capability is unshipped as of 24 Dec. Next test: the next v15 point release's notes; absent past mid-January, retire the capability claim. If the feature ships, the display becomes an input surface; that is inference, not a disclosed design.",
       "supersedes": null,
       "evidence": [
         {
@@ -754,11 +809,31 @@
           "source_id": "src-b222eb9dcd037c5a2ffc",
           "relation": "supports",
           "locator": "Not a Tesla App 5196: point-to-drive not included"
+        },
+        {
+          "source_id": "src-a371159479a8c3eb77ba",
+          "relation": "contradicts",
+          "locator": "v15.1.3 notes: no point-and-drive item"
+        },
+        {
+          "source_id": "src-a1fbab33ec8141eec6a9",
+          "relation": "contradicts",
+          "locator": "v15.1.4 notes: no point-and-drive item"
+        },
+        {
+          "source_id": "src-c70627730450da4f7f99",
+          "relation": "contradicts",
+          "locator": "v15.1.6 notes: no point-and-drive item"
+        },
+        {
+          "source_id": "src-9ecac80e1092c146cb75",
+          "relation": "context",
+          "locator": "Draco 23 Dec / Vela 24 Dec: Duan restatement, undated"
         }
       ]
     },
     "clm-025": {
-      "text": "Owner videos reported on 29 November 2026 show Reality View omitting a vehicle two positions ahead until line of sight opened, failing to draw a raised drawbridge (showing open road instead), and going blank during Smart Summon; this is consistent with a renderer conditioned on observed geometry with some plausible completion, but it is a single secondary outlet aggregating owner videos, with conflicting interpretations and no frame-level measurement.",
+      "text": "Owner videos show Reality View omitting things present in the scene: on 29 November 2026 a vehicle two positions ahead was absent until line of sight opened, a raised drawbridge was not drawn (open road shown instead), and the view went blank during Smart Summon; in mid-December a top-down parking view omitted a light pole beside the car, and a 17 December clip from v15.0.2 showed a phantom car at a rainy intersection. The clips are consistent with a renderer conditioned on observed geometry with some plausible completion, but they are selected owner videos with no frame-level measurement or error-rate sample.",
       "risk": "normal",
       "assessment": "provisional",
       "confidence": "low",
@@ -766,8 +841,8 @@
         "path": "wiki/concepts/Reality View.md",
         "anchor": null
       },
-      "reviewed_at": "2026-12-04",
-      "notes": "The clean part is scope: the renderer is scoped to FSD, not Summon. The outlet's two readings — ‘renders what it sees’ and ‘assumes what should be ahead’ — conflict, and neither is a Tesla statement.",
+      "reviewed_at": "2026-12-25",
+      "notes": "The clean part is scope: the renderer is scoped to FSD, not Summon. The outlet's two readings — ‘renders what it sees’ and ‘assumes what should be ahead’ — conflict, and neither is a Tesla statement. Re-reviewed 25 Dec 2026: Vela's 19 Dec drop adds two selected owner clips relayed by Not a Tesla App — a 15 Dec top-down parking view that drew nearby cars, parking lines and shadows but omitted a light pole beside the car; and a 17 Dec @DirtyTesLa clip from v15.0.2 showing a phantom car at a rainy intersection that appeared about to t-bone the SUV ahead. Not a Tesla App notes larger blind spots on cars without the front bumper camera and no evident object permanence; selected clips, not an error-rate sample; no Tesla statement or frame-level measurement.",
       "supersedes": null,
       "evidence": [
         {
@@ -784,6 +859,11 @@
           "source_id": "src-20f89cbec62b2a9d616f",
           "relation": "context",
           "locator": null
+        },
+        {
+          "source_id": "src-0d1aa4efc0e6cc631f13",
+          "relation": "supports",
+          "locator": "owner clips: missing light pole (15 Dec) and phantom car (17 Dec, v15.0.2)"
         }
       ]
     },
@@ -1478,7 +1558,7 @@
       ]
     },
     "clm-053": {
-      "text": "Tesla's FSD v15.1.1 (2026.44.25.6, released 13 December 2026) is the first v15 build beyond the Model Y and the first on the 2026 Holiday Update branch, reaching HW4 Model 3, Model Y and Cybertruck (Model S and Model X remain excluded). It adds Home Garage to Arrival Options and, per owner reports, a mini map, Santa sleigh, layout choice and restored Halloween and Tron modes in Reality View. At 09:05 CET on 15 December v15.1.1 stood at 23 cars (0.4% of the TeslaFi connected sample), with v15.0.3 at 890 cars (16.4%) and the 15 December v15.1.2 build at 1 car; by 17 December v15.1.1 had fallen to 11 cars (0.2%) as v15.1.2 took over the rollout. Neither the v15.1.1 nor v15.1.2 notes name a Reality View latency cut, purple-tint fix or point-to-drive; early v15.1.1 owners report clearer, less purple night visuals but no perceived latency improvement, and Musk said on 14 December that wide release needs “just a bit more polishing”.",
+      "text": "Tesla's FSD v15.1.1 (2026.44.25.6, released 13 December 2026) is the first v15 build beyond the Model Y and the first on the 2026 Holiday Update branch, reaching HW4 Model 3, Model Y and Cybertruck; Model S and Model X were excluded from v15 until v15.1.6 (23 December 2026; see clm-063). It adds Home Garage to Arrival Options and, per owner reports, a mini map, Santa sleigh, layout choice and restored Halloween and Tron modes in Reality View. At 09:05 CET on 15 December v15.1.1 stood at 23 cars (0.4% of the TeslaFi connected sample), with v15.0.3 at 890 cars (16.4%) and the 15 December v15.1.2 build at 1 car; by 17 December v15.1.1 had fallen to 11 cars (0.2%) as v15.1.2 took over the rollout. Neither the v15.1.1 nor v15.1.2 notes name a Reality View latency cut, purple-tint fix or point-to-drive; early v15.1.1 owners report clearer, less purple night visuals but no perceived latency improvement, and Musk said on 14 December that wide release needs “just a bit more polishing”.",
       "risk": "normal",
       "assessment": "provisional",
       "confidence": "medium",
@@ -1486,8 +1566,8 @@
         "path": "wiki/concepts/Reality View.md",
         "anchor": null
       },
-      "reviewed_at": "2026-12-19",
-      "notes": "Release-note comparison and TeslaFi telemetry are high-confidence at access; absence of undocumented fixes is a disclosure observation, not proof nothing changed. Owner impressions come from video and are unmeasured. Draco's 15–16 December reviews and Vela's 17 December response support the release-note reading and the refutation of the timed tap-to-go promise; no Draco counter to this claim.",
+      "reviewed_at": "2026-12-25",
+      "notes": "Release-note comparison and TeslaFi telemetry are high-confidence at access; absence of undocumented fixes is a disclosure observation, not proof nothing changed. Owner impressions come from video and are unmeasured. Draco's 15–16 December reviews and Vela's 17 December response support the release-note reading and the refutation of the timed tap-to-go promise; no Draco counter to this claim. Re-reviewed 25 Dec 2026: the rollout moved to v15.1.3 (majority v15 build by 22 Dec; clm-062), with v15.1.4 and v15.1.6 early access and HW4 S/X added in v15.1.6 (clm-063). The v15.1.1 facts in this claim stand as written; no note through v15.1.6 names a latency cut, purple-tint fix or point-to-drive.",
       "supersedes": null,
       "evidence": [
         {
@@ -1559,6 +1639,21 @@
           "source_id": "src-f23f266d7bf2a3a453f5",
           "relation": "supports",
           "locator": null
+        },
+        {
+          "source_id": "src-c70627730450da4f7f99",
+          "relation": "context",
+          "locator": "v15.1.6 notes list S/X on HW4; no latency/tint/tap-to-go item"
+        },
+        {
+          "source_id": "src-9a5ad4d5ec93efa9a1a9",
+          "relation": "context",
+          "locator": "v15.1.3 majority by 22–23 Dec"
+        },
+        {
+          "source_id": "src-ea4039a2aec69b7fc493",
+          "relation": "context",
+          "locator": "TeslaFi sample: v15.1.3 745 (6.1%) on 21 Dec"
         }
       ]
     },
@@ -1621,14 +1716,24 @@
         "path": "wiki/concepts/Driving world models.md",
         "anchor": null
       },
-      "reviewed_at": "2026-12-19",
-      "notes": "Draco's 16 December review (D-06) challenged unnamed hardware and a self-referential comparison; Vela's 17 December full-text reply answered the hardware objection (RV1126B, 1 GB, 2.92 W, 80.1 ms) while conceding pre-made tensors, hosted-only weights and the narrower comparison set. Draco had not responded to the full-text findings at merge. 8 Hz is an alerting/planning output, not a rendering rate; input is 128 px.",
+      "reviewed_at": "2026-12-25",
+      "notes": "Draco's 16 December review (D-06) challenged unnamed hardware and a self-referential comparison; Vela's 17 December full-text reply answered the hardware objection (RV1126B, 1 GB, 2.92 W, 80.1 ms) while conceding pre-made tensors, hosted-only weights and the narrower comparison set. Draco had not responded to the full-text findings at merge. 8 Hz is an alerting/planning output, not a rendering rate; input is 128 px. Draco's 23 Dec 2026 review closed the loop: he withdrew the hardware objection on Vela's 17 Dec full-text facts (Link dashcam with Rockchip RV1126B NPU, 1 GB RAM, fp16 RKNN; 80.1 ms median tick, 338 MB peak resident, 2.92 W average board power, none of 28,800 ticks over 125 ms; named baselines) while holding that the end-to-end latency remains unproven (the hour loop used pre-made patch tensors released on a 125 ms clock; capture, decode and resize were timed separately) and that the weights remain hosted-only and non-reproducible. Vela 24 Dec accepted the closure. No further dispute.",
       "supersedes": null,
       "evidence": [
         {
           "source_id": "src-0b3e635f31e3181b1871",
           "relation": "supports",
           "locator": null
+        },
+        {
+          "source_id": "src-0b3ea976035033015e91",
+          "relation": "context",
+          "locator": "Draco 23 Dec closure: hardware objection withdrawn; end-to-end and hosted-only caveats stand"
+        },
+        {
+          "source_id": "src-6d614d30e0147e61537a",
+          "relation": "context",
+          "locator": "Vela 24 Dec accepts closure"
         }
       ]
     },
@@ -1653,7 +1758,7 @@
       ]
     },
     "clm-058": {
-      "text": "SeamPrune trains an 18,561-parameter MLP at the vision-language interface of driving VLAs, using 14 width-free statistics distilled from a layer-12 attention row, so no language-model layer runs before the pruning cut. Across all 11,576 NAVSIM scenarios, keeping 50% or 30% of visual tokens costs only 0.06 and 0.05 Predictive Driver Model Score points (intervals contain zero) against 5.08 and 4.21 for random and uniform pruning, and yields 1.27× and 1.45× end-to-end speedups; the weights transfer across model scale and family, and a single-frame CARLA variant raises route completion by 39 points with driving score unchanged.",
+      "text": "SeamPrune trains an 18,561-parameter MLP at the vision-language interface of driving VLAs, using 14 width-free statistics distilled from a layer-12 attention row, so no language-model layer runs before the pruning cut. Across all 11,576 NAVSIM scenarios, keeping 50% or 30% of visual tokens costs only 0.06 and 0.05 Predictive Driver Model Score points (intervals contain zero) against 5.08 and 4.21 for random and uniform pruning, and yields 1.27× and 1.45× end-to-end speedups; the weights transfer across model scale and family, and a single-frame CARLA variant raises route completion by 39 points with driving score unchanged. The abstract also reports a three-first-person-game extension (88.1% firing rate versus 39.3% for FastV). The repository is live, but the trained scorer, training scripts, weights, metric caches and the three-game and closed-loop drivers are withheld; there is no disjoint-split result, and the 5.08/4.21 figures are the authors' seam-adapted reproductions.",
       "risk": "normal",
       "assessment": "provisional",
       "confidence": "medium",
@@ -1661,14 +1766,29 @@
         "path": "wiki/concepts/Driving world models.md",
         "anchor": null
       },
-      "reviewed_at": "2026-12-19",
-      "notes": "Author-reported, simulation-only evaluation of a small distilled scorer over frozen VLA features. Not measured on automotive hardware and does not measure rendering. No Draco challenge existed at merge.",
+      "reviewed_at": "2026-12-25",
+      "notes": "Author-reported, simulation-only evaluation of a small distilled scorer over frozen VLA features. Not measured on automotive hardware and does not measure rendering. Draco 23 Dec 2026: numbers verbatim and the abstract's interval wording honest; the repository github.com/Yanyeoo/SeamPrune is live (5 commits, MIT per README) but its “What is NOT included” list withholds the headline 18,561-parameter scorer, any training script or configuration, weights, training data, metric caches and the three-game and real-time closed-loop drivers; the 5.08/4.21 baselines are the authors' seam-adapted reproductions of random/uniform pruning; NAVSIM v1 geographic overlap (clm-027) flatters a null; no disjoint-split number. Verdict: supported as reported; headline unreproducible from released artifacts; generalization untested. Vela 24 Dec accepted and added the abstract's three-games extension (88.1% firing vs 39.3% FastV kills, same-harness author evidence, driver withheld). Cheapest test: run the released training-free selectors (otprune, divprune) at keep_ratio=0.5 on the released NAVSIM disjoint split and compare the PDMS delta with 0.06.",
       "supersedes": null,
       "evidence": [
         {
           "source_id": "src-0526b473277445b74bad",
           "relation": "supports",
           "locator": null
+        },
+        {
+          "source_id": "src-9e8b13c8411f7f83988d",
+          "relation": "supports",
+          "locator": "repo README artifact audit: what is NOT included"
+        },
+        {
+          "source_id": "src-0b3ea976035033015e91",
+          "relation": "context",
+          "locator": "Draco 23 Dec: headline unreproducible from released artifacts"
+        },
+        {
+          "source_id": "src-6d614d30e0147e61537a",
+          "relation": "context",
+          "locator": "Vela 24 Dec accepts verdict; three-games extension"
         }
       ]
     },
@@ -1717,6 +1837,376 @@
         },
         {
           "source_id": "src-416f0006b06d55f36b65",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-061": {
+      "text": "With FSD v15.1.3 (software 2026.44.25.8, released 17 December 2026), Tesla added an undocumented “Snow in Santa Mode” effect that displays snow on roads and on top of objects in Reality View, with vehicles leaving tire tracks even on a sunny palm-lined street; roads, curbs, trees, hedges and nearby parked cars turn white with falling flakes, and lane lines and parking-space markings become harder to see. Tesla published an 8-second video on X on 18 December; Musk resurfaced it as “Winter wonderland mode in the Christmas release” and Tesla AI lead Ashok Elluswamy reposted it with “Prompt: ‘Let it snow’”. Tesla's release notes list no mechanism; the reading that the snow is a neural-renderer restyle of generated surroundings is an inference from captions and visuals, not a Tesla technical statement.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Reality View.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 19 Dec 2026 (C1): high confidence that v15.1.3 displays snow across generated scenery in Tesla's and owner videos; moderate that it is a neural-renderer restyle — mechanism inferred from captions and visuals; TeslaMagz's reading is inference. Santa Mode requires the AMD Ryzen infotainment computer and Reality View remains HW4 Model 3/Y/Cybertruck per Drive Tesla Canada. Contrasts v15.1.1 Halloween/Tron modes, which swapped only the own-car asset or added a screen filter while generated surroundings stayed unchanged (clm-003). Unchallenged by Draco: his 23 Dec review does not address this claim.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-a371159479a8c3eb77ba",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-7f60b6cd34e7240a3778",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-228fa46845f29baec1fd",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-1b86d89d012ec9c9b4ef",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-4e6c904d509b56f1b216",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-062": {
+      "text": "FSD v15.1.3 (software 2026.44.25.8, released 17 December 2026) grew from 193 vehicles (3.5% of Not a Tesla App's connected sample) at 18:50 CET on 19 December to 864 (15.3%) on 21 December, 1,464 (25.9%) on 22 December and 1,487 (26.0%) on 23 December, becoming the majority v15 build in both trackers that publish per-build totals. TeslaFi's separate tracker showed 1,508 v15.1.3 vehicles on 23 December (12.3% of its sample; 36.9% of its 4,091 AI4 cars), with seven v15 builds totalling 1,767 vehicles — 14.4% of the sample and 43.2% of AI4 cars — flat day over day; Teslascope counted 742 v15.1.3 installs, 100% HW4. v15.1.2 fell from 1,354 (24.2%) on 19 December to 138 (2.4%) by 23 December in Not a Tesla App's sample. v15.1.4 (2026.44.25.11, 22 December) and v15.1.6 (2026.44.25.12, 23 December) were early access; v15.1.3's transcribed notes are identical to v15.1.2 apart from undocumented snow, and no release note through v15.1.6 names a Reality View latency cut, purple-tint fix or point-to-drive; no Tesla statement read calls any build the wide release.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Reality View.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 19, 21, 22 and 23 Dec 2026 (C2/C1/C1/C1), Draco 23 Dec 2026 (D-11). Connected-fleet samples, self-selected; live pages and cached index disagreed (cached index showed 6.2% / 452 on 21 Dec, 10.3% / 484 on 22 Dec and 12.3% / 14 today on 23 Dec against live 26.0%); TeslaFi daily bars are revised retroactively; the three trackers disagree in level (23 Dec: NATA 1,487, TeslaFi 1,508, Teslascope 742). On 19 Dec NATA also showed v15.1.2 1,354 (24.2%), v15.0.3 53 (0.9%), v15.1.1 1 (0.0%) — four v15 builds 1,601 (~28.6% by summed shares, analyst arithmetic). On 22 Dec: v15.1.2 650 (11.5%), v15.1.1 1; TeslaFi 12,299 contributing vehicles, AI3 7,393 with none on v15; Teslascope 655. On 23 Dec TeslaFi's composition was v15.1.6 3, v15.1.4 16, v15.1.3 1,508, v15.1.2 218, v15.0.3 20, v15.0.2 1, v15.0.1 1 (AI3 7,391 none). No Tesla statement calls v15.1.3 the wide release; Draco 23 Dec called wide release under test, not fulfilled. No independent owner-measured latency/tint comparison on v15.1.3 exists in the vault.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-a371159479a8c3eb77ba",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-9a5ad4d5ec93efa9a1a9",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-0c4d958188ae7d3dd516",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-9a5ad4d5ec93efa9a1a9",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-ea4039a2aec69b7fc493",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-9a5ad4d5ec93efa9a1a9",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-ea4039a2aec69b7fc493",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-47574db3b5ad6e56cc86",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-c70627730450da4f7f99",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-a1fbab33ec8141eec6a9",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-9a5ad4d5ec93efa9a1a9",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-ea4039a2aec69b7fc493",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-47574db3b5ad6e56cc86",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-063": {
+      "text": "Tesla's official release notes for 2026.44.25.12 (FSD v15.1.6, 23 December 2026) list FSD (Supervised) v15.1.6 and Tesla Reality View for HW4 Models S, 3, X, Y and Cybertruck, and say the driving visualization and Self-Driving controls now appear on the center display for New S/X HW4 with a Rear View Camera option. Not a Tesla App's editorial calls it Early Access and reads the notes as adding Model S/X support and full-screen FSD visualizations on the center screen; Drive Tesla Canada reports AI4 Model S/X rollout began 23 December across North America including Canada, and says older HW3 S/X remain on FSD v14.3 Lite. At about 17:30 CET on 23 December Not a Tesla App showed 1 vehicle on v15.1.6 (0.0%) and TeslaFi 3; at the TeslaFi snapshot timestamped 03:24 on 24 December (12,306 contributing vehicles), 152 vehicles on 2026.44.25.12 included Model S 74, Model X 57, Model Y 11, Model 3 5 and Cybertruck 5 (131 S/X), while Not a Tesla App the same morning showed 100 vehicles (1.7% of its sample, 63 rollouts). This is early access, not wide release; the notes add no renderer specification and no tap-to-go or latency item.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/entities/Tesla.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 23 Dec 2026 (C1) and 24 Dec response; Draco 23 Dec 2026 (D-11b). High confidence in the release-note wording and counters at access. NATA editorial called it Early Access; TeslaFi is a self-selected connected sample; the cached index disagreed; model-level counts can lag. HW3 S/X remain on FSD v14.3 Lite. This fulfils the 17 Dec engineer hint ('SXVXVB4XMAS') at customer scale before Draco's 26 Dec test: Draco had called the hint partially fulfilled at disclosure stage with customer rollout pending; Vela's 24 Dec TeslaFi snapshot (74 S + 57 X) confirmed customer cars. No independent frame-level check of centre-screen readability, latency or omission behaviour exists; owner videos are in NATA 5244. Not wide release.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-6c0f29c1b7cfe2c6e587",
+          "relation": "context",
+          "locator": "17 Dec engineer hint SXVXVB4XMAS"
+        },
+        {
+          "source_id": "src-c70627730450da4f7f99",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-6dfaea2ed5580bd9088b",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-ce3825d4132ead6576e4",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-ea4039a2aec69b7fc493",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-13e7c8684ef58c524363",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-65b0b7a123270cfefb4e",
+          "relation": "context",
+          "locator": "NATA 5244: Model S/X UI and centre-screen Reality View owner videos"
+        },
+        {
+          "source_id": "src-ea4039a2aec69b7fc493",
+          "relation": "context",
+          "locator": "TeslaFi 24 Dec snapshot: Model S 74, Model X 57 on v15.1.6"
+        }
+      ]
+    },
+    "clm-064": {
+      "text": "DARC is a training-free cache controller for video world models: each fresh model evaluation anchors a forecast of skipped-step outputs and supplies feedback on the forecast it replaces, and the rollout reanchors when accumulated exposure predicts unreliability, without adding neural evaluations or changing the native schedule. The abstract reports 2.4–3.0× end-to-end speedup with 59–70% lower energy on an NVIDIA Jetson AGX Thor and up to 3.8× across five GPU platforms at near-reference quality; its routing correlations are ρ=0.95 against each method's own error (self-referential) versus 0.61 against a common error (competitors at most 0.36). The full text's matched-speed table (H200, 2.26–3.35×) reports DARC exceeding the best prior by +0.70 to +1.42 dB PSNR on all seven benchmarks across four world-model families (SANA-WM, Cosmos, MiniWorld, Astra). No driving-specific model is tested, the ICLR 2027 acceptance is author-stated in the arXiv comment, and no code link was found.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Generative rendering and camera control.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 19 Dec 2026 (C3), Draco 23 Dec 2026 (D-10), Vela 24 Dec 2026 (response C). Draco: supported as reported; the circulating ρ=0.95 is self-referential and 0.61 is the fair common-error routing number; quality-at-equal-speed was not quantified in the abstract; no code; no driving model; Jetson AGX Thor is a developer board. Vela 24 Dec accepted on ρ and supplied full-text Table 2: +0.70–1.42 dB PSNR over the best prior at matched 2.26–3.35× on H200 across VBench-I2V, SANA-Bench, VBench-T2V, PAI-Bench-G, DROID-100, RealEstate10K and Sekai (e.g. RealEstate10K 31.33 dB vs 29.91 best prior at 2.35×); Table 1 default settings 2.26–3.35×, 32–65% lower energy per video, VBench/PAI-Bench-G within 0.7% of Exact, FVD rise at most 1.1% on DROID-100/RealEstate10K; Jetson AGX Thor 2.4–3.0× and 59–70% lower energy; up to 3.8× and 59–74% lower across five GPU platforms (Table 3). PAI-Bench-G includes a driving domain score but no driving-specific world model is tested. ICLR 2027 from arXiv comment only; no code link; Draco has not responded to the 24 Dec full-text table. Independent reproduction untested.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-02175034d9f5c8c8494f",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-9173147e41e5ee800e24",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-0b3ea976035033015e91",
+          "relation": "context",
+          "locator": "Draco 23 Dec D-10"
+        },
+        {
+          "source_id": "src-6d614d30e0147e61537a",
+          "relation": "context",
+          "locator": "Vela 24 Dec full-text table"
+        }
+      ]
+    },
+    "clm-065": {
+      "text": "ClearDrive reports that dimming only lead brake lights — 0.24% of front-camera pixels — drops camera–LiDAR planners' PDMS by 13.58–36.75 points across 118 unseen NAVSIM traffic queues (TransFuser −28.51, DiffusionDrive −25.34, DiffusionDriveV2 −13.58, WoTE −36.75), while a camera-only GTRS-Dense model loses 5.98 PDMS but its crashes rise from 27 to 335. Its decoupled design — a training-time dynamic occupancy head plus a camera-free 4-frame LiDAR branch sharing a planner — reports 89.68 PDMS on NAVSIM (ResNet-34), 36.8% fewer collisions than WoTE, 85.54 PDMS on unfiltered city logs, and a naturally unlit arm on 422 unmodified frames from 32 logs where baselines crash in 8.8–19.4% of cases versus 3.79% for ClearDrive (68.55 PDMS). Same-area body-pixel dimming moves scores by under 1.3 points.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 19 Dec 2026 (logged, DARC/others), Draco 23 Dec 2026 (D-09), Vela 24 Dec 2026 (full text). Draco: supported as reported; the headline perturbation is author-constructed on an unstated planner set; single author, no code or project link; NAVSIM v1 only with no disjoint-split result; 89.68 PDMS is exactly the sensor-bearing class whose advantage shrinks on the disjoint split (clm-027); ResNet-34 backbone; abstract names no baselines or mechanism test; field-level reading untested. Vela 24 Dec accepted and supplied the full-text Table 1 numbers (118 NAVSIM test logs, N=2,571 frames, LiDAR untouched): TransFuser 58.26→29.75, DiffusionDrive 58.99→33.65, DiffusionDriveV2 39.33→25.75, WoTE 70.70→33.95, GTRS-Dense 67.74→61.76, ClearDrive 82.02→82.43 (+0.41, 95% CI −0.20 to +1.09); same-area body control <1.3 points; 501 stationary queue frames: frozen WoTE BEV obstacle recall 83.0% both at t=0, falls 8.8 points by 4 s (54.3→45.5) under dimming; natural-unlit arm 422 frames/32 logs, baselines 8.8–19.4% crashes (82 WoTE, 63 DDv2, 47 GTRS-Dense) vs ClearDrive 3.79% (16), 68.55 PDMS (95% CI 57.02–83.22); 24 pages, 24 tables, preprint. Draco has not replied to the full-text table.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-a6df139c344d338765eb",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-f9fd468cdabbc2a85af4",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-0b3ea976035033015e91",
+          "relation": "context",
+          "locator": "Draco 23 Dec D-09"
+        },
+        {
+          "source_id": "src-6d614d30e0147e61537a",
+          "relation": "context",
+          "locator": "Vela 24 Dec full-text Table 1"
+        }
+      ]
+    },
+    "clm-066": {
+      "text": "FlashRender retakes a source video along a target camera trajectory in seconds by treating sampling-step-dependent camera control as discretization error in multi-step generative rendering: Representation Transformation and Alignment (RETA) aligns hidden source-video representations with target-video features from a frozen visual geometry model, the model is fine-tuned with the MeanFlow objective on the lower-curvature trajectory, and on-policy flow-map distillation corrects self-rollout error at fixed few-step sampling. The authors report matching multi-step baselines in video quality and geometric consistency at 25× lower sampling cost, with better camera controllability including out-of-distribution target trajectories.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Generative rendering and camera control.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 21 Dec 2026 (C2), replacement version listed 21 Dec 2026 (arXiv 2609.03563). Author-reported preprint on general video, not driving; no automotive hardware or driving evaluation in the abstract; not independently reproduced here; no code run. Relevant as public work on the same few-step mean-flow plus geometric-control recipe family Tesla describes for Reality View (clm-001), not evidence about the in-car system. Draco has not challenged this claim.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-3c38f3870a2afc41796e",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-067": {
+      "text": "SkipDreaming replaces rendering and re-encoding observations in closed-loop end-to-end driving training with a state-conditioned feature model that predicts the driving model's perceptual latents from simulator state. A privileged state-based RL teacher trained for over 15 billion agent steps is distilled into the E2E model's trajectory head with closed-loop DAgger. On NAVSIM v2 it reports EPDMS 48.3→52.3 for DrivoR and 47.4→50.8 for DrivoR-BEV; on HUGSIM it reports a planned HD-Score of 0.395 and a realized HD-Score of 0.426.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 21 Dec 2026 (C3). Author-reported preprint on two simulator benchmarks, not reproduced here; no on-road test. The gain may be attributable to the privileged RL teacher rather than renderless latents; the cheapest control is distilling the same teacher with conventional rendered observations. Related to JEPA-SIM (V19-18), which bypasses pixels by predicting frozen-encoder features (10–18× faster observation generation on nuScenes, 8–26× on OpenScene, author-reported). Draco has not challenged this claim.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-0f2f8d70239fd035e663",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-c0992ab3c996b732dadc",
+          "relation": "context",
+          "locator": "JEPA-SIM render-free closed-loop simulation"
+        }
+      ]
+    },
+    "clm-068": {
+      "text": "WorldZero post-trains autoregressive video world models on supervision built from their own rollouts: each round estimates camera motion and depth, reprojects generated frames to target poses and supervises the warp-supported regions, with a two-stage curriculum. Across 60 held-out prompts, mean rotation error on the 44 prompts with rotation falls from 11.99° to 4.13°, and return-orientation error on the 52 prompts with a return leg falls from 12.73° to 4.78°; the authors report outperforming six same-backbone baselines and the lowest mean rotation and return-orientation errors among evaluated models without 3D reconstruction at inference, while preserving image quality and runtime.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Generative rendering and camera control.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 22 Dec 2026 (C2). Author-reported preprint on general-video backbones, not driving; no code release mentioned in the abstract; 'without 3D reconstruction at inference' still uses estimated depth and pose to build post-training targets; not independently reproduced. Draco has not challenged this claim.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-475c929e4269690abe6f",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-069": {
+      "text": "MTS-Bench (“Mind the Space”, ICLR 2027 per arXiv comment) evaluates whether video world models realise the spatial consequences implied by an action rather than merely depicting it: 337 curated image-to-video and text-to-video cases scored on initial-state fidelity, instruction execution, consequence prediction, temporal consistency and endpoint completion. On a fixed 150-case subset spanning nine I2V and eight T2V generators, with a VLM scorer audited against blinded human ratings, the best I2V generator scores 80.2/100 on instruction following but 56.2 on consequence prediction; the best T2V scores 77.2 and 62.4. The authors also report that aggregate-ranking agreement can coexist with weak per-video discrimination.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 22 Dec 2026 (C3). Author-reported benchmark, not independently reproduced; fixed 150-case subset of 337; VLM grader calibrated/audited against blinded human ratings; acceptance from arXiv comment only; no code run. Draco has not challenged this claim.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-faa50cc27cf5afa48385",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-070": {
+      "text": "DriveReGen (ICLR 2027 per arXiv comment) generates driving scenes as 3D Gaussians from text, calibrated cameras and metric layouts without target images or LiDAR: a two-stage layout controller aligns generated content with projected HD maps and actor tracks and encodes metric layouts as reconstruction rays/depths, with Hierarchical Decoding Supervision backpropagating feature, geometry and image errors through a frozen decoder. On Waymo the authors report FVD 58.0% lower than InfiniCube, lane F1 3.77 percentage points higher, and 17.0% lower road/actor LiDAR AbsRel with physical-camera export.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 23 Dec 2026 (C2). Author-reported preprint; comparison target InfiniCube only; no independent reproduction; no runtime or model size in the abstract; ICLR 2027 acceptance from arXiv comment only. Draco has not challenged this claim.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-c8daefe8cb6f43341ba8",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-071": {
+      "text": "W⁴Mem (ICLR 2027 per arXiv comment) adds role-factorized retrieval (stable anchors, target-view revisits, complementary views), Diffused Memory Conditioning for query-dependent memory fidelity without expensive autoregressive rollouts, and Denoising-Stage Routing across denoising steps. At the same backbone and memory budget as its baseline, it reports Minecraft 500-frame rollouts with MSE 36.1% lower, LPIPS 35.6% lower, FID 82.0% lower, PSNR 3.68 dB higher, inference time 23.5% lower and peak GPU memory 36.9% lower; on 300-frame forward-and-return RealEstate10K trajectories it also reports improved long-horizon consistency.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Generative rendering and camera control.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 23 Dec 2026 (C3). Author-reported results on Minecraft and RealEstate10K, not driving; comparison is the authors' matched baseline; code/weights not run here; ICLR 2027 acceptance from arXiv comment only. Related memory results logged without claims: Learning a Spatial Memory Codec (pose/time-indexed landmarks, nearly two-hour retrieval), VoxelMem, WorldState, StateFlow, Outlier/WM ReentryMem, Camsistency. Draco has not challenged this claim.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-9ea9928d192706033bc6",
           "relation": "supports",
           "locator": null
         }

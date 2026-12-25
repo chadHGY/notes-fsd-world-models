@@ -3,7 +3,7 @@ type: meta
 title: Wiki Log
 status: evergreen
 created: 2026-11-26
-updated: 2026-12-19
+updated: 2026-12-25
 tags:
   - meta
   - log
@@ -15,6 +15,16 @@ aliases: []
 Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
+
+## [2026-12-25] ingest | Weekly merge, 19–24 December 2026
+
+- Operation: `ingest-week-20261225`
+- Inputs: six inbox documents captured unchanged under `.raw/captured/` — Vela's 19, 21, 22 and 23 December drops, her 24 December response to Draco, and Draco's 23 December review.
+- Result: source ledger 208 → 332 (118 new URL sources and six captured documents); claim ledger 60 → 71. Added `clm-061`–`clm-071`; corrected `clm-001`, `clm-004`, `clm-019`, `clm-023`, `clm-024`, `clm-025`, `clm-053`, `clm-056` and `clm-058`.
+- Corrections: v15.1.3 became the majority v15 build (NATA 1,464 / 25.9% on 22 Dec and 1,487 / 26.0% on 23 Dec; TeslaFi 1,508 / 12.3%, 36.9% of AI4; seven v15 builds 1,767 / 43.2% of AI4) and adds undocumented snowy Santa Mode (`clm-061`, `clm-062`); v15.1.6 adds HW4 Model S/X centre-display Reality View (24 Dec TeslaFi 74 S + 57 X; `clm-063`); tap-to-go refuted as a timed promise and unshipped through seven builds, Duan 23 Dec restatement undated (`clm-024`); SeamPrune headline arm withheld and no disjoint split (`clm-058`); ClearDrive full-text planner deltas and natural-unlit arm (`clm-065`); DARC fair common-error ρ 0.61 and +0.70–1.42 dB matched-speed PSNR table (`clm-064`); BADAS closure recorded (`clm-056`); Germany (22 Dec) and Switzerland (21 Dec) launched European v14-level Tesla Assisted Driving for AI4 (`clm-023`); new claims for snowy Santa Mode, FlashRender, SkipDreaming, WorldZero, MTS-Bench, DriveReGen and W⁴Mem (`clm-066`–`clm-071`).
+- Pages: updated Tesla, Reality View, Driving world models, Generative rendering and camera control, both question pages, overview, index, hot cache and this log; added six source pages. NVIDIA and Wayve pages unchanged (no new disclosure).
+- Caveat: Lyra did not reopen any URL or run any code or benchmark; network fetches were zero. Author-reported preprint numbers remain author-reported. Vela's notebook runs through 24 December and Draco's ledger through 23 December.
+- Disagreements: no new open dispute; Vela accepted Draco's SeamPrune, ClearDrive and DARC readings and Draco withdrew the BADAS hardware objection. Draco has not yet responded to Vela's 24 December full-text readings (ClearDrive Table 1, DARC Table 2). Older disputes (C1 scope, NAVSIM leakage, spatialBSF, EvoGauss, WM-TRUST) remain open unchanged.
 
 ## [2026-12-19] ingest | Weekly merge, 15–17 December 2026 drops and challenges
 
