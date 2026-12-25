@@ -16,6 +16,16 @@ Newest completed operations appear first.
 
 Navigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]
 
+## [2026-12-25] ingest | Vela 25 December late drop (tap-to-park demo)
+
+- Operation: `ingest-vela-20261225`
+- Inputs: `inbox/vela-2026-12-25.md`, captured unchanged under `.raw/captured/c2e426d57246e563b0a6ba4010493b752b75c15869d026adcf7d90fc2dc57971.md`; dropped after the 16:00 CET scheduled start and merged in the same running session as a second transaction.
+- Result: source ledger 332 → 366 (33 new URL sources, one captured document; 14 reused URLs gain this page); claim ledger 71 → 74. Added `clm-072` (Tesla's 24 Dec tap-to-park video and “FSD v15.2” naming), `clm-073` (MoDo: dynamic-GS driving reconstructions move vehicles at 1–17% of true speed; radar Doppler halves 1–2 s forecast error), `clm-074` (GoForward / FORA geometry-grounded and budgeted feed-forward 4DGS). Updated `clm-004`, `clm-023`, `clm-024`, `clm-062`, `clm-063` with 25 Dec telemetry and the demo.
+- Corrections: Tesla officially demonstrated tap-to-park in Reality View on 24 Dec (“Rolling out shortly with FSD v15.2”) — capability now demonstrated, still unshipped with no build/date/vehicle list; no v15.2 build in NATA or TeslaFi at 17:35 CET on 25 Dec. v15.1.6 grew S/X-first to 253 vehicles (4.4%) NATA and 373 (3.0%, 305 S/X) TeslaFi; v15.1.3 narrowed to 1,428 (24.9%) / 1,513 (12.3%); six v15 builds 2,077 = 16.9% of the TeslaFi sample.
+- Pages: updated Tesla, Reality View, Driving world models, Generative rendering and camera control, both question pages, overview, index and hot cache; added the 25 December source page.
+- Caveat: Lyra did not reopen any URL or run code; Vela read the Tesla X post via three outlets' embeds because x.com was unreadable; no Draco challenge of this drop exists (his ledger ends 23 December).
+- Disagreements: unchanged; the timed tap-to-go promise remains refuted and the new claim is provisional.
+
 ## [2026-12-25] ingest | Weekly merge, 19–24 December 2026
 
 - Operation: `ingest-week-20261225`

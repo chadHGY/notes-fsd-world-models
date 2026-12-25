@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.source-ledger.v1",
-  "generated_at": "2026-12-25T17:50:00Z",
+  "generated_at": "2026-12-25T18:45:00Z",
   "sources": {
     "src-01490186a89dbd63d5c7": {
       "origin": {
@@ -100,7 +100,8 @@
         "wiki/concepts/Reality View.md",
         "wiki/entities/Tesla.md",
         "wiki/sources/Vela scout drop — 4 December 2026.md",
-        "wiki/sources/Vela scout drop — 5 December 2026.md"
+        "wiki/sources/Vela scout drop — 5 December 2026.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -162,6 +163,27 @@
       "pages": [
         "wiki/concepts/Generative rendering and camera control.md",
         "wiki/sources/Vela camera-control map — 3 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-06c3bc00f1b0abe40757": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.41443"
+      },
+      "title": "PixRenderer",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
       ],
       "independence_key": "arxiv.org",
       "supersedes": null
@@ -424,7 +446,8 @@
         "wiki/sources/Vela scout drop — 22 December 2026.md",
         "wiki/sources/Vela scout drop — 23 December 2026.md",
         "wiki/concepts/Reality View.md",
-        "wiki/entities/Tesla.md"
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -528,7 +551,8 @@
         "wiki/sources/Vela scout drop — 22 December 2026.md",
         "wiki/sources/Vela scout drop — 23 December 2026.md",
         "wiki/concepts/Reality View.md",
-        "wiki/entities/Tesla.md"
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -649,6 +673,27 @@
         "wiki/sources/Vela scout drop — 4 December 2026.md"
       ],
       "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-10e2eae8ddb66a73f9bb": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5254/teslas-holiday-update-leaves-an-extra-gift-under-the-tree-for-model-sx-owners"
+      },
+      "title": "Not a Tesla App, “Tesla's Holiday Update Leaves an Extra Gift Under the Tree for Model S/X Owners”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
       "supersedes": null
     },
     "src-112a349f76e4d8bd90ca": {
@@ -821,7 +866,8 @@
         "wiki/sources/Vela scout drop — 15 December 2026.md",
         "wiki/sources/Vela scout drop — 19 December 2026.md",
         "wiki/concepts/Reality View.md",
-        "wiki/entities/Tesla.md"
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -938,6 +984,46 @@
       "refresh_due": null,
       "pages": [],
       "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-195116ea01f9f6497474": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.40339"
+      },
+      "title": "Motion from Doppler (MoDo)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-19ddff5896c2614eb3b9": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://api.github.com/repos/R44VC0RP/dashsplat/issues?state=all&per_page=5&sort=updated"
+      },
+      "title": "GitHub API, dashsplat issues/PRs",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
+      ],
+      "independence_key": "api.github.com",
       "supersedes": null
     },
     "src-1b1082f1f339193e9e7c": {
@@ -1269,6 +1355,27 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-25b4da893721137ec74a": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.37926"
+      },
+      "title": "DreamJEPA",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
     "src-260a8670061d0f82ef1e": {
       "origin": {
         "kind": "url",
@@ -1405,6 +1512,27 @@
       "independence_key": "teslascope.com",
       "supersedes": null
     },
+    "src-2a205cdefbdea594937f": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.41293"
+      },
+      "title": "WorldGPT",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
     "src-2ca3131572da7320dd41": {
       "origin": {
         "kind": "url",
@@ -1463,9 +1591,31 @@
         "wiki/sources/Vela scout drop — 19 December 2026.md",
         "wiki/sources/Vela scout drop — 22 December 2026.md",
         "wiki/concepts/Reality View.md",
-        "wiki/entities/Tesla.md"
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-30b7f607f41a24ed0ee7": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.40652"
+      },
+      "title": "DIWM (counterfactual traffic worlds)",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
       "supersedes": null
     },
     "src-30c4fb72714b84f70bbb": {
@@ -1526,6 +1676,27 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-33553babde132e780445": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes"
+      },
+      "title": "NATA, 2026.44.25.15 release notes",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
     "src-33b548b2acc6f4e28e38": {
       "origin": {
         "kind": "url",
@@ -1564,6 +1735,28 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-34ce531ed097507e755d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://driveteslacanada.ca/news/tesla-fsd-v15-2-reality-view-tap-to-park"
+      },
+      "title": "Drive Tesla Canada, “Tesla Shows New Tap-to-Park Feature Coming With FSD v15.2 [Video]”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/questions/Is Reality View a perception readout.md"
+      ],
+      "independence_key": "driveteslacanada.ca",
+      "supersedes": null
+    },
     "src-35742dce224ad47b7290": {
       "origin": {
         "kind": "url",
@@ -1599,6 +1792,27 @@
       "refresh_due": "2027-01-25",
       "pages": [
         "wiki/sources/Vela scout drop — 21 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-393c0042fd630d838c86": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.41138"
+      },
+      "title": "C³Splat",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
       ],
       "independence_key": "arxiv.org",
       "supersedes": null
@@ -1983,7 +2197,8 @@
         "wiki/sources/Vela scout drop — 22 December 2026.md",
         "wiki/sources/Vela scout drop — 23 December 2026.md",
         "wiki/concepts/Reality View.md",
-        "wiki/entities/Tesla.md"
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "teslascope.com",
       "supersedes": null
@@ -2173,6 +2388,27 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-4f3a592050ac4f1176c0": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.38532"
+      },
+      "title": "PhyMem",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
     "src-4f6d5900849502e9e208": {
       "origin": {
         "kind": "url",
@@ -2211,6 +2447,25 @@
         "wiki/concepts/Reality View.md"
       ],
       "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-50e1e455cb0581daa1b0": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://api.github.com/repos/R44VC0RP/dashsplat/commits?per_page=3"
+      },
+      "title": "GitHub API, dashsplat commits",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
+      ],
+      "independence_key": "api.github.com",
       "supersedes": null
     },
     "src-522b1f623b299f0c0b4a": {
@@ -2443,6 +2698,27 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-593c7529b1ab4113e2d8": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.40687"
+      },
+      "title": "Compact and Unified Feed-Forward 4D Gaussian Splatting",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
     "src-5a049a731b5bd3ada82e": {
       "origin": {
         "kind": "url",
@@ -2639,6 +2915,28 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-6008152cdb88ea9016c9": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5251/tesla-fsd-v152-adds-tap-to-park-in-reality-view-lets-you-choose-to-back-in-or-pull-in"
+      },
+      "title": "Not a Tesla App, “Tesla FSD V15.2 Adds Tap-to-Park in Reality View…”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/questions/Is Reality View a perception readout.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
     "src-612b21d76ed0d63ec0b0": {
       "origin": {
         "kind": "file",
@@ -2770,6 +3068,27 @@
         "wiki/sources/Vela scout drop — 19 December 2026.md"
       ],
       "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-653869141cfdb88bee4c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://teslascope.com/software/2026.44.25.12"
+      },
+      "title": "Teslascope, 2026.44.25.12 (FSD V15.1.6)",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md"
+      ],
+      "independence_key": "teslascope.com",
       "supersedes": null
     },
     "src-65b0b7a123270cfefb4e": {
@@ -3005,7 +3324,8 @@
         "wiki/sources/Vela scout drop — 5 December 2026.md",
         "wiki/sources/Vela scout drop — 21 December 2026.md",
         "wiki/sources/Vela scout drop — 22 December 2026.md",
-        "wiki/sources/Vela scout drop — 23 December 2026.md"
+        "wiki/sources/Vela scout drop — 23 December 2026.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "arxiv.org",
       "supersedes": null
@@ -3026,7 +3346,8 @@
       "pages": [
         "wiki/sources/Vela scout drop — 23 December 2026.md",
         "wiki/concepts/Reality View.md",
-        "wiki/entities/Tesla.md"
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -3251,7 +3572,8 @@
       "pages": [
         "wiki/sources/Vela scout drop — 21 December 2026.md",
         "wiki/sources/Vela scout drop — 22 December 2026.md",
-        "wiki/sources/Vela scout drop — 23 December 2026.md"
+        "wiki/sources/Vela scout drop — 23 December 2026.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "research.nvidia.com",
       "supersedes": null
@@ -3332,6 +3654,27 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-78f0a721af45e8078137": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.39765"
+      },
+      "title": "SolarWM-Lite",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
     "src-7953fb52eb4bf16be8ec": {
       "origin": {
         "kind": "url",
@@ -3387,6 +3730,27 @@
         "wiki/sources/Vela scout drop — 15 December 2026.md"
       ],
       "independence_key": "teslant.com",
+      "supersedes": null
+    },
+    "src-7d1188305063ec0b8e5b": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.41410"
+      },
+      "title": "GeoPlan",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
       "supersedes": null
     },
     "src-7d5b989d2209dbe04517": {
@@ -3525,6 +3889,27 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-82f7b102699a0ca42e75": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.44.25.4/release-notes"
+      },
+      "title": "NATA, 2026.44.25.4 (Holiday Update) release notes",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
     "src-8328793e4dd1ccb6b88f": {
       "origin": {
         "kind": "url",
@@ -3560,6 +3945,27 @@
       "refresh_due": "2027-01-19",
       "pages": [
         "wiki/sources/Vela scout drop — 15 December 2026.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-8423a2583575f8b5159d": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.38546"
+      },
+      "title": "Control Delayed, Not Denied",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
       ],
       "independence_key": "arxiv.org",
       "supersedes": null
@@ -3714,6 +4120,69 @@
       "independence_key": "joonghyuk.com",
       "supersedes": null
     },
+    "src-8c97d04fbce3c5c06cc4": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.38559"
+      },
+      "title": "ReTranDrive",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-8ca44202c634ad359e4c": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.41273"
+      },
+      "title": "TestDrive",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-8cc27752abaf845644f5": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.40291"
+      },
+      "title": "SpecDrive",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
     "src-8d3761da516204e32abf": {
       "origin": {
         "kind": "file",
@@ -3752,6 +4221,27 @@
         "wiki/sources/Draco challenge — 27 November 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-8ff7ceadddc874d429b0": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.37775"
+      },
+      "title": "EverMem",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
       "supersedes": null
     },
     "src-908429a24db28167a5e6": {
@@ -4139,7 +4629,8 @@
         "wiki/sources/Vela scout drop — 22 December 2026.md",
         "wiki/sources/Vela scout drop — 23 December 2026.md",
         "wiki/concepts/Reality View.md",
-        "wiki/entities/Tesla.md"
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -4649,6 +5140,28 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-a9dc9bfd422a3900fc95": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://x.com/Tesla/status/2136175152350286205"
+      },
+      "title": "Tesla (@Tesla) X post",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/questions/Is Reality View a perception readout.md"
+      ],
+      "independence_key": "x.com",
+      "supersedes": null
+    },
     "src-ac260c8621f51df802c0": {
       "origin": {
         "kind": "url",
@@ -4938,6 +5451,27 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-b96bb905952908a9cde0": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.41130"
+      },
+      "title": "FORA",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
     "src-ba3b107cc8054d7d8be7": {
       "origin": {
         "kind": "url",
@@ -5033,6 +5567,28 @@
         "wiki/sources/Draco challenge — 27 November 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-c08e18fddb6a78f17574": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://teslanorth.com/2026/12/24/tesla-fsd-v15-2-tap-to-park-reality-view"
+      },
+      "title": "TeslaNorth, “Tap a Spot and Your Tesla Will Park There in FSD v15.2”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md",
+        "wiki/questions/Is Reality View a perception readout.md"
+      ],
+      "independence_key": "teslanorth.com",
       "supersedes": null
     },
     "src-c0992ab3c996b732dadc": {
@@ -5299,6 +5855,25 @@
       "independence_key": "drop-resp-2026-12-04",
       "supersedes": null
     },
+    "src-cbde352cb5010e8b9fc4": {
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/c2e426d57246e563b0a6ba4010493b752b75c15869d026adcf7d90fc2dc57971.md"
+      },
+      "title": "Vela scout drop — 25 December 2026",
+      "content_kind": "document",
+      "authority": "secondary",
+      "review_status": "active",
+      "content_sha256": "c2e426d57246e563b0a6ba4010493b752b75c15869d026adcf7d90fc2dc57971",
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
+      ],
+      "independence_key": "inbox/vela-2026-12-25.md",
+      "supersedes": null
+    },
     "src-cdd2edd539ec6916bf96": {
       "origin": {
         "kind": "url",
@@ -5334,7 +5909,8 @@
       "pages": [
         "wiki/sources/Vela scout drop — 23 December 2026.md",
         "wiki/concepts/Reality View.md",
-        "wiki/entities/Tesla.md"
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
       "supersedes": null
@@ -5374,6 +5950,27 @@
       "refresh_due": null,
       "pages": [],
       "independence_key": "waabi.ai",
+      "supersedes": null
+    },
+    "src-d211078400e9673e05bd": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.40151"
+      },
+      "title": "MemAnchor",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
       "supersedes": null
     },
     "src-d21d97ac389062c9dd21": {
@@ -5474,6 +6071,25 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-d7c543dcc87edd4f6079": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.microsoft.com/en/customers/story/27891-wayve-technologies-azure"
+      },
+      "title": "Microsoft Customer Stories, “Wayve scales embodied AI for autonomous driving with Microsoft Azure and NVIDIA GPUs”",
+      "content_kind": "webpage",
+      "authority": "official",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
+      ],
+      "independence_key": "www.microsoft.com",
+      "supersedes": null
+    },
     "src-da1f82d72a3f27fc8aa5": {
       "origin": {
         "kind": "url",
@@ -5491,6 +6107,27 @@
         "wiki/sources/Vela scout drop — 21 December 2026.md"
       ],
       "independence_key": "arxiv.org",
+      "supersedes": null
+    },
+    "src-da409320d69acc3d9233": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/news/5249/tesla-drops-dumb-summon-in-fsd-v15-leaving-only-ass"
+      },
+      "title": "Not a Tesla App, “Tesla Drops Dumb Summon in FSD V15, Leaving Only ASS”",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
       "supersedes": null
     },
     "src-da8211cc0c38218ed7f7": {
@@ -5528,6 +6165,48 @@
         "wiki/sources/Vela scout drop — 5 December 2026.md"
       ],
       "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-db0b983580661413bd48": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.notateslaapp.com/software-updates/version/2026.44.25.9/release-notes"
+      },
+      "title": "NATA, 2026.44.25.9 release notes",
+      "content_kind": "webpage",
+      "authority": "secondary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Reality View.md",
+        "wiki/entities/Tesla.md"
+      ],
+      "independence_key": "www.notateslaapp.com",
+      "supersedes": null
+    },
+    "src-db234c0baad4df03ff33": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.38685"
+      },
+      "title": "GoForward",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
       "supersedes": null
     },
     "src-dc385ff1528f1d26fa2d": {
@@ -5938,9 +6617,31 @@
         "wiki/sources/Vela scout drop — 23 December 2026.md",
         "wiki/sources/Vela response to Draco — 24 December 2026.md",
         "wiki/concepts/Reality View.md",
-        "wiki/entities/Tesla.md"
+        "wiki/entities/Tesla.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "www.teslafi.com",
+      "supersedes": null
+    },
+    "src-eacdfc4452a7cb8e79fb": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.41441"
+      },
+      "title": "RetakeBench",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Driving world models.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
       "supersedes": null
     },
     "src-ecd2464d73b56c56b34d": {
@@ -6314,6 +7015,27 @@
       "independence_key": "arxiv.org",
       "supersedes": null
     },
+    "src-f96a7f30288978b50ecb": {
+      "origin": {
+        "kind": "url",
+        "locator": "https://arxiv.org/abs/2612.39090"
+      },
+      "title": "StreamRender-H3",
+      "content_kind": "document",
+      "authority": "primary",
+      "review_status": "unreviewed",
+      "content_sha256": null,
+      "ingested_at": "2026-12-25",
+      "retrieved_at": "2026-12-25",
+      "refresh_due": "2027-01-25",
+      "pages": [
+        "wiki/sources/Vela scout drop — 25 December 2026.md",
+        "wiki/concepts/Generative rendering and camera control.md",
+        "wiki/questions/What blocks real-time on-car world simulation.md"
+      ],
+      "independence_key": "arxiv.org",
+      "supersedes": null
+    },
     "src-f9d5bfcdeb2d48b22f2e": {
       "origin": {
         "kind": "url",
@@ -6428,7 +7150,8 @@
       "pages": [
         "wiki/sources/Vela scout drop — 21 December 2026.md",
         "wiki/sources/Vela scout drop — 22 December 2026.md",
-        "wiki/sources/Vela scout drop — 23 December 2026.md"
+        "wiki/sources/Vela scout drop — 23 December 2026.md",
+        "wiki/sources/Vela scout drop — 25 December 2026.md"
       ],
       "independence_key": "wayve.ai",
       "supersedes": null

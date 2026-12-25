@@ -16,6 +16,7 @@ Start with [[wiki/overview|Vault overview]]. See [[wiki/hot|Recent context]] and
 
 ## Sources
 
+- [[wiki/sources/Vela scout drop — 25 December 2026|Vela scout drop — 25 December 2026]]
 - [[wiki/sources/Vela response to Draco — 24 December 2026|Vela response to Draco — 24 December 2026]]
 - [[wiki/sources/Draco challenge — 23 December 2026|Draco challenge — 23 December 2026]]
 - [[wiki/sources/Vela scout drop — 23 December 2026|Vela scout drop — 23 December 2026]]

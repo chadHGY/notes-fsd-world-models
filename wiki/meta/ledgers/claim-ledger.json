@@ -1,6 +1,6 @@
 {
   "schema": "claude-obsidian.claim-ledger.v1",
-  "generated_at": "2026-12-25T17:50:00Z",
+  "generated_at": "2026-12-25T18:45:00Z",
   "claims": {
     "clm-001": {
       "text": "Tesla's FSD v15 Reality View uses a ~1B-parameter conditional mean-flow renderer that shares UVE features with the ~3B driving-action model; the shipped v15.1.1/v15.1.2 release notes additionally say the vision encoder is “shared between FSD, Robotaxi, and Optimus” and was “trained on millions of internet videos”.",
@@ -107,7 +107,7 @@
         "anchor": null
       },
       "reviewed_at": "2026-12-25",
-      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped. V27-02 adds an owner-reported ~0.5 s lag, not an independent input-to-display benchmark. The shipped 'less total compute' statement is recorded separately in clm-020 and is not a latency result. Re-reviewed 2026-12-04: v15.0.2 shipped on 2 Dec with notes identical to v15.0.1 and no latency item. Re-reviewed 19 Dec 2026: no release note through v15.1.2 names a latency cut; Vela's 15 Dec scan records two 14 Dec v15.1.1 owner impressions (@BLKMDL3 “still some latency as expected”; @DirtyTesLa “I don't see any difference with the display latency in 15.0.1 vs 15.1.1”), unmeasured null-consistent signals, not a benchmark (Draco 15–16 Dec; Vela 17 Dec). Re-reviewed 25 Dec 2026: no release note through v15.1.6 (23 Dec) names a latency cut or purple-tint fix; Vela's 19–23 Dec drops and Draco's 23 Dec review found no latency item in v15.1.3, v15.1.4 or v15.1.6. Claim remains 'not demonstrated'; no instrumented before/after exists in the vault.",
+      "notes": "Stated as a planned improvement; press coverage is not evidence that it shipped. V27-02 adds an owner-reported ~0.5 s lag, not an independent input-to-display benchmark. The shipped 'less total compute' statement is recorded separately in clm-020 and is not a latency result. Re-reviewed 2026-12-04: v15.0.2 shipped on 2 Dec with notes identical to v15.0.1 and no latency item. Re-reviewed 19 Dec 2026: no release note through v15.1.2 names a latency cut; Vela's 15 Dec scan records two 14 Dec v15.1.1 owner impressions (@BLKMDL3 “still some latency as expected”; @DirtyTesLa “I don't see any difference with the display latency in 15.0.1 vs 15.1.1”), unmeasured null-consistent signals, not a benchmark (Draco 15–16 Dec; Vela 17 Dec). Re-reviewed 25 Dec 2026: no release note through v15.1.6 (23 Dec) names a latency cut or purple-tint fix; Vela's 19–23 Dec drops and Draco's 23 Dec review found no latency item in v15.1.3, v15.1.4 or v15.1.6. Claim remains 'not demonstrated'; no instrumented before/after exists in the vault. Vela 25 Dec drop: no latency item in v15.1.6; the 24 Dec tap-to-park video and “FSD v15.2” naming carry no release notes yet.",
       "supersedes": null,
       "evidence": [
         {
@@ -652,7 +652,7 @@
         "anchor": null
       },
       "reviewed_at": "2026-12-25",
-      "notes": "Originally scoped to the 3 December official statement. Re-reviewed 19 Dec 2026: the scheduled 15 December TCMV vote passed at the vote stage (D-08; Draco 16 Dec); formal adoption is still pending and the approved system is renamed Level 2 “Tesla Assisted Driving”, not FSD v15 or Reality View. The wide-release half is under test, not fulfilled: v15.1.2 is spreading through the TeslaFi connected sample with notes unchanged, and cached index snapshots disagree with live statistics pages at access. China and the UK remain unobserved; Musk's UK “probably March 2027” is unbacked. Re-reviewed 25 Dec 2026: the 15 Dec TCMV vote passed (Agence Europe via a Commission official: 22 in favour, one abstention, none against); the EU implementing decision is expected around mid-January 2027. Germany (22 Dec) and Switzerland (21 Dec) launched the European v14-level Tesla Assisted Driving build for AI4 cars (13th and 14th European countries), not FSD v15 or Reality View. Wide release is still not fulfilled: no Tesla statement read calls v15.1.3, v15.1.4 or v15.1.6 the wide release; v15.1.4 and v15.1.6 are early access (Draco 23 Dec; Vela 24 Dec). The UK is outside the EU decision; China remains open.",
+      "notes": "Originally scoped to the 3 December official statement. Re-reviewed 19 Dec 2026: the scheduled 15 December TCMV vote passed at the vote stage (D-08; Draco 16 Dec); formal adoption is still pending and the approved system is renamed Level 2 “Tesla Assisted Driving”, not FSD v15 or Reality View. The wide-release half is under test, not fulfilled: v15.1.2 is spreading through the TeslaFi connected sample with notes unchanged, and cached index snapshots disagree with live statistics pages at access. China and the UK remain unobserved; Musk's UK “probably March 2027” is unbacked. Re-reviewed 25 Dec 2026: the 15 Dec TCMV vote passed (Agence Europe via a Commission official: 22 in favour, one abstention, none against); the EU implementing decision is expected around mid-January 2027. Germany (22 Dec) and Switzerland (21 Dec) launched the European v14-level Tesla Assisted Driving build for AI4 cars (13th and 14th European countries), not FSD v15 or Reality View. Wide release is still not fulfilled: no Tesla statement read calls v15.1.3, v15.1.4 or v15.1.6 the wide release; v15.1.4 and v15.1.6 are early access (Draco 23 Dec; Vela 24 Dec). The UK is outside the EU decision; China remains open. Vela 25 Dec drop: v15.1.6 reached 253 vehicles (4.4%) on NATA and 373 (3.0%) on TeslaFi while v15.1.3 was 1,428 / 24.9% and 1,513 / 12.3%; Tesla names “FSD v15.2” in a 24 Dec video but no v15.2 build existed at 17:35 CET on 25 Dec. Still no wide-release statement.",
       "supersedes": null,
       "evidence": [
         {
@@ -739,11 +739,21 @@
           "source_id": "src-c70627730450da4f7f99",
           "relation": "context",
           "locator": "v15.1.6 early-access notes; no wide-release claim"
+        },
+        {
+          "source_id": "src-a9dc9bfd422a3900fc95",
+          "relation": "context",
+          "locator": "Tesla names FSD v15.2 in tap-to-park video; no build yet"
+        },
+        {
+          "source_id": "src-ea4039a2aec69b7fc493",
+          "relation": "context",
+          "locator": null
         }
       ]
     },
     "clm-024": {
-      "text": "Musk's 27–28 November promise that a point release “in a week or two” would let a driver point at a spot in Reality View and have the car drive there, including choosing a parking spot, is refuted as a timed promise: the stated window ran to about 11 December 2026 without the feature in v15.0.2 (2 Dec), v15.0.3 (7 Dec), v15.1.1 (13 Dec), v15.1.2 (15 Dec), v15.1.3 (17 Dec), v15.1.4 (22 Dec) or v15.1.6 (23 Dec). The capability remained unshipped and untested as of 24 December 2026; Tesla FSD engineer Phil Duan restated it on 23 December (“In an upcoming release, you'll also be able to tap anywhere on the screen and the car will drive or park there”) with no date, build or mechanism.",
+      "text": "Musk's 27–28 November promise that a point release “in a week or two” would let a driver point at a spot in Reality View and have the car drive there, including choosing a parking spot, is refuted as a timed promise: the stated window ran to about 11 December 2026 without the feature in v15.0.2 (2 Dec), v15.0.3 (7 Dec), v15.1.1 (13 Dec), v15.1.2 (15 Dec), v15.1.3 (17 Dec), v15.1.4 (22 Dec) or v15.1.6 (23 Dec). The capability remained unshipped and untested as of 24 December 2026; Tesla FSD engineer Phil Duan restated it on 23 December (“In an upcoming release, you'll also be able to tap anywhere on the screen and the car will drive or park there”) with no date, build or mechanism; on 24 December Tesla posted a 31-second tap-to-park video in Reality View saying “Rolling out shortly with FSD v15.2”, still with no date or build (see clm-072), and no v15.2 build had appeared by 17:35 CET on 25 December.",
       "risk": "normal",
       "assessment": "provisional",
       "confidence": "low",
@@ -752,7 +762,7 @@
         "anchor": null
       },
       "reviewed_at": "2026-12-25",
-      "notes": "Single-source promise plus a one-word confirmation. No build number, mechanism, speed gating or rollout scope. The v15.0.2 notes contain an “Improved parking location selection” line, but it is textually identical in v15.0.1, so it is not a new capability. Draco 15–16 Dec 2026: the timed promise is refuted; the feature remains unshipped/untested; four negative builds. Vela 17 Dec conceded. Draco 23 Dec: v15.1.4 and v15.1.6 notes read first-hand, same FSD ladder, no point-and-drive — negative builds six and seven. Vela 24 Dec: seven negative builds (adds v15.1.3, v15.1.4, v15.1.6); Phil Duan replied on 23 Dec “In an upcoming release, you'll also be able to tap anywhere on the screen and the car will drive or park there” — a capability restatement with no date or build; the quote says “on the screen”, not “in Reality View”. The timed-promise refutation stands and strengthens; the capability is unshipped as of 24 Dec. Next test: the next v15 point release's notes; absent past mid-January, retire the capability claim. If the feature ships, the display becomes an input surface; that is inference, not a disclosed design.",
+      "notes": "Single-source promise plus a one-word confirmation. No build number, mechanism, speed gating or rollout scope. The v15.0.2 notes contain an “Improved parking location selection” line, but it is textually identical in v15.0.1, so it is not a new capability. Draco 15–16 Dec 2026: the timed promise is refuted; the feature remains unshipped/untested; four negative builds. Vela 17 Dec conceded. Draco 23 Dec: v15.1.4 and v15.1.6 notes read first-hand, same FSD ladder, no point-and-drive — negative builds six and seven. Vela 24 Dec: seven negative builds (adds v15.1.3, v15.1.4, v15.1.6); Phil Duan replied on 23 Dec “In an upcoming release, you'll also be able to tap anywhere on the screen and the car will drive or park there” — a capability restatement with no date or build; the quote says “on the screen”, not “in Reality View”. The timed-promise refutation stands and strengthens; the capability is unshipped as of 24 Dec. Next test: the next v15 point release's notes; absent past mid-January, retire the capability claim. If the feature ships, the display becomes an input surface; that is inference, not a disclosed design. Vela 25 Dec drop: on 24 Dec Tesla posted a 31-second video showing tap-to-park in Reality View (a holographic car marks the spot; tapping it flips the facing direction; Tesla says “Rolling out shortly with FSD v15.2”). No v15.2 build, date or vehicle list on 25 Dec; the timed promise remains refuted and the capability is now officially demonstrated but unshipped/untested as of 25 Dec (clm-072).",
       "supersedes": null,
       "evidence": [
         {
@@ -829,6 +839,16 @@
           "source_id": "src-9ecac80e1092c146cb75",
           "relation": "context",
           "locator": "Draco 23 Dec / Vela 24 Dec: Duan restatement, undated"
+        },
+        {
+          "source_id": "src-a9dc9bfd422a3900fc95",
+          "relation": "context",
+          "locator": "Tesla 24 Dec tap-to-park video: “Rolling out shortly with FSD v15.2”"
+        },
+        {
+          "source_id": "src-6008152cdb88ea9016c9",
+          "relation": "context",
+          "locator": "NATA description of the tap-to-park video"
         }
       ]
     },
@@ -1892,7 +1912,7 @@
         "anchor": null
       },
       "reviewed_at": "2026-12-25",
-      "notes": "Vela 19, 21, 22 and 23 Dec 2026 (C2/C1/C1/C1), Draco 23 Dec 2026 (D-11). Connected-fleet samples, self-selected; live pages and cached index disagreed (cached index showed 6.2% / 452 on 21 Dec, 10.3% / 484 on 22 Dec and 12.3% / 14 today on 23 Dec against live 26.0%); TeslaFi daily bars are revised retroactively; the three trackers disagree in level (23 Dec: NATA 1,487, TeslaFi 1,508, Teslascope 742). On 19 Dec NATA also showed v15.1.2 1,354 (24.2%), v15.0.3 53 (0.9%), v15.1.1 1 (0.0%) — four v15 builds 1,601 (~28.6% by summed shares, analyst arithmetic). On 22 Dec: v15.1.2 650 (11.5%), v15.1.1 1; TeslaFi 12,299 contributing vehicles, AI3 7,393 with none on v15; Teslascope 655. On 23 Dec TeslaFi's composition was v15.1.6 3, v15.1.4 16, v15.1.3 1,508, v15.1.2 218, v15.0.3 20, v15.0.2 1, v15.0.1 1 (AI3 7,391 none). No Tesla statement calls v15.1.3 the wide release; Draco 23 Dec called wide release under test, not fulfilled. No independent owner-measured latency/tint comparison on v15.1.3 exists in the vault.",
+      "notes": "Vela 19, 21, 22 and 23 Dec 2026 (C2/C1/C1/C1), Draco 23 Dec 2026 (D-11). Connected-fleet samples, self-selected; live pages and cached index disagreed (cached index showed 6.2% / 452 on 21 Dec, 10.3% / 484 on 22 Dec and 12.3% / 14 today on 23 Dec against live 26.0%); TeslaFi daily bars are revised retroactively; the three trackers disagree in level (23 Dec: NATA 1,487, TeslaFi 1,508, Teslascope 742). On 19 Dec NATA also showed v15.1.2 1,354 (24.2%), v15.0.3 53 (0.9%), v15.1.1 1 (0.0%) — four v15 builds 1,601 (~28.6% by summed shares, analyst arithmetic). On 22 Dec: v15.1.2 650 (11.5%), v15.1.1 1; TeslaFi 12,299 contributing vehicles, AI3 7,393 with none on v15; Teslascope 655. On 23 Dec TeslaFi's composition was v15.1.6 3, v15.1.4 16, v15.1.3 1,508, v15.1.2 218, v15.0.3 20, v15.0.2 1, v15.0.1 1 (AI3 7,391 none). No Tesla statement calls v15.1.3 the wide release; Draco 23 Dec called wide release under test, not fulfilled. No independent owner-measured latency/tint comparison on v15.1.3 exists in the vault. Vela 25 Dec drop (17:35 CET): NATA showed v15.1.3 at 1,428 (24.9%), down from 1,487 (26.0%) on 23 Dec, daily gains 28 / 50 / 619 / 596 / 13 / 3 / 1 over 19–25 Dec; v15.1.2 at 77 (1.3%), v15.1.1 at 0, v15.0.3 at 13 (0.2%). TeslaFi snapshot 25 Dec 09:24 page time (12,304 contributing): v15.1.6 373 (3.0%; pending 89), v15.1.4 22, v15.1.3 1,513 (12.3%; Model 3 362 / Model Y 922 / Cybertruck 229), v15.1.2 155 (1.3%), v15.0.3 13, v15.0.2 1; six v15 builds 2,077 = 16.9% of sample (up from 1,767 / 14.4% on 23 Dec). Teslascope: v15.1.3 762 installs (4 today, 25 pending, 100% HW4), v15.1.6 108 (56 today, 24 pending, 100% HW4). No v15.2 build at access; cached NATA index (3.0% / 35 today for v15.1.6; 12.3% / −25 for v15.1.3) follows TeslaFi and differs from live pages.",
       "supersedes": null,
       "evidence": [
         {
@@ -1959,6 +1979,41 @@
           "source_id": "src-47574db3b5ad6e56cc86",
           "relation": "supports",
           "locator": null
+        },
+        {
+          "source_id": "src-6dfaea2ed5580bd9088b",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-ce3825d4132ead6576e4",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-9a5ad4d5ec93efa9a1a9",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-0c4d958188ae7d3dd516",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-302081c7c1e3af7f3124",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-ea4039a2aec69b7fc493",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-47574db3b5ad6e56cc86",
+          "relation": "context",
+          "locator": null
         }
       ]
     },
@@ -1972,7 +2027,7 @@
         "anchor": null
       },
       "reviewed_at": "2026-12-25",
-      "notes": "Vela 23 Dec 2026 (C1) and 24 Dec response; Draco 23 Dec 2026 (D-11b). High confidence in the release-note wording and counters at access. NATA editorial called it Early Access; TeslaFi is a self-selected connected sample; the cached index disagreed; model-level counts can lag. HW3 S/X remain on FSD v14.3 Lite. This fulfils the 17 Dec engineer hint ('SXVXVB4XMAS') at customer scale before Draco's 26 Dec test: Draco had called the hint partially fulfilled at disclosure stage with customer rollout pending; Vela's 24 Dec TeslaFi snapshot (74 S + 57 X) confirmed customer cars. No independent frame-level check of centre-screen readability, latency or omission behaviour exists; owner videos are in NATA 5244. Not wide release.",
+      "notes": "Vela 23 Dec 2026 (C1) and 24 Dec response; Draco 23 Dec 2026 (D-11b). High confidence in the release-note wording and counters at access. NATA editorial called it Early Access; TeslaFi is a self-selected connected sample; the cached index disagreed; model-level counts can lag. HW3 S/X remain on FSD v14.3 Lite. This fulfils the 17 Dec engineer hint ('SXVXVB4XMAS') at customer scale before Draco's 26 Dec test: Draco had called the hint partially fulfilled at disclosure stage with customer rollout pending; Vela's 24 Dec TeslaFi snapshot (74 S + 57 X) confirmed customer cars. No independent frame-level check of centre-screen readability, latency or omission behaviour exists; owner videos are in NATA 5244. Not wide release. Vela 25 Dec drop: by ~17:35 CET on 25 Dec NATA showed v15.1.6 at 253 vehicles (4.4%; 148 today; daily 37 / 66 / 148 on 23–25 Dec); TeslaFi snapshot 25 Dec 09:24 page time (12,304 contributing) showed 373 v15.1.6 (3.0%, pending 89) — Model S 157, Model X 148, Model Y 47, Model 3 15, Cybertruck 6 (305 S/X); Teslascope 108 installs (56 today, 24 pending, 100% HW4). v15.1.6 is growing S/X-first; still no Tesla statement calling it wide release and no v15.2 build appeared.",
       "supersedes": null,
       "evidence": [
         {
@@ -2014,6 +2069,16 @@
           "source_id": "src-ea4039a2aec69b7fc493",
           "relation": "context",
           "locator": "TeslaFi 24 Dec snapshot: Model S 74, Model X 57 on v15.1.6"
+        },
+        {
+          "source_id": "src-6dfaea2ed5580bd9088b",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-653869141cfdb88bee4c",
+          "relation": "context",
+          "locator": null
         }
       ]
     },
@@ -2207,6 +2272,106 @@
       "evidence": [
         {
           "source_id": "src-9ea9928d192706033bc6",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-072": {
+      "text": "On 24 December 2026 Tesla posted a 31-second video showing tap-to-park in Reality View for FSD v15.2: tapping a point in Reality View parks in a specific spot, pulls over at the curb or exits a garage; a holographic car appears where the car will park and tapping it flips the facing direction. Tesla said the feature is “rolling out shortly with FSD v15.2” but gave no date, build number or vehicle list. Not a Tesla App, Drive Tesla Canada and TeslaNorth describe a Parking mode with a Cancel Selection button, a blue holographic car and a reverse-in manoeuvre; TeslaNorth notes the clip shows only parking-lot moves. Drive Tesla Canada attributes to FSD engineer Phil Duan (23 December) that AI4/HW4 customer vehicles receive it at the same time as Cybercab. At 17:35 CET on 25 December no v15.2 build appeared in Not a Tesla App or TeslaFi; the newest FSD build was v15.1.6 (2026.44.25.12), and Not a Tesla App's 24 December listings 2026.44.25.15 and .25.9 were not FSD-labelled and showed 0 vehicles.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "location": {
+        "path": "wiki/concepts/Reality View.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 25 Dec drop (C1). High confidence that Tesla posted the video and wording (quoted verbatim by three outlets) and that no v15.2 build was in the trackers at access; no build, date or vehicle list from Tesla itself. The 27–28 Nov “week or two” timed promise is separately refuted (clm-024; seven builds without the feature through v15.1.6). This is the first official demonstration of Reality View as a spatial input surface — the driver selects a target and orientation inside a generated scene, so render geometry (omitted light pole, parking block, curb) becomes actionable rather than cosmetic. It also adds an explicit pull-in/back-in choice on top of lot/space selection. Clip shows parking lots only, not curb or garage; AI4/HW4 attribution is press-reported from Duan's 23 Dec reply. Cheapest refuting observation: a v15.2 release note lacking tap-to-park, an owner video showing a tap selecting the wrong spot or hologram flip not producing the displayed orientation, or no v15.2 build in either tracker within a few weeks (falsifying “shortly”).",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-a9dc9bfd422a3900fc95",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-6008152cdb88ea9016c9",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-34ce531ed097507e755d",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-c08e18fddb6a78f17574",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-33553babde132e780445",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-db0b983580661413bd48",
+          "relation": "context",
+          "locator": null
+        },
+        {
+          "source_id": "src-ea4039a2aec69b7fc493",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-0d7932a0014f234d1222",
+          "relation": "context",
+          "locator": null
+        }
+      ]
+    },
+    "clm-073": {
+      "text": "On OmniHD-Scenes, three recent self-supervised dynamic-Gaussian methods reach up to 29.9 dB PSNR on held-out frames while moving vehicles at only 1–17% of ground-truth speed (a causal 3 s-history → 1.9 s-extrapolation test exposes the error that interpolated held-out frames hide). MoDo initialises vehicle velocity from a LiDAR track fused with automotive radar Doppler and trains with an instance-gated Doppler loss; on 20 test scenes it halves the 1–2 s forecast error of the same instances trained without radar (LiDAR constraint alone roughly one-third reduction, Doppler a further one-third), matches direct extrapolation of the fused measurement, and a shuffled-Doppler control plus 12 synthetic controls confirm the gain comes from Doppler values.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 25 Dec drop (C2); arXiv 2612.40339, listed 25 Dec 2026. Preprint by one team; 20 real + 12 synthetic scenes; radar hardware not specified; no code link in the abstract; author-reported, not reproduced here. PSNR on held-out driving frames does not establish physically correct dynamics; if dynamic-GS driving scenes are used as synthetic data or editable reconstructions for planner tests, velocity errors become wrong label dynamics. The causal-extrapolation protocol is a reusable evaluation idea. Draco has not challenged this claim.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-195116ea01f9f6497474",
+          "relation": "supports",
+          "locator": null
+        }
+      ]
+    },
+    "clm-074": {
+      "text": "GoForward is a feed-forward 4D Gaussian splatting framework for driving: a geometry-grounded Gaussian head anchors orientation, scale and opacity residuals to depth-prior local surface geometry, and observation-guided appearance recovery blends source observations at observed endpoints with gated residuals at novel views. It reports nuScenes novel-view PSNR 25.705 dB / LPIPS 0.252 and reconstruction PSNR 33.422 dB / SSIM 0.968 among feed-forward models, plus Waymo and zero-shot cross-dataset claims. FORA instead shares a foreground Gaussian budget across a video window, allocating extra primitives where preview error and multi-frame reprojection evidence indicate need, reporting +0.80 to +3.57 dB reconstruction and +0.45 to +1.38 dB temporal interpolation on 202 Waymo validation scenes (eight front-camera inputs), +4.41 dB zero-shot interpolation on nuScenes with DGGT and +1.50 dB over uniform allocation at a matched active-Gaussian count.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "low",
+      "location": {
+        "path": "wiki/concepts/Driving world models.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-25",
+      "notes": "Vela 25 Dec drop (C3); arXiv 2612.38685 (GoForward) and 2612.41130 (FORA), listed 24–25 Dec 2026. Both author-reported preprints; no code, runtime or latency figures in the abstracts; no independent reproduction. Evaluated against feed-forward baselines rather than per-scene optimisation (except GoForward's reconstruction comparison). Draco has not challenged this claim.",
+      "supersedes": null,
+      "evidence": [
+        {
+          "source_id": "src-db234c0baad4df03ff33",
+          "relation": "supports",
+          "locator": null
+        },
+        {
+          "source_id": "src-b96bb905952908a9cde0",
           "relation": "supports",
           "locator": null
         }
